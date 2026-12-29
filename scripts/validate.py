@@ -15,7 +15,7 @@ T2-4: 兩京新記 和訳・解説ページの総合検証スクリプト。
   6. 旧数値なし: 公開ページ・解説カードに旧数値（309行・寺塔記・寺条11件・175項目・大正藏T2093 等）がないこと。
   7. 公開範囲: 公開HTMLの href/src が公開許可先のみ（外部データ・原文JSON等を参照しない）。
   8. FTP: ホワイトリストが index.html と assets/ogp.png のみ、宛先 /public_html/hobby/史書/両京新記、
-     認証情報の直書きなし。TASKS.md の T2 は完了、T3 は未チェック。
+     認証情報の直書きなし。TASKS.md の T2 は完了、T3-1 は完了（FTP公開済み）、T3-2・T3-3 は未チェック。
 
 使い方: python scripts/validate.py
 """
@@ -254,9 +254,10 @@ def main() -> int:
     for t in ["T0-1", "T0-2", "T1-1", "T1-2", "T1-3", "T2-1", "T2-2", "T2-3", "T2-4"]:
         m = re.search(rf"- \[( |x)\] {t}\.", tasks)
         check(m is not None and m.group(1) == "x", f"TASKS.md の {t} が完了チェックでない")
-    for t in ["T3-1", "T3-2", "T3-3"]:
+    # T3-1（FTP公開・commit/push）は所有者指示により完了、T3-2（ポータル掲載）・T3-3（GIS出典追加）は別タスクで未チェック
+    for t in ["T3-2", "T3-3"]:
         m = re.search(rf"- \[( |x)\] {t}\.", tasks)
-        check(m is not None and m.group(1) == " ", f"TASKS.md の {t} が未チェックでない（Phase 3は未着手のはず）")
+        check(m is not None and m.group(1) == " ", f"TASKS.md の {t} が未チェックでない（ポータル・GISは別タスクのはず）")
 
     # 出力
     if errors:

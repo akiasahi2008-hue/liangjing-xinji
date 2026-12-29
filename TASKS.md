@@ -24,6 +24,7 @@
   - 2026-12-29: `scripts/validate.py`（エラー0）、`scripts/ftp_upload_ryokyo.py --dry-run`（ホワイトリスト2件・宛先 /public_html/hobby/史書/両京新記、実アップロードなし）。
 
 ## Phase 3（公開・連携）
-- [ ] T3-1. Muse監査→修正→FTP公開・commit/push（所有者指示後）
+- [x] T3-1. Muse監査→修正→FTP公開・commit/push（所有者指示後）
+  - 2026-12-29: Phase 2 commit `4625de3` push。`scripts/ftp_upload_ryokyo.py` 実実行で index.html（520,458 bytes）・assets/ogp.png（120,055 bytes）を `/public_html/hobby/史書/両京新記` へアップロード（リモートサイズ完全一致2件）。公開URL https://aki-asahi.com/hobby/史書/両京新記/index.html で377行・解説カード15枚・抽出328件・GIS/ポータルリンクを確認。
 - [ ] T3-2. ポータル掲載（Museが編集、所有者がアップロード）
 - [ ] T3-3. 唐長安ミクロGISへ『両京新記』出典追加（別Issue）

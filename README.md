@@ -11,7 +11,9 @@
 - **T0-2 完了（所有者判断待ち→検証待ち）**: Wikisource には『兩京新記』の独立ページが存在しないことを確認（「兩京新記」「两京新记」「両京新記」すべて missing、作成・削除ログ0件、`insource:"兩京新記"` は他書からの引用76件のみ）。所有者判断（2026-12-29）により **底本A = 識典古籍「兩京新記」（正覺樓叢書本の翻刻）** を採用し、B/C（ctext OCR）・D（国立公文書館『佚存叢書』本画像）で対校。整形原文・条一覧・校注候補・source_meta を作成した。
 - **Phase 0 成果物**: commit `a099d2d` で commit/push 済み（Issue #2 許可）。
 - **Phase 1 完了**: commit `8d9d2c5` で commit/push 済み（Issue #3 許可）。T1-1 行分割（全377行）、T1-2 全訳（377/377行・訳文12,433字・訳注70行）、T1-3 抽出（328件・GIS対応120/155）。
-- **Phase 2 完了（検証待ち・未commit）**: T2-1 `和訳/index.html`、T2-2 解説カード15枚、T2-3 OGP・メタ情報・出典、T2-4 `scripts/validate.py`（エラー0）・`scripts/ftp_upload_ryokyo.py --dry-run`。**FTPアップロードは未実行**、Phase 2 成果物の commit/push は所有者指示待ち。Phase 3 には進んでいない。
+- **Phase 2 完了**: commit `4625de3` で commit/push 済み。T2-1 `和訳/index.html`、T2-2 解説カード15枚、T2-3 OGP・メタ情報・出典、T2-4 `scripts/validate.py`（エラー0）・`scripts/ftp_upload_ryokyo.py`。
+- **T3-1 公開完了（2026-12-29）**: 所有者指示により `scripts/ftp_upload_ryokyo.py` を実実行。`index.html`（520,458 bytes）・`assets/ogp.png`（120,055 bytes）を `/public_html/hobby/史書/両京新記` へアップロードし、リモートサイズ完全一致（2件）。公開URL https://aki-asahi.com/hobby/史書/両京新記/index.html で表示（377行・解説カード15枚・328件・GISリンク・ポータルへのパンくず）を確認済み。
+- **T3-2（ポータル掲載）・T3-3（唐長安ミクロGISへの出典追加）**: 所有者/Muse側・別タスクのため未着手（ポータル・長安志フォルダは編集していない）。
 
 ## 底本・出典・利用条件
 - **底本A（採用）**: 識典古籍「兩京新記」 https://www.shidianguji.com/zh/book/CADAL01026806/chapter/1l0azvqiue0i3
@@ -107,7 +109,7 @@ python scripts/build_entities.py     # 人物地名用語一覧・GIS対応表�
 - `assets/page.css` — 北里志・寺塔記と共通のページCSS（寺塔記から複製）。`assets/custom.css` — 兩京新記用の追加スタイル（詩行・目次・校注枠など）。
 ### 検証・FTP（T2-4）
 - `scripts/validate.py` — 行対応377・原文照合（7,017字）・和訳ミラー・欠字□75・口8・確定値・表示件数（カード15・抽出328・GIS 120/155）・旧数値なし・公開範囲・メタ情報・FTPホワイトリスト・TASKSチェックを検証。
-- `scripts/ftp_upload_ryokyo.py` — ホワイトリスト（`和訳/index.html`、`assets/ogp.png` の2件）、宛先 `/public_html/hobby/史書/両京新記`、`--dry-run` 対応、認証情報は環境変数/Windowsレジストリのみ。**実行は所有者指示後**。
+- `scripts/ftp_upload_ryokyo.py` — ホワイトリスト（`和訳/index.html`、`assets/ogp.png` の2件）、宛先 `/public_html/hobby/史書/両京新記`、`--dry-run` 対応、認証情報は環境変数/Windowsレジストリのみ。2026-12-29 に所有者指示を受けて実行済み（リモートサイズ完全一致2件）。
 ### 再生成方法（Phase 2）
 ```
 python scripts/build_cards.py   # 解説カードJSON（T2-2）
