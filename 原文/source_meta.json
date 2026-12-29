@@ -1,0 +1,433 @@
+{
+  "status": "ok",
+  "generated_at_utc": "2026-12-29T11:01:19+00:00",
+  "base_source": {
+    "id": "shidianguji-CADAL01026806",
+    "name": "識典古籍「兩京新記」（正覺樓叢書本の翻刻）",
+    "url": "https://www.shidianguji.com/zh/book/CADAL01026806/chapter/1l0azvqiue0i3",
+    "book_id": "CADAL01026806",
+    "chapter_id": "1l0azvqiue0i3",
+    "fetch_method": "Googlebot UA で SSR HTML を取得し、<article class=\"chapter-reader\"> 内の p / h2 を抽出",
+    "raw_html": "原文/識典古籍_底本.html",
+    "license_note": "識典古籍に明示的なCC等のライセンス表示は確認できず、利用條件はサイト規約に従う（出典明記）。底本（正覺樓叢書本、1881年重刊）自体はパブリックドメイン。"
+  },
+  "edition": "正覺樓叢書本（光緒七年仲冬重刊、1881年）。巻首表示「兩京新記卷第一」、卷末「題兩京新記後」は天瀑（林述齋）跋（己未秋八月＝寛政11年）。",
+  "provenance": "唐・韋述『兩京新記』巻第三残巻。尊經閣藏金澤文庫本（鎌倉期写本、國寶、前田育徳會藏）を林述齋が寛政11年（1799）『佚存叢書』に活字翻刻し、その系統の正覺樓叢書本（1881年重刊）を識典古籍が翻刻したもの。",
+  "scope": "現存の巻第三残巻のみ（本文・卷末結語・天瀑跋「題兩京新記後」を含む）。他書引用の佚文は含めない（將來の擴張）。",
+  "base_edition": "底本: 識典古籍「兩京新記」（正覺樓叢書本1881年重刊の翻刻）。Wikisource版は不存在のため未使用。",
+  "license": "底本（正覺樓叢書本）はパブリックドメイン。本文テキストは識典古籍の翻刻で、同サイトに明示的なライセンス表示なし（利用條件はサイト規約に従い出典明記）。",
+  "format_note": "原文/兩京新記.txt は底本SSR HTMLの p/h2 を 1行＝1見出し/1段落 に整形。卷頭の「兩亰新記」「光緒七年仲冬重栞」「兩京新記卷第一」「唐韋述撰」も原文どおり保持。最終段落（右皇城西第三街之十三坊。題兩京新記後唐韋述撰。…）のみ3行に分割（文字の增減なし、再結合で一致）。原文の文字・異體字・缺字□は一切書き換えていない。割り注「卷首殘闕」は底本Aの表示テキストになく、補っていない。",
+  "wikisource": {
+    "status": "missing",
+    "queries": [
+      {
+        "title": "兩京新記",
+        "missing": true,
+        "pageid": null
+      },
+      {
+        "title": "两京新记",
+        "missing": true,
+        "pageid": null
+      },
+      {
+        "title": "両京新記",
+        "missing": true,
+        "pageid": null
+      }
+    ],
+    "insource_phrase_total_hits": 76,
+    "note": "zh.wikisource.org に「兩京新記」の獨立ページなし（2026-12-29 確認、--offline のため再問合せなし）。"
+  },
+  "collation_sources": [
+    {
+      "id": "ctext-B",
+      "role": "對校",
+      "edition": "正覺樓叢書本（OCR）",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=260210&chapter=111192",
+      "raw_html": "原文/對校_ctext正覺樓叢書本.html",
+      "text": "原文/對校_ctext正覺樓叢書本.txt",
+      "rows": 151,
+      "ctext_headings": 11,
+      "note": "OCR未校正。缺字□の位置はAとほぼ一致（82/83）。自動異同はノイズ居多。"
+    },
+    {
+      "id": "ctext-C",
+      "role": "參考（本文對校に使用せず）",
+      "edition": "粵雅堂叢書本（OCR）",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=470823&chapter=63936",
+      "raw_html": "原文/對校_ctext粵雅堂叢書本.html",
+      "rows": 119,
+      "note": "OCRが崩壊しており本文對校に使用できない（例: 尸勺教一一蝟護享弓一且一歡髯軍潛霸酣一口一百口蝟川了翻丑徊下了口刀蝟印一小倒穿忻了鹽兄新記卷笙一唐韋述撰蹄泉城之壯觀寺內）。影印のみ參照可能。"
+    },
+    {
+      "id": "NA-D",
+      "role": "對校（畫像・主要箇所の目視確認）",
+      "edition": "佚存叢書本（寛政11年活字刊本、內閣文庫藏）",
+      "item_url": "https://www.digital.archives.go.jp/item/592528",
+      "viewer_url": "https://www.digital.archives.go.jp/img/590647",
+      "manifest_url": "https://www.digital.archives.go.jp/api/iiif/590647/manifest.json",
+      "manifest_file": "原文/對校_國立公文書館_佚存叢書_manifest.json",
+      "canvas_count": 24,
+      "note": "畫像のみ・テキストなし。メタデータはCC0。主要異同の確認のためコマ2,5,6,20,21,22,23,24を目視確認。全コマの文字起こしは行っていない。"
+    }
+  ],
+  "curated_collation_notes": [
+    {
+      "id": "kanji-volume-number",
+      "topic": "巻次表示",
+      "a": "兩京新記卷第一（底本A。ctext B も同）",
+      "d": "兩京新記卷第三（佚存叢書原本、D コマ2 巻首。コマ22 巻末題も「兩京新記卷第三」）",
+      "note": "底本A（正覺樓叢書本）の巻首表示は「卷第一」だが、内容は現存の巻第三残巻。巻次は D（佚存叢書本）の「卷第三」が本来の表示。原文は書き換えず校注候補とする。"
+    },
+    {
+      "id": "menbun-karan",
+      "topic": "京城之壯觀…面文賀蘭敏之",
+      "a": "寺内有碑，面丈，集蘭敏之寫金剛經陰文（底本A）",
+      "b_d": "寺内(內)有碑面文賀蘭敏之寫金剛經陰文（B／D コマ2）",
+      "note": "D コマ2 の畫像で「面文賀蘭敏之」を確認。A の「面丈」「集蘭」は「面文」「賀蘭」の誤刻または翻刻時の字形誤りと見られる（B も「面文賀蘭」）。原文は書き換えず校注候補とする。"
+    },
+    {
+      "id": "koutoku-bo",
+      "topic": "光德坊",
+      "a": "次南曰光德功。（底本A。ctext B も「光德功」）",
+      "d": "次南曰光德坊（D コマ6 左頁）",
+      "note": "D 畫像で「光德坊」を確認。A の「功」は「坊」の誤刻と見られる。原文は書き換えず校注候補とする。"
+    },
+    {
+      "id": "yobo-bo",
+      "topic": "陽坊",
+      "a": "次南曰陽坊坊西南卽京城之西南隅也。（底本A）",
+      "d": "次南曰陽坊　坊西南即京城之西南隅也（D コマ20 左頁、改行あり）",
+      "note": "D では「陽坊」の次に「坊西南…」と続き、「坊」の重複はない。A の「陽坊坊」は重文と見られる。なお坊名は底本系では「陽坊」とあり、「永陽坊」の「永」を欠く可能性があるが、推定補読は行わない。"
+    },
+    {
+      "id": "hangai-higashi",
+      "topic": "半己東",
+      "a": "半己東大莊嚴寺（底本A。D コマ20 も「半己東」）",
+      "b": "半已東大莊嚴寺（ctext B OCR）",
+      "note": "A と D は「己」で一致。B の「已」は OCR 誤認と見られる。"
+    },
+    {
+      "id": "end-postface-split",
+      "topic": "巻末の結語と跋の行分け",
+      "a": "（底本Aの最終段落は）右皇城西第三街之十三坊。題兩京新記後唐韋述撰。兩京新記五卷…（1段落）",
+      "d": "「右皇城西第三街之十三坊」と「題兩京新記後」は別行・別紙（D コマ22 左頁末尾〜コマ23 右頁冒頭）",
+      "note": "整形原文では最終段落を3行（結語／跋見出し／跋本文）に分割した。文字の增減はなく、連結すると底本の段落と一致する。"
+    },
+    {
+      "id": "kanju-note",
+      "topic": "卷首殘闕の割り注",
+      "a": "底本Aの表示テキストには「卷首殘闕」の注記なし（識典古籍APIの paragraph には lineType=2「卷首殘闕。」あり）",
+      "d": "D コマ2 に「卷首殘闕」の小字注記あり",
+      "note": "D の割り注は「卷首殘闕」として確認できる。A の表示テキストには含まれないため、整形原文には注記を補わない（校注候補として記録）。"
+    },
+    {
+      "id": "lacuna-count-suicho",
+      "topic": "隋初□□□三年の缺字數",
+      "a": "隋初□□□三年為獻后立為禪定寺（底本A、□3字）",
+      "b": "隋初□氾□一年為獻后立為禪定寺（ctext B OCR、□2字＋氾＋一）",
+      "d": "D コマ20 左頁は「隋初□□三年」程度に見える（□2字、要精査）",
+      "note": "缺字數が底本間で一致しない。A の□3字を保持し、D 畫像の再確認を要する。"
+    },
+    {
+      "id": "order-disorder",
+      "topic": "底本の錯簡（並べ替えは行わない）",
+      "a": "卷首（輔興坊〜大安坊）→「右皇城西之十三坊，朱雀街西之第四街，卽皇城第三街。」→「街西從北第一曰安定坊」以下、第四街が再出",
+      "d": "佚存叢書本系も同順（D コマ2 以下）",
+      "note": "尊經閣藏金澤文庫本の錯簡を佚存叢書本がそのまま刻したものとされる。所有者判斷により並べ替え・補完は行わず、現存の順序のまま收録する。"
+    }
+  ],
+  "stats": {
+    "line_count_total": 45,
+    "heading_count": 2,
+    "paragraph_count_body": 39,
+    "front_matter_lines": 4,
+    "front_matter_chars": 23,
+    "postface_lines": 2,
+    "postface_chars": 264,
+    "body_chars": 6730,
+    "body_han_chars": 5689,
+    "body_other_chars": 1041,
+    "file_chars_without_newlines": 7017,
+    "file_han_chars": 5942,
+    "section_count": 50,
+    "fang_count": 49,
+    "market_count": 1,
+    "prefix_before_first_section_chars": 52,
+    "prefix_before_first_section_han_chars": 46,
+    "lacuna_count_a": 83,
+    "lines": [
+      {
+        "line": 1,
+        "kind": "title",
+        "chars": 4,
+        "han_chars": 4
+      },
+      {
+        "line": 2,
+        "kind": "edition",
+        "chars": 8,
+        "han_chars": 8
+      },
+      {
+        "line": 3,
+        "kind": "volume_heading",
+        "chars": 7,
+        "han_chars": 7
+      },
+      {
+        "line": 4,
+        "kind": "author",
+        "chars": 4,
+        "han_chars": 4
+      },
+      {
+        "line": 5,
+        "kind": "body",
+        "chars": 286,
+        "han_chars": 249
+      },
+      {
+        "line": 6,
+        "kind": "body",
+        "chars": 27,
+        "han_chars": 23
+      },
+      {
+        "line": 7,
+        "kind": "body",
+        "chars": 122,
+        "han_chars": 103
+      },
+      {
+        "line": 8,
+        "kind": "body",
+        "chars": 42,
+        "han_chars": 38
+      },
+      {
+        "line": 9,
+        "kind": "body",
+        "chars": 74,
+        "han_chars": 63
+      },
+      {
+        "line": 10,
+        "kind": "body",
+        "chars": 315,
+        "han_chars": 258
+      },
+      {
+        "line": 11,
+        "kind": "body",
+        "chars": 73,
+        "han_chars": 59
+      },
+      {
+        "line": 12,
+        "kind": "body",
+        "chars": 90,
+        "han_chars": 72
+      },
+      {
+        "line": 13,
+        "kind": "body",
+        "chars": 21,
+        "han_chars": 18
+      },
+      {
+        "line": 14,
+        "kind": "body",
+        "chars": 60,
+        "han_chars": 53
+      },
+      {
+        "line": 15,
+        "kind": "body",
+        "chars": 307,
+        "han_chars": 261
+      },
+      {
+        "line": 16,
+        "kind": "body",
+        "chars": 44,
+        "han_chars": 38
+      },
+      {
+        "line": 17,
+        "kind": "body",
+        "chars": 17,
+        "han_chars": 15
+      },
+      {
+        "line": 18,
+        "kind": "body",
+        "chars": 303,
+        "han_chars": 257
+      },
+      {
+        "line": 19,
+        "kind": "body",
+        "chars": 302,
+        "han_chars": 253
+      },
+      {
+        "line": 20,
+        "kind": "body",
+        "chars": 314,
+        "han_chars": 274
+      },
+      {
+        "line": 21,
+        "kind": "body",
+        "chars": 309,
+        "han_chars": 265
+      },
+      {
+        "line": 22,
+        "kind": "body",
+        "chars": 302,
+        "han_chars": 259
+      },
+      {
+        "line": 23,
+        "kind": "body",
+        "chars": 319,
+        "han_chars": 279
+      },
+      {
+        "line": 24,
+        "kind": "body",
+        "chars": 304,
+        "han_chars": 260
+      },
+      {
+        "line": 25,
+        "kind": "body",
+        "chars": 303,
+        "han_chars": 257
+      },
+      {
+        "line": 26,
+        "kind": "body",
+        "chars": 311,
+        "han_chars": 267
+      },
+      {
+        "line": 27,
+        "kind": "body",
+        "chars": 309,
+        "han_chars": 257
+      },
+      {
+        "line": 28,
+        "kind": "body",
+        "chars": 36,
+        "han_chars": 29
+      },
+      {
+        "line": 29,
+        "kind": "body",
+        "chars": 307,
+        "han_chars": 247
+      },
+      {
+        "line": 30,
+        "kind": "body",
+        "chars": 26,
+        "han_chars": 17
+      },
+      {
+        "line": 31,
+        "kind": "body",
+        "chars": 75,
+        "han_chars": 60
+      },
+      {
+        "line": 32,
+        "kind": "body",
+        "chars": 324,
+        "han_chars": 279
+      },
+      {
+        "line": 33,
+        "kind": "body",
+        "chars": 86,
+        "han_chars": 76
+      },
+      {
+        "line": 34,
+        "kind": "body",
+        "chars": 48,
+        "han_chars": 43
+      },
+      {
+        "line": 35,
+        "kind": "body",
+        "chars": 314,
+        "han_chars": 255
+      },
+      {
+        "line": 36,
+        "kind": "body",
+        "chars": 326,
+        "han_chars": 272
+      },
+      {
+        "line": 37,
+        "kind": "body",
+        "chars": 54,
+        "han_chars": 48
+      },
+      {
+        "line": 38,
+        "kind": "body",
+        "chars": 46,
+        "han_chars": 38
+      },
+      {
+        "line": 39,
+        "kind": "body",
+        "chars": 93,
+        "han_chars": 77
+      },
+      {
+        "line": 40,
+        "kind": "body",
+        "chars": 31,
+        "han_chars": 27
+      },
+      {
+        "line": 41,
+        "kind": "body",
+        "chars": 344,
+        "han_chars": 285
+      },
+      {
+        "line": 42,
+        "kind": "body",
+        "chars": 54,
+        "han_chars": 47
+      },
+      {
+        "line": 43,
+        "kind": "body_close",
+        "chars": 12,
+        "han_chars": 11
+      },
+      {
+        "line": 44,
+        "kind": "postface_heading",
+        "chars": 6,
+        "han_chars": 6
+      },
+      {
+        "line": 45,
+        "kind": "postface",
+        "chars": 258,
+        "han_chars": 224
+      }
+    ]
+  }
+}
