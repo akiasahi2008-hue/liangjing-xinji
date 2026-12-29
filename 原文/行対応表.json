@@ -1,0 +1,3795 @@
+{
+  "stats": {
+    "total_lines": 377,
+    "heading_lines": 55,
+    "prose_lines": 310,
+    "poem_lines": 12,
+    "poem_count": 3,
+    "note_block_lines": 0,
+    "source_paragraphs": 45,
+    "sections": 53,
+    "sections_by_type": {
+      "front": 1,
+      "prefix": 1,
+      "articles": 50,
+      "postface": 1
+    },
+    "article_count": 50,
+    "source_chars": 7017,
+    "split_chars": 7017,
+    "restored_equal": true,
+    "split_rule": "見出し: 巻頭4行＋条見出し50＋跋見出し1＝55行。散文: 文末（。？！）で分割、括弧内は区切らない。本文中に引用された五言絶句3首（12句）は詩行に分割。"
+  },
+  "rows": [
+    {
+      "line_id": "L001",
+      "section_id": "S00",
+      "section": "巻頭",
+      "subsection": "",
+      "paragraph_no": 1,
+      "kind": "heading",
+      "text": "兩亰新記",
+      "split_basis": "巻頭の書名・刊記・巻見出し・撰者は原文の1行をそのまま見出し行とする"
+    },
+    {
+      "line_id": "L002",
+      "section_id": "S00",
+      "section": "巻頭",
+      "subsection": "",
+      "paragraph_no": 2,
+      "kind": "heading",
+      "text": "光緒七年仲冬重栞",
+      "split_basis": "巻頭の書名・刊記・巻見出し・撰者は原文の1行をそのまま見出し行とする"
+    },
+    {
+      "line_id": "L003",
+      "section_id": "S00",
+      "section": "巻頭",
+      "subsection": "",
+      "paragraph_no": 3,
+      "kind": "heading",
+      "text": "兩京新記卷第一",
+      "split_basis": "巻頭の書名・刊記・巻見出し・撰者は原文の1行をそのまま見出し行とする"
+    },
+    {
+      "line_id": "L004",
+      "section_id": "S00",
+      "section": "巻頭",
+      "subsection": "",
+      "paragraph_no": 4,
+      "kind": "heading",
+      "text": "唐韋述撰",
+      "split_basis": "巻頭の書名・刊記・巻見出し・撰者は原文の1行をそのまま見出し行とする"
+    },
+    {
+      "line_id": "L005",
+      "section_id": "S01",
+      "section": "巻首欠損部（前坊末尾）",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "prose",
+      "text": "京城之壯觀，寺内有碑，面丈，集蘭敏之寫金剛經陰文，寺僧懷仁集王羲之書寫太宗聖教序及高宗述聖記，爲時所重。",
+      "split_basis": "条の見出しより前の前坊末尾を文末（。？！）で分割（巻首欠損部）"
+    },
+    {
+      "line_id": "L006",
+      "section_id": "T01",
+      "section": "輔興坊",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "heading",
+      "text": "次東曰輔興坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L007",
+      "section_id": "T01",
+      "section": "輔興坊",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "prose",
+      "text": "東南隅金仙女官觀，景雲二年，睿宗第八女西城公主及第九女昌宗公主并出家，爲立二觀，改西城爲金仙，昌宗爲玉真，仍以公主湯沐邑爲二觀之□制度，造爲京城之華麗□。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L008",
+      "section_id": "T01",
+      "section": "輔興坊",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "prose",
+      "text": "西南隅玉真女官觀，本工部尚書莘國公竇誕宅，武太后時以其地爲崇先府。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L009",
+      "section_id": "T01",
+      "section": "輔興坊",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "prose",
+      "text": "景雲二年，爲玉真公主立爲觀。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L010",
+      "section_id": "T01",
+      "section": "輔興坊",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "prose",
+      "text": "事源物制，與金仙同。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L011",
+      "section_id": "T01",
+      "section": "輔興坊",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "prose",
+      "text": "此二觀南街，東當皇城之安福門，西出京城之開遠門，車馬往來，實爲繁會。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L012",
+      "section_id": "T01",
+      "section": "輔興坊",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "prose",
+      "text": "而二觀門樓綺榭，聳對通衢，西土夷夏自遠而至者，入城遙望，窅若天中。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L013",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "heading",
+      "text": "次南曰頒政坊",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L014",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 5,
+      "kind": "prose",
+      "text": "南門之東龍興寺，貞觀五年，太子承乾所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L015",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 6,
+      "kind": "prose",
+      "text": "西北隅本隋之慧雲寺，舊有佛殿，今見在，有鄭法輪之書跡。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L016",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 7,
+      "kind": "prose",
+      "text": "十字街東之北建法尼寺，隋開皇三年，坊人田通所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L017",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 7,
+      "kind": "prose",
+      "text": "隋文帝初移都，便出寺額一百枚於朝堂，下制云：有能修造，便任取之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L018",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 7,
+      "kind": "prose",
+      "text": "通孤貧孑然，唯有圜堵之室，乃發憤詣闕，請額而還，置於所居，柴門甕牖，上穿下漏。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L019",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 7,
+      "kind": "prose",
+      "text": "時陳臨賀王叔教母與鄰居，又捨宅以足之，其寺□漸營建也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L020",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 8,
+      "kind": "prose",
+      "text": "十字街北之東澄空尼寺，本工部尚書段綸之祖廟，貞觀十七年立爲真空寺，武太后改爲澄空寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L021",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 9,
+      "kind": "prose",
+      "text": "西北隅大崇福觀，本楊士宅，咸亨中爲太平公主立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L022",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 9,
+      "kind": "prose",
+      "text": "有道士劉寶槪者，京兆三原人，善講論，爲時所重。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L023",
+      "section_id": "T02",
+      "section": "頒政坊",
+      "subsection": "",
+      "paragraph_no": 9,
+      "kind": "prose",
+      "text": "垂拱中卒，御史中丞李嗣真臨弔哭，賦詩申意。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L024",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 9,
+      "kind": "heading",
+      "text": "次南曰布政坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L025",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "西門之南法海寺，本隋江南總管清水公賀秡華宅，開皇七年，爲□沙門法海捨宅，奏立爲寺，因以法海爲名。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L026",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "咸亨元年，寺内有英禪師□□見鬼。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L027",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "寺主沙門惠簡，嘗日晚，見二人行不踐地，入英房中。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L028",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "惠簡怪而問之，英曰：向秦莊襄王遣人傳語，飢虚甚久，以師大慈，從師乞一飱，并從者三百許人，勿辭勞費也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L029",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "吾已報云：後日晚食，當來，專相候也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L030",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "惠簡便以酒脯助之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L031",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "至時秦王果至，侍從甚衆，貴賤羅列，食甚急，謂英曰：弟子不食，八十年矣。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L032",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "英問其故，答曰：吾生時未有佛法，地下見責功德，吾但以放赦矜恤應之，以福薄，受罪未了，受此一飱，更□年矣。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L033",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "因指坐上人曰：此是白起，此是王翦，爲殺人多，受罪未了。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L034",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "又指一人云：是陳軫，爲多虚詐，亦受罪未了。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L035",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 10,
+      "kind": "prose",
+      "text": "英曰：王何不從索食，自受飢窘？",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L036",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 11,
+      "kind": "prose",
+      "text": "答曰：慈心人少，且餘人又不相見，吾貴人，又不可妄作禍祟，所以然也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L037",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 11,
+      "kind": "prose",
+      "text": "因指酒脯曰：寺主將來耶？",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L038",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 11,
+      "kind": "prose",
+      "text": "深有所媿。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L039",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 11,
+      "kind": "prose",
+      "text": "臨去，謂英曰：甚媿禪師，弟子有物在，卽這相償。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L040",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 12,
+      "kind": "prose",
+      "text": "城東通化門尖冢，是弟子墓，俗人不知，妄云呂不韋冢。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L041",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 12,
+      "kind": "prose",
+      "text": "英曰：往遭赤眉發掘，何得更有物在？",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L042",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 12,
+      "kind": "prose",
+      "text": "鬼曰：賊將麤物去，好者深，賊取不得，今見在。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L043",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 12,
+      "kind": "prose",
+      "text": "英曰：貧道出家，無用物處，必莫將來。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L044",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 12,
+      "kind": "prose",
+      "text": "言訖，揖謝而去。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L045",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 13,
+      "kind": "prose",
+      "text": "北門之東濟法寺，隋開皇二年，沙門法藏所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L046",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 14,
+      "kind": "prose",
+      "text": "十字街東之北明覺尼寺，本隋御史大夫裴藴宅，開皇中，太保河間王弘立爲寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L047",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 14,
+      "kind": "prose",
+      "text": "開皇七年鑄鐘，未擊自嗚，散騎常侍元行沖以贊其事焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L048",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "東北隅右金吾衛西南隅胡祅祠，武德四年所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L049",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "西域胡天神，佛經所謂摩醯。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L050",
+      "section_id": "T03",
+      "section": "布政坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "首羅也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L051",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "heading",
+      "text": "次南曰延壽坊",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L052",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "南門之西懿德寺，隋開皇六年，刑部尚書萬安公李圓通所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L053",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "神龍元年，中宗爲懿德太子追福，重加飾爲禪院。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L054",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "内有大石臼，重五百斤。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L055",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "隋末鄠縣人開法通，自終南社來。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L056",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "法通少出家，初極怯劣，同侶輕之，乃發憤乞願，壯健，晝夜不捨。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L057",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "後因晝寐樹下，口中延沫，流出三升。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L058",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "其母驚遽呼覺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L059",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "通曰：忽夢大人遺三馱薊，使通噉之，適噉一馱，便驚悟耳。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L060",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "自爾健壯特異，試舉大木石，不以爲困。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L061",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "此寺僧行戡，本稱膂力，通遂竊其袈裟，舉堂柱以壓之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L062",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "行戡望見驚異，盡力莫能取之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L063",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "通乃徐舉柱以取，衆大駭。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L064",
+      "section_id": "T04",
+      "section": "延壽坊",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "通力兼百人，時人咸伏以爲神力。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L065",
+      "section_id": "T05",
+      "section": "光德功",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "heading",
+      "text": "次南曰光德功。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L066",
+      "section_id": "T05",
+      "section": "光德功",
+      "subsection": "",
+      "paragraph_no": 15,
+      "kind": "prose",
+      "text": "東南隅京兆府廨，後魏武光四年置。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L067",
+      "section_id": "T05",
+      "section": "光德功",
+      "subsection": "",
+      "paragraph_no": 16,
+      "kind": "prose",
+      "text": "府内廨宇，并隋開皇中制度，其後隨事改作。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L068",
+      "section_id": "T05",
+      "section": "光德功",
+      "subsection": "",
+      "paragraph_no": 16,
+      "kind": "prose",
+      "text": "開元元年，孟温禮爲京兆尹，奏以贓贖錢脩理繕緝焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L069",
+      "section_id": "T05",
+      "section": "光德功",
+      "subsection": "",
+      "paragraph_no": 17,
+      "kind": "prose",
+      "text": "西南隅勝光寺，本隋幽州總管燕榮宅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L070",
+      "section_id": "T05",
+      "section": "光德功",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "寺西院有晝行僧及團花，貞觀初中□今王定所寫，爲京城所重十字街東之北慈悲寺，武德元年，高宗爲沙門曇獻所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L071",
+      "section_id": "T05",
+      "section": "光德功",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "初，曇獻屬隋，隋末饑饉，常以賑給貧乏爲事，故以慈悲爲名。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L072",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "heading",
+      "text": "次南曰延康坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L073",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "西南隅西明寺，本隋尚書令越國公楊素宅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L074",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "大業中，素子玄感誅，後没官。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L075",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "武德初爲萬春公主宅，貞觀中賜濮恭王。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L076",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "恭王死後，官市立寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L077",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "寺内有楊素舊井。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L078",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "玄感被誅，家人以金投井，後人窺見，鉤汲無所獲。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L079",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "今寺衆謂之靈井，在僧廚院内。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L080",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "初，楊素用事隋朝，奢僭過度，制造珍異，資貨儲積。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L081",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "有美姬，本陳太子舍人徐德言妻，卽陳主。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L082",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "叔寶之妹，才色冠代，在陳封樂昌公主。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L083",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "初與德言夫妻情義甚厚。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L084",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "屬陳氏將亡，德言垂泣謂妻曰：今國破家亡，必不相保。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L085",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 18,
+      "kind": "prose",
+      "text": "以子才色，必入帝王貴人家。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L086",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "我若死，幸無相忘；若生，亦不可復相見矣。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L087",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "雖然，共爲一信。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L088",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "乃擊破一鏡，各收其半。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L089",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "德言曰：子若入貴人家，幸將此鏡合於正月望日市中貨之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L090",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "若存，當冀志之知生死耳。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L091",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "及陳滅，其妻果爲隋軍所没。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L092",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "隋文以賜素，深爲素所寵嬖，爲營别院，恣其所欲。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L093",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "陳氏後令閹奴望日齎破鏡詣市，務令高價，果值德言。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L094",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "德言隨價便酬，引奴歸家，垂涕以告其故，并取己片鏡合之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L095",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "及寄其妻，題詩云：",
+      "split_basis": "詩の導入部を文末（。？！）で分割（散文）"
+    },
+    {
+      "line_id": "L096",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "poem",
+      "text": "鏡與人俱去，",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L097",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "poem",
+      "text": "鏡歸人不歸。",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L098",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "poem",
+      "text": "無復姮娥影，",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L099",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "poem",
+      "text": "空餘明月輝。",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L100",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "陳氏得鏡見詩，悲愴流涕，因不能飮食。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L101",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "素怪其慘悴，而問其故，具以事告。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L102",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "素慘然爲之改容，使召德言還其妻，并衣衾悉與之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L103",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "prose",
+      "text": "陳氏臨行，素邀令作詩敘别，固辭不免，乃爲絶句曰：",
+      "split_basis": "詩の導入部を文末（。？！）で分割（散文）"
+    },
+    {
+      "line_id": "L104",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "poem",
+      "text": "今日何遷次，",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L105",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "poem",
+      "text": "新官對舊官。",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L106",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "poem",
+      "text": "笑啼俱不敢，",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L107",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 19,
+      "kind": "poem",
+      "text": "方驗作人難。",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L108",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "時人哀陳氏之流落，而以素爲寬惠焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L109",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "東南隅靜法寺，隋開皇十年，右武侯大將軍、陳國公竇機立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L110",
+      "section_id": "T06",
+      "section": "延康坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "西院中有水浮閣，機弟璡爲母成安公主立，高一百五十尺，皆伐機園梨木充用焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L111",
+      "section_id": "T07",
+      "section": "崇賢坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "heading",
+      "text": "次南曰崇賢坊",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L112",
+      "section_id": "T07",
+      "section": "崇賢坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "十字街北之西大覺寺，開皇三年，文帝醫人周子祭所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L113",
+      "section_id": "T07",
+      "section": "崇賢坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "子祭家代方術，深爲隋主所重，其地本祭之佛堂也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L114",
+      "section_id": "T07",
+      "section": "崇賢坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "西門之南法明尼寺，開皇八年，長安富商王道賓捨宅所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L115",
+      "section_id": "T08",
+      "section": "延福坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "heading",
+      "text": "次南曰延福坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L116",
+      "section_id": "T08",
+      "section": "延福坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "西南隅紀國寺，開皇六年，獻皇后爲母紀國夫人崔氏所立也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L117",
+      "section_id": "T08",
+      "section": "延福坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "東南隅郯王府，舊新都寺，寺廢，今爲郯王府。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L118",
+      "section_id": "T09",
+      "section": "永安坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "heading",
+      "text": "次南曰永安坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L119",
+      "section_id": "T10",
+      "section": "敦義坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "heading",
+      "text": "次南曰敦義坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L120",
+      "section_id": "T11",
+      "section": "大通坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "heading",
+      "text": "次南曰大通坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L121",
+      "section_id": "T12",
+      "section": "大安坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "heading",
+      "text": "次南曰大安坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L122",
+      "section_id": "T12",
+      "section": "大安坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "坊南街抵京城之東面，右皇城西之十三坊，朱雀街西之第四街，卽皇城第三街。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L123",
+      "section_id": "T12",
+      "section": "大安坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "街西從北",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L124",
+      "section_id": "T13",
+      "section": "安定坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "heading",
+      "text": "第一曰安定坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L125",
+      "section_id": "T13",
+      "section": "安定坊",
+      "subsection": "",
+      "paragraph_no": 20,
+      "kind": "prose",
+      "text": "東南隅千福寺，本章懷太子宅，咸亨四年，拾宅立爲寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L126",
+      "section_id": "T13",
+      "section": "安定坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "西南隅福林寺，武德元年所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L127",
+      "section_id": "T13",
+      "section": "安定坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "東北隅五通觀，隋開皇八年，爲道士焦子順所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L128",
+      "section_id": "T13",
+      "section": "安定坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "子順能驅使鬼神，受諸符錄，預告隋文受命之應。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L129",
+      "section_id": "T13",
+      "section": "安定坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "及卽位，授上開府、永安公、徐州刺史，固辭。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L130",
+      "section_id": "T13",
+      "section": "安定坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "常咨謀軍國，出臥内。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L131",
+      "section_id": "T13",
+      "section": "安定坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "帝恐其往還疲頓，令選近於此立觀，仍以五通爲名焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L132",
+      "section_id": "T14",
+      "section": "休祥坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "heading",
+      "text": "次南曰休祥坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L133",
+      "section_id": "T14",
+      "section": "休祥坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "東北隅崇福寺，本開府儀同三司、觀國公楊恭仁宅，咸亨元年，以武皇后外氏故宅立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L134",
+      "section_id": "T14",
+      "section": "休祥坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "東南隅萬善尼寺，周宣帝大象二年立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L135",
+      "section_id": "T14",
+      "section": "休祥坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "開皇二年，度周氏皇后嬪御己下千餘人爲尼以處之也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L136",
+      "section_id": "T14",
+      "section": "休祥坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "寺西昭成尼寺，先天二年，爲昭成皇后立爲昭成寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L137",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "heading",
+      "text": "次南曰金城坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L138",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "本漢博望苑之地。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L139",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "初移都，割以爲坊，百姓分地板築土中，見金欲取，便以事上聞。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L140",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "隋文曰：此朕之金城之化，因以金城爲坊名。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L141",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 21,
+      "kind": "prose",
+      "text": "北門有漢戾園，卽戾太子史良娣墓，宣帝改葬於此。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L142",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "其地本曰亭園。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L143",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "東南漢博望苑，漢武帝爲戾太子立，本□門外道之東也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L144",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "東南隅開善尼寺，隋開皇中，宮人陳宣華、蔡容華二人所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L145",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "西南隅會昌寺，義寧元年，義師入關，太宗頓兵於此，武德元年，因立此寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L146",
+      "section_id": "T15",
+      "section": "金城坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "十字街之南東樂善寺，開皇六年，尉遲逈孫大師爲其祖所立焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L147",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "heading",
+      "text": "次南曰醴泉坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L148",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "開皇初築此坊，忽聞金石之聲，因掘得甘泉七所，飮者疾瘉，因以名坊及寺焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L149",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "西南隅三洞女官觀。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L150",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "隋開皇七年所立也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L151",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "觀北妙勝尼寺，開皇三年，周平原公主所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L152",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "十字街北之西醴泉寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L153",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "初，隋文此置醴泉監，以甘泉水供御。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L154",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "開皇十三年，廢監立寺焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L155",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "十字街南之東波斯胡寺，儀鳳二年，波斯王畢路斯奏請於此置波斯寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L156",
+      "section_id": "T16",
+      "section": "醴泉坊",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "西北隅秡祠。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L157",
+      "section_id": "T17",
+      "section": "西市",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "heading",
+      "text": "次南曰西市，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L158",
+      "section_id": "T17",
+      "section": "西市",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "隋曰利人市。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L159",
+      "section_id": "T17",
+      "section": "西市",
+      "subsection": "",
+      "paragraph_no": 22,
+      "kind": "prose",
+      "text": "南北盡兩坊之地，隸太府寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L160",
+      "section_id": "T17",
+      "section": "西市",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "市内店肆如東市之制。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L161",
+      "section_id": "T17",
+      "section": "西市",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "市署前有大衣行，雜糅貨賣之所，記言反説，不可解識。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L162",
+      "section_id": "T17",
+      "section": "西市",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "市西北有溝池，以爲放生之所。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L163",
+      "section_id": "T17",
+      "section": "西市",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "池側有佛堂，皆沙門法成所造。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L164",
+      "section_id": "T17",
+      "section": "西市",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "市署前有市令載敏碑，蒲州司兵徐彦伯爲其父也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L165",
+      "section_id": "T18",
+      "section": "懷遠坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "heading",
+      "text": "次南曰懷遠坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L166",
+      "section_id": "T18",
+      "section": "懷遠坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "東南隅大雲經寺，開皇四年，文帝爲沙門法經所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L167",
+      "section_id": "T18",
+      "section": "懷遠坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "寺内有二浮閣，東西相值，隋文帝立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L168",
+      "section_id": "T18",
+      "section": "懷遠坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "塔内有鄭法倫、田僧亮、揚契丹畫跡，及巧工韓伯通素作佛像，故以三絶爲名。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L169",
+      "section_id": "T18",
+      "section": "懷遠坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "十字街東之北功德尼寺，隋開皇七年，周宣帝女細要公主所立，武德中移於此。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L170",
+      "section_id": "T18",
+      "section": "懷遠坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "次南曰成當往及經畢，開元四年八十一卒。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L171",
+      "section_id": "T18",
+      "section": "懷遠坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "給事中中裴子餘爲其碑文，左衛長史郭謙光八分書之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L172",
+      "section_id": "T19",
+      "section": "永遠坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "heading",
+      "text": "次南曰永遠坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L173",
+      "section_id": "T20",
+      "section": "道德坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "heading",
+      "text": "次南曰道德坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L174",
+      "section_id": "T20",
+      "section": "道德坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "隋有澄虚觀，武德中廢。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L175",
+      "section_id": "T21",
+      "section": "光行坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "heading",
+      "text": "次南曰光行坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L176",
+      "section_id": "T22",
+      "section": "延祚坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "heading",
+      "text": "次南曰延祚坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L177",
+      "section_id": "T22",
+      "section": "延祚坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "坊南街抵京城之南右朱雀街西九坊。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L178",
+      "section_id": "T22",
+      "section": "延祚坊",
+      "subsection": "",
+      "paragraph_no": 23,
+      "kind": "prose",
+      "text": "朱雀街西第二街，此當皇城南面之含光門。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L179",
+      "section_id": "T22",
+      "section": "延祚坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "街西從此。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L180",
+      "section_id": "T23",
+      "section": "太平坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "heading",
+      "text": "第一曰太平坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L181",
+      "section_id": "T23",
+      "section": "太平坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "西南隅温國寺，景龍九年，煬帝爲温主立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L182",
+      "section_id": "T23",
+      "section": "太平坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "寺内淨土院，爲京城之最妙。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L183",
+      "section_id": "T23",
+      "section": "太平坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "西門之北定水寺，隋開皇十年，荆州總管上明公楊紀爲禪師慧能所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L184",
+      "section_id": "T23",
+      "section": "太平坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "東南隅舒王□名宅，今爲户部尚書尹思貞居之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L185",
+      "section_id": "T24",
+      "section": "通義坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "heading",
+      "text": "次南曰通義坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L186",
+      "section_id": "T24",
+      "section": "通義坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "西南隅興聖尼寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L187",
+      "section_id": "T24",
+      "section": "通義坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "高祖潛龍舊宅，武德元年，以爲通義宫。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L188",
+      "section_id": "T24",
+      "section": "通義坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "六年，高祖臨幸，大宴群臣，引見隣里父老，班賜有差。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L189",
+      "section_id": "T24",
+      "section": "通義坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "貞觀元年立爲寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L190",
+      "section_id": "T24",
+      "section": "通義坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "高祖寢堂今見在。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L191",
+      "section_id": "T24",
+      "section": "通義坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "景雲二年，寢堂前枯柿樹忽更生，枝條鬱茂如故，有敕封植焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L192",
+      "section_id": "T25",
+      "section": "興化坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "heading",
+      "text": "次南曰興化坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L193",
+      "section_id": "T25",
+      "section": "興化坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "西南隅空觀寺，隋開皇七年，右衛大將軍、駙馬都尉、洵陽公元孝矩捨宅立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L194",
+      "section_id": "T25",
+      "section": "興化坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "西門之北，今邠王守禮宅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L195",
+      "section_id": "T25",
+      "section": "興化坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "宅南隔街有邠王府。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L196",
+      "section_id": "T26",
+      "section": "崇德坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "heading",
+      "text": "次南曰崇德坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L197",
+      "section_id": "T26",
+      "section": "崇德坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "西南隅崇聖寺，隋仁壽元年，秦孝王俊捨宅所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L198",
+      "section_id": "T26",
+      "section": "崇德坊",
+      "subsection": "",
+      "paragraph_no": 24,
+      "kind": "prose",
+      "text": "東北隅證果尼寺，隋開皇二年立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L199",
+      "section_id": "T27",
+      "section": "懷真坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "heading",
+      "text": "次南曰懷真坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L200",
+      "section_id": "T27",
+      "section": "懷真坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "西南隅御史大夫樂思晦宅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L201",
+      "section_id": "T28",
+      "section": "宣義坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "heading",
+      "text": "次南曰宣義坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L202",
+      "section_id": "T29",
+      "section": "豐安坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "heading",
+      "text": "次南曰豐安坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L203",
+      "section_id": "T30",
+      "section": "昌明坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "heading",
+      "text": "次南曰昌明坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L204",
+      "section_id": "T31",
+      "section": "安樂坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "heading",
+      "text": "次南曰安樂坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L205",
+      "section_id": "T31",
+      "section": "安樂坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "坊南街抵京城之南面，右朱雀街西第二街九坊。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L206",
+      "section_id": "T31",
+      "section": "安樂坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "朱雀街西之第三街，卽皇城西之第一街。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L207",
+      "section_id": "T31",
+      "section": "安樂坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "南出安化門，北出芳林門，入苑街西從北。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L208",
+      "section_id": "T32",
+      "section": "循德坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "heading",
+      "text": "第一曰循德坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L209",
+      "section_id": "T32",
+      "section": "循德坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "西北隅興福寺，本左領軍大將軍、彭國公王君廓宅，貞觀八年，太宗爲穆皇后竇氏追福，立制度華麗焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L210",
+      "section_id": "T32",
+      "section": "循德坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "武太后移住東都，至坊北隅，牛住不行，牽□益重，其尼拜咒便動，至都，置於天堂供養。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L211",
+      "section_id": "T32",
+      "section": "循德坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "後天堂災，因是燼滅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L212",
+      "section_id": "T33",
+      "section": "通軌坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "heading",
+      "text": "次南曰通軌坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L213",
+      "section_id": "T34",
+      "section": "歸義坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "heading",
+      "text": "次南曰歸義坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L214",
+      "section_id": "T34",
+      "section": "歸義坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "全一坊，隋蜀王秀宅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L215",
+      "section_id": "T34",
+      "section": "歸義坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "隋文帝以京城南面闊遠，恐竟虚耗，乃使諸子并於南郭立第。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L216",
+      "section_id": "T34",
+      "section": "歸義坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "時秀有寵，封土殷富，起第最華，今周垣舊迹見在。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L217",
+      "section_id": "T34",
+      "section": "歸義坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "prose",
+      "text": "秀死後，□宮，今爲家令寺園。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L218",
+      "section_id": "T35",
+      "section": "昭行坊",
+      "subsection": "",
+      "paragraph_no": 25,
+      "kind": "heading",
+      "text": "次南曰昭行坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L219",
+      "section_id": "T35",
+      "section": "昭行坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "坊南街抵京城之南面，右皇城西之第二街之十一坊及西市。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L220",
+      "section_id": "T35",
+      "section": "昭行坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "朱雀街西第五街，卽皇城西第三街。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L221",
+      "section_id": "T35",
+      "section": "昭行坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "街西從北。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L222",
+      "section_id": "T36",
+      "section": "修真坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "heading",
+      "text": "第一曰修真坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L223",
+      "section_id": "T36",
+      "section": "修真坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "今坊之南門門扉卽周之太廟門板也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L224",
+      "section_id": "T36",
+      "section": "修真坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "坊内有漢靈臺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L225",
+      "section_id": "T36",
+      "section": "修真坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "漢平帝元始四年所立，望雲物之所。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L226",
+      "section_id": "T36",
+      "section": "修真坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "今餘趾高五尺，周迴一百二十步。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L227",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "heading",
+      "text": "次南曰普寧坊",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L228",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "南街，西出通開遠門。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L229",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "坊西街有漢大學餘趾。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L230",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "其地本長安故城南安門之外焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L231",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "次東漢辟雍，漢元始四年所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L232",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "東南隅東明觀，明慶元年，孝敬升儲所立，規度□西明之制，長廊廣殿，圖晝雕刻，道家館舍，無以爲比。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L233",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "觀内有道士馮黃庭碑，又有道士巴西李榮碑，永樂李正己爲其父也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L234",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "十字街東之北靈化寺，隋開皇二年，沙門善告所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L235",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 26,
+      "kind": "prose",
+      "text": "其地本告之宅，講堂□有古冢，不詳姓名，高五丈，僧徒射暮□人，儀仗偉然，乘白馬，著白袴褶，翼從甚衆。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L236",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "或有墾掘冢土，多見災異焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L237",
+      "section_id": "T37",
+      "section": "普寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "西北隅秡祠。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L238",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "heading",
+      "text": "次南曰義寧坊",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L239",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "南門之東化度寺，隋左僕射齊國公高潁宅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L240",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "開皇三年，熲捨宅奏立爲寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L241",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "時有沙門信行自山東來，潁立院以處之，乃撰三階集三十餘卷，大率以精苦忍辱爲宗，言人有三等，賢、愚、中庸，今並教之，故以三階爲名。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L242",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "其化頗行，故爲化度寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L243",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "寺内有無盡藏院，卽信行所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L244",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "京城施捨，後漸崇盛。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L245",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "貞觀之後，錢帛金繡，積聚不可勝數。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L246",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "常使名僧監藏，供天下伽藍修理。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L247",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "藏内所供天下伽藍修理，燕、涼、蜀、趙，咸來取給，每日所出，亦不勝數。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L248",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "或有舉便，亦不作文約，但往至期還送而已。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L249",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "貞觀中，有裴玄智，戒行修謹，入寺灑掃。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L250",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "十數年間，寺内徒衆以其行無玷缺，使守此藏。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L251",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 27,
+      "kind": "prose",
+      "text": "後密盜黄金，前後所漸，略不知數，寺衆莫之知也，□便不還。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L252",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 28,
+      "kind": "prose",
+      "text": "衆驚觀。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L253",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 28,
+      "kind": "prose",
+      "text": "其寢房内題詩云：",
+      "split_basis": "詩の導入部を文末（。？！）で分割（散文）"
+    },
+    {
+      "line_id": "L254",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 28,
+      "kind": "poem",
+      "text": "將軍遣狼□，",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L255",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 28,
+      "kind": "poem",
+      "text": "放置狗前頭。",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L256",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 28,
+      "kind": "poem",
+      "text": "自非阿羅漢，",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L257",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 28,
+      "kind": "poem",
+      "text": "誰能免作偷？",
+      "split_basis": "五言絶句の詩行として1句1行に分割（原文の読点・句点をそのまま保持）"
+    },
+    {
+      "line_id": "L258",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "竟不知所。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L259",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "武太后移此藏於東都福先寺，天下物口，遂不復集，乃還移舊所。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L260",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "開元元年，敕令毁除，所有錢帛，供京城諸寺修緝毁壞，其事遂廢。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L261",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "西北隅積善尼寺，隋開皇十二年，左僕射高潁妻賀拔氏所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L262",
+      "section_id": "T38",
+      "section": "義寧坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "其地本賀拔氏之别第，十字街東之北，波斯胡寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L263",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "heading",
+      "text": "次南曰居德坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L264",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "南街西出，通金光門。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L265",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "坊内隋有依法寶岸凝觀寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L266",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "大業中口。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L267",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "時凝觀寺有僧法慶□□□□紵像，未成恭死。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L268",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "時寶昌寺僧大智同日亦卒，三日□□去，見官曹室殿上有一□□，若王者，見法慶在前，有一像忽來，爲殿上人曰：慶□我□□，何乃令死。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L269",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "便檢之，簿云：慶食書而命未終，殿上□□口給荷葉，巳終其年。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L270",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "言訖而忽失所在。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L271",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 29,
+      "kind": "prose",
+      "text": "大智便蘇，衆異之，乃往凝觀寺問慶，時亦蘇，説□□問，遂不復能，令每日朝進荷葉而拔。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L272",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 30,
+      "kind": "prose",
+      "text": "齊時進八□，知□終身，周流請乞，以成其□□，今見在。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L273",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 31,
+      "kind": "prose",
+      "text": "光天寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L274",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 31,
+      "kind": "prose",
+      "text": "文渭南人單道琮，永徽中因病風，瘉後便皆食具，不復經口，但噉土飮水，以終其身。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L275",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 31,
+      "kind": "prose",
+      "text": "時人謂□人□也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L276",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 31,
+      "kind": "prose",
+      "text": "東南隅光天寺□□□漢圜丘餘趾，光天元年改爲光天寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L277",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "西北隅普□寺，開皇七年，突厥開府儀同三司鮮于遵義捨宅立寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L278",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "傅□□磨帝，西域胡人，善咒術，常咒枯楊，使生枝葉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L279",
+      "section_id": "T39",
+      "section": "居德坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "南門之西奉恩寺，本將軍尉遲樂宅，神龍二年立爲寺也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L280",
+      "section_id": "T40",
+      "section": "群賢坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "heading",
+      "text": "次南曰群賢坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L281",
+      "section_id": "T40",
+      "section": "群賢坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "東門之南，直長受坊。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L282",
+      "section_id": "T40",
+      "section": "群賢坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "西南隅長安縣廨，去府六里。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L283",
+      "section_id": "T40",
+      "section": "群賢坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "南門之東永泰寺，神龍中，中宗爲永泰公主追福所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L284",
+      "section_id": "T40",
+      "section": "群賢坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "寺内東精舍有隋中大夫鄭法士畫釋迦滅度之變。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L285",
+      "section_id": "T40",
+      "section": "群賢坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "左口廊有滕王庫，真李雅畫聖僧之跡也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L286",
+      "section_id": "T40",
+      "section": "群賢坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "北門之東大法寺，武德中，左光祿大夫囗遠所立焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L287",
+      "section_id": "T40",
+      "section": "群賢坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "十字街西之北崇義寺，武德二年，桂陽公主爲駙馬趙慈景所立焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L288",
+      "section_id": "T41",
+      "section": "嘉會坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "heading",
+      "text": "次南曰嘉會坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L289",
+      "section_id": "T41",
+      "section": "嘉會坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "西南隅裒義寺，本隋大保吳武公尉遲剛宅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L290",
+      "section_id": "T41",
+      "section": "嘉會坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "初，剛兄迥置妙象寺於故都城中，移都後，剛捨宅復立於此，改名裒義寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L291",
+      "section_id": "T41",
+      "section": "嘉會坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "其殿堂□宇，并故都舊寺之材木。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L292",
+      "section_id": "T41",
+      "section": "嘉會坊",
+      "subsection": "",
+      "paragraph_no": 32,
+      "kind": "prose",
+      "text": "十字街西之北靈安寺，武德三年，高祖爲衛懷王玄霸所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L293",
+      "section_id": "T42",
+      "section": "永平坊",
+      "subsection": "",
+      "paragraph_no": 33,
+      "kind": "heading",
+      "text": "次南曰永平坊",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L294",
+      "section_id": "T42",
+      "section": "永平坊",
+      "subsection": "",
+      "paragraph_no": 33,
+      "kind": "prose",
+      "text": "東門之北宣化尼寺，隋開皇五年，周昌樂公主及駙馬都尉尉遲安捨宅立寺門金剛上人雍法雅所制，頗有靈跡。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L295",
+      "section_id": "T42",
+      "section": "永平坊",
+      "subsection": "",
+      "paragraph_no": 33,
+      "kind": "prose",
+      "text": "有一尼，常傾心供養。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L296",
+      "section_id": "T42",
+      "section": "永平坊",
+      "subsection": "",
+      "paragraph_no": 33,
+      "kind": "prose",
+      "text": "□心尼寺，開皇八年，宮者儀同宋祥捨宅所立也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L297",
+      "section_id": "T42",
+      "section": "永平坊",
+      "subsection": "",
+      "paragraph_no": 34,
+      "kind": "prose",
+      "text": "十字街之北真化經寺，開皇十年，冀州剌史馮臘捨宅所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L298",
+      "section_id": "T42",
+      "section": "永平坊",
+      "subsection": "",
+      "paragraph_no": 34,
+      "kind": "prose",
+      "text": "東南隅中宗昭容上官氏宅，今爲南陽縣主所居之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L299",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "heading",
+      "text": "次南曰懷德坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L300",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "□門之東，舊有富商鄭鳳熾宅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L301",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "鳳熾肩高背曲，有似駱駝，時人號爲鄭駱駝。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L302",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "其家巨富，金玉資貨，不可勝計，常與朝貴遊往，因是勢傾朝市，邸店田宅，遍滿海内。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L303",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "其家男女婢僕，□□玉食服用器物，皆盡一時之□。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L304",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "常嫁女娶婦，□請朝士拜，常賓客數百人，衆皆愕然，不知孰是。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L305",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "□婦又嘗謁見□高祖，請市終南山，山中每樹□絹一疋。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L306",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "自云：山樹雖盡，而臣絹未竭，事雖不行，終爲貴賤之所驚。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L307",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "後犯事，流瓜州，會赦還。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L308",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "及卒，後子漸以窮迫。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L309",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "又有富商王元寶者，年老好戲謔，出入市里，爲人所知。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L310",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "時人以錢文有元寶字，因呼錢爲王老焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L311",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "西南隅羅漢寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L312",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "開皇六年，雍州牧楚公豆盧勣所立也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L313",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "□□之先，問周、隋間房氏知名曰，皆云是從祖從叔。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L314",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 35,
+      "kind": "prose",
+      "text": "次日豐邑公相與公遠近，亦云是族叔。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L315",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "其人大笑曰：公是方相姪兒，只可嚇鬼，何爲誑人？",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L316",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "自是大媿，遂無矜誑矣。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L317",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "東北隅淨虚觀，開皇七年，隋文帝爲道士□呂所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L318",
+      "section_id": "T43",
+      "section": "懷德坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "呂卻穀練氣，故以淨虚爲名。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L319",
+      "section_id": "T44",
+      "section": "待賢坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "heading",
+      "text": "次南曰待賢坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L320",
+      "section_id": "T44",
+      "section": "待賢坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "此坊隋初立，天下諸州朝集使邸，故以待賢名之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L321",
+      "section_id": "T44",
+      "section": "待賢坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "東北隅會聖觀，開皇七年，隋文帝爲秦王孝俊所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L322",
+      "section_id": "T45",
+      "section": "淳和坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "heading",
+      "text": "□南曰淳和坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L323",
+      "section_id": "T45",
+      "section": "淳和坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "東南隅隱太子廟。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L324",
+      "section_id": "T46",
+      "section": "常安坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "heading",
+      "text": "次南曰常安坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L325",
+      "section_id": "T46",
+      "section": "常安坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "東南隅章懷太子廟，神龍中所立也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L326",
+      "section_id": "T47",
+      "section": "和平坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "heading",
+      "text": "次南曰和平坊。",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L327",
+      "section_id": "T47",
+      "section": "和平坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "坊内南北街之東築大莊嚴寺，街西口總持寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L328",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "heading",
+      "text": "次南曰陽坊坊",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L329",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "西南卽京城之西南隅也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L330",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "半己東大莊嚴寺，隋初□□□三年，爲獻后立爲禪定寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L331",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "宇文愷以京城西有昆明池，地勢微下，乃奏於此建木浮圖，高三百三十仞，周匝百二十步。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L332",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "寺内複殿重廊，天下伽藍之盛，莫與爲比。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L333",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 36,
+      "kind": "prose",
+      "text": "大業末，此寺有僧智興□□□□□□□十字街西之北辨才寺，本鄭孝王亮，隋代舊宅。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L334",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 37,
+      "kind": "prose",
+      "text": "亮子司空淮安王神通，以開皇十年爲沙門智疑立此寺於群賢坊，以智疑辨才不滯，因名寺焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L335",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 37,
+      "kind": "prose",
+      "text": "武德二年，移於此東門之北。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L336",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 38,
+      "kind": "prose",
+      "text": "慧日寺，開皇六年立，本富商張通宅，捨而立寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L337",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 38,
+      "kind": "prose",
+      "text": "通妻陶氏，常於西市鬻飯，精而價賤，時人呼爲陶寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L338",
+      "section_id": "T48",
+      "section": "陽坊坊",
+      "subsection": "",
+      "paragraph_no": 39,
+      "kind": "prose",
+      "text": "寺内有九層浮圖，一百五十尺，貞觀三年，沙門道□所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L339",
+      "section_id": "T49",
+      "section": "崇化坊",
+      "subsection": "",
+      "paragraph_no": 39,
+      "kind": "heading",
+      "text": "次南曰崇化坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L340",
+      "section_id": "T49",
+      "section": "崇化坊",
+      "subsection": "",
+      "paragraph_no": 39,
+      "kind": "prose",
+      "text": "東南隅龍興觀，貞觀五年，太子承乾有疾，敕道士秦英祈禱獲愈，遂立此觀。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L341",
+      "section_id": "T49",
+      "section": "崇化坊",
+      "subsection": "",
+      "paragraph_no": 39,
+      "kind": "prose",
+      "text": "垂拱中，有道士成玄英長於言論，著□老數部，行於時也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L342",
+      "section_id": "T49",
+      "section": "崇化坊",
+      "subsection": "",
+      "paragraph_no": 40,
+      "kind": "prose",
+      "text": "東門之北經行寺，本長安令屈突蓋宅，開皇十年，邑人張緒市所立焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L343",
+      "section_id": "T49",
+      "section": "崇化坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "西南隅淨樂尼寺，隋開皇六年所立。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L344",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "heading",
+      "text": "次南曰豐邑坊，",
+      "split_basis": "条の見出し（次南曰X坊 等＋直後の句読点1字）を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L345",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "南街西通□平門。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L346",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "此坊多假賃方相送喪之具。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L347",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "武德中，有一人姓房，好自矜門閥，朝廷衣冠皆認以爲近屬。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L348",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "有一人惡其如此，設便云：三途六趣，聞此解脱。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L349",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "時仲冬寒烈，掌中凝□，□□告倦。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L350",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "後寺僧三果有元住待賢坊，因從煬帝南幸，忽成夢其妻曰：吾至彭城，不達病死，生於地獄，艱苦常備口。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L351",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "今日初聞禪定寺智興師明鐘響徹地獄，同受苦者，一時解免，今得託生，思報其恩，□具絹與之。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L352",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "妻覺不信，又夢如初。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L353",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "妻辭以家貧，無所得絹，答曰：有吏枉得絹三十疋，不合得用。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L354",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "今吾將來，置於後牀，與是足矣。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L355",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "妻驚覺，持火照牀，果得絹三十疋。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L356",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "遂發哀，持絹送寺，數日而凶問至。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L357",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "武德元年，改爲莊嚴寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L358",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 41,
+      "kind": "prose",
+      "text": "半己西大總持寺，隋大業元年，煬帝爲父文帝立，初名禪定寺，制度與莊嚴同，亦有木浮圖，高下與西浮圖不異。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L359",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 42,
+      "kind": "prose",
+      "text": "武德元年，改爲總持寺。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L360",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 42,
+      "kind": "prose",
+      "text": "今莊嚴、總持卽隋文獻后宮之號。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L361",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 42,
+      "kind": "prose",
+      "text": "二寺門額并少詹事殷令名所書。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L362",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 42,
+      "kind": "prose",
+      "text": "竹林傳云隋代所賜，至今儼然。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L363",
+      "section_id": "T50",
+      "section": "豐邑坊",
+      "subsection": "",
+      "paragraph_no": 43,
+      "kind": "prose",
+      "text": "右皇城西第三街之十三坊。",
+      "split_basis": "巻末結語を文末（。？！）で分割（条50に所属）"
+    },
+    {
+      "line_id": "L364",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 44,
+      "kind": "heading",
+      "text": "題兩京新記後",
+      "split_basis": "跋の見出し「題兩京新記後」を原文から切り出して見出し化（文字は変更なし）"
+    },
+    {
+      "line_id": "L365",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "唐韋述撰。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L366",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "兩京新記五卷，宋史藝文志著于錄。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L367",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "予偶得古鈔本一册，乃其第三卷，而首又闕數紙焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L368",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "卷尾題云寫金澤文庫本。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L369",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "則是書之流播此間舊矣。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L370",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "但其不完，殊爲可惜已。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L371",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "彼中撰著，援引此書者絶罕，唯宋程大昌雍錄、明郎瑛七修類稿嘗一及之，而其他無見也，則疑其佚於彼。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L372",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "焉。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L373",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "及讀清人朱彝尊書熙寧長安志後云：東西京記世無完書，乃識其書雖存而非完本矣。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L374",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "安知彼之所佚，非我之所存乎？",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L375",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "嗚呼！",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L376",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "唐代遺風，傳世者罕，斷簡賸策，固在可珍，况兩京當時之盛，亦可因以槪見，則在好古者尤所宜珍尚焉者，抑亦睹隻羽片鱗，以想夫龍鳳之姿也。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    },
+    {
+      "line_id": "L377",
+      "section_id": "S02",
+      "section": "跋",
+      "subsection": "",
+      "paragraph_no": 45,
+      "kind": "prose",
+      "text": "己未秋八月小盡日，天瀑識。",
+      "split_basis": "文末（。？！）で分割。括弧内は区切らない"
+    }
+  ]
+}

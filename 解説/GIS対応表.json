@@ -1,0 +1,2670 @@
+{
+  "title": "唐長安ミクロGIS 既存施設・坊との対応表",
+  "source": "唐長安ミクロGIS: ../長安志/map/data/places.json（施設700件）・fang.json（坊109件）を読み取り参照",
+  "summary": {
+    "坊": {
+      "total": 50,
+      "matched": 49,
+      "gis_unlisted": 1
+    },
+    "寺観": {
+      "total": 76,
+      "matched": 62,
+      "gis_unlisted": 14
+    },
+    "邸宅・官署": {
+      "total": 29,
+      "matched": 9,
+      "gis_unlisted": 20
+    },
+    "all": {
+      "total": 155,
+      "matched": 120,
+      "gis_unlisted": 35
+    }
+  },
+  "rows": [
+    {
+      "name": "輔興坊",
+      "category": "坊",
+      "sections": [
+        "輔興坊"
+      ],
+      "refs_compact": "L006–L012",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-074",
+      "fang_name": "輔興坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "頒政坊",
+      "category": "坊",
+      "sections": [
+        "頒政坊"
+      ],
+      "refs_compact": "L013–L023",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-075",
+      "fang_name": "頌政坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「頒政坊」、GIS「頌政坊」（表記の揺れ）。"
+    },
+    {
+      "name": "布政坊",
+      "category": "坊",
+      "sections": [
+        "布政坊"
+      ],
+      "refs_compact": "L024–L050",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-076",
+      "fang_name": "布政坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "延壽坊",
+      "category": "坊",
+      "sections": [
+        "延壽坊"
+      ],
+      "refs_compact": "L051–L064",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-077",
+      "fang_name": "延夀坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「延壽坊」、GIS「延夀坊」（異体字）。"
+    },
+    {
+      "name": "光德功",
+      "category": "坊",
+      "sections": [
+        "光德功"
+      ],
+      "refs_compact": "L065–L071",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-078",
+      "fang_name": "光徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝は原文「光德功」だが、D（佚存叢書本）は「光德坊」。GISは光徳坊。"
+    },
+    {
+      "name": "延康坊",
+      "category": "坊",
+      "sections": [
+        "延康坊"
+      ],
+      "refs_compact": "L072–L110",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-079",
+      "fang_name": "延康坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "崇賢坊",
+      "category": "坊",
+      "sections": [
+        "崇賢坊"
+      ],
+      "refs_compact": "L111–L114",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-080",
+      "fang_name": "崇賢坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "延福坊",
+      "category": "坊",
+      "sections": [
+        "延福坊"
+      ],
+      "refs_compact": "L115–L117",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-081",
+      "fang_name": "延福坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "永安坊",
+      "category": "坊",
+      "sections": [
+        "永安坊"
+      ],
+      "refs_compact": "L118",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-082",
+      "fang_name": "永安坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "敦義坊",
+      "category": "坊",
+      "sections": [
+        "敦義坊"
+      ],
+      "refs_compact": "L119",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-083",
+      "fang_name": "敦義坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "大通坊",
+      "category": "坊",
+      "sections": [
+        "大通坊"
+      ],
+      "refs_compact": "L120",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-084",
+      "fang_name": "大通坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "大安坊",
+      "category": "坊",
+      "sections": [
+        "大安坊"
+      ],
+      "refs_compact": "L121–L123",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-085",
+      "fang_name": "大安坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "安定坊",
+      "category": "坊",
+      "sections": [
+        "安定坊"
+      ],
+      "refs_compact": "L124–L131",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-086",
+      "fang_name": "安定坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "休祥坊",
+      "category": "坊",
+      "sections": [
+        "休祥坊"
+      ],
+      "refs_compact": "L132–L136",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-087",
+      "fang_name": "休祥坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "金城坊",
+      "category": "坊",
+      "sections": [
+        "金城坊"
+      ],
+      "refs_compact": "L137–L146",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-088",
+      "fang_name": "金城坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "醴泉坊",
+      "category": "坊",
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs_compact": "L147–L156",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-089",
+      "fang_name": "醴泉坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "西市",
+      "category": "坊",
+      "sections": [
+        "西市"
+      ],
+      "refs_compact": "L157–L164",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "高",
+      "note": "西市は坊ではなく市場。GISでは area-west-market（坊外の市場区域）として扱われる。"
+    },
+    {
+      "name": "懷遠坊",
+      "category": "坊",
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs_compact": "L165–L171",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-090",
+      "fang_name": "懐逺坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「懷遠坊」、GIS「懐逺坊」（異体字）。"
+    },
+    {
+      "name": "永遠坊",
+      "category": "坊",
+      "sections": [
+        "永遠坊"
+      ],
+      "refs_compact": "L172",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-060",
+      "fang_name": "永逹坊",
+      "gis_confidence": "高",
+      "our_confidence": "低",
+      "note": "本伝「永遠坊」、GIS「永逹坊」。同名坊はなく、位置（道德坊の前）から永達坊に當たると見られる。要確認。"
+    },
+    {
+      "name": "道德坊",
+      "category": "坊",
+      "sections": [
+        "道德坊"
+      ],
+      "refs_compact": "L173–L174",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-061",
+      "fang_name": "道徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「道德坊」、GIS「道徳坊」。"
+    },
+    {
+      "name": "光行坊",
+      "category": "坊",
+      "sections": [
+        "光行坊"
+      ],
+      "refs_compact": "L175",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-062",
+      "fang_name": "光行坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "延祚坊",
+      "category": "坊",
+      "sections": [
+        "延祚坊"
+      ],
+      "refs_compact": "L176–L179",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-063",
+      "fang_name": "延祚坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "太平坊",
+      "category": "坊",
+      "sections": [
+        "太平坊"
+      ],
+      "refs_compact": "L180–L184",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-064",
+      "fang_name": "太平坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "通義坊",
+      "category": "坊",
+      "sections": [
+        "通義坊"
+      ],
+      "refs_compact": "L185–L191",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-065",
+      "fang_name": "通義坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "興化坊",
+      "category": "坊",
+      "sections": [
+        "興化坊"
+      ],
+      "refs_compact": "L192–L195",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-066",
+      "fang_name": "興化坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "崇德坊",
+      "category": "坊",
+      "sections": [
+        "崇德坊"
+      ],
+      "refs_compact": "L196–L198",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-067",
+      "fang_name": "崇徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「崇德坊」、GIS「崇徳坊」。"
+    },
+    {
+      "name": "懷真坊",
+      "category": "坊",
+      "sections": [
+        "懷真坊"
+      ],
+      "refs_compact": "L199–L200",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-068",
+      "fang_name": "懐眞坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「懷真坊」、GIS「懐眞坊」。"
+    },
+    {
+      "name": "宣義坊",
+      "category": "坊",
+      "sections": [
+        "宣義坊"
+      ],
+      "refs_compact": "L201",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-069",
+      "fang_name": "宣義坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "豐安坊",
+      "category": "坊",
+      "sections": [
+        "豐安坊"
+      ],
+      "refs_compact": "L202",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-070",
+      "fang_name": "豐安坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "昌明坊",
+      "category": "坊",
+      "sections": [
+        "昌明坊"
+      ],
+      "refs_compact": "L203",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-071",
+      "fang_name": "昌明坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "安樂坊",
+      "category": "坊",
+      "sections": [
+        "安樂坊"
+      ],
+      "refs_compact": "L204–L207",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-072",
+      "fang_name": "安樂坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "循德坊",
+      "category": "坊",
+      "sections": [
+        "循德坊"
+      ],
+      "refs_compact": "L208–L211",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-073",
+      "fang_name": "修徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "中",
+      "note": "本伝「循德坊」、GIS「修徳坊」。長安志系の坊名は修德坊で、本伝の「循」は「修」の誤刻・異文と見られる。要確認。"
+    },
+    {
+      "name": "通軌坊",
+      "category": "坊",
+      "sections": [
+        "通軌坊"
+      ],
+      "refs_compact": "L212",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-094",
+      "fang_name": "通軌坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "歸義坊",
+      "category": "坊",
+      "sections": [
+        "歸義坊"
+      ],
+      "refs_compact": "L213–L217",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-095",
+      "fang_name": "歸義坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "昭行坊",
+      "category": "坊",
+      "sections": [
+        "昭行坊"
+      ],
+      "refs_compact": "L218–L221",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-096",
+      "fang_name": "昭行坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "修真坊",
+      "category": "坊",
+      "sections": [
+        "修真坊"
+      ],
+      "refs_compact": "L222–L226",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-097",
+      "fang_name": "修眞坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「修真坊」、GIS「修眞坊」。"
+    },
+    {
+      "name": "普寧坊",
+      "category": "坊",
+      "sections": [
+        "普寧坊"
+      ],
+      "refs_compact": "L227–L237",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-098",
+      "fang_name": "普寧坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "義寧坊",
+      "category": "坊",
+      "sections": [
+        "義寧坊"
+      ],
+      "refs_compact": "L238–L262",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-099",
+      "fang_name": "義寧坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "居德坊",
+      "category": "坊",
+      "sections": [
+        "居德坊"
+      ],
+      "refs_compact": "L263–L279",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-100",
+      "fang_name": "居徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「居德坊」、GIS「居徳坊」。"
+    },
+    {
+      "name": "群賢坊",
+      "category": "坊",
+      "sections": [
+        "群賢坊"
+      ],
+      "refs_compact": "L280–L287",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-101",
+      "fang_name": "羣賢坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「群賢坊」、GIS「羣賢坊」。"
+    },
+    {
+      "name": "嘉會坊",
+      "category": "坊",
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs_compact": "L288–L292",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-092",
+      "fang_name": "嘉㑹坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「嘉會坊」、GIS「嘉㑹坊」。"
+    },
+    {
+      "name": "永平坊",
+      "category": "坊",
+      "sections": [
+        "永平坊"
+      ],
+      "refs_compact": "L293–L298",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-093",
+      "fang_name": "永平坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "懷德坊",
+      "category": "坊",
+      "sections": [
+        "懷德坊"
+      ],
+      "refs_compact": "L299–L318",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-102",
+      "fang_name": "懐德坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "本伝「懷德坊」、GIS「懐德坊」。"
+    },
+    {
+      "name": "待賢坊",
+      "category": "坊",
+      "sections": [
+        "待賢坊"
+      ],
+      "refs_compact": "L319–L321",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-105",
+      "fang_name": "待賢坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "淳和坊",
+      "category": "坊",
+      "sections": [
+        "淳和坊"
+      ],
+      "refs_compact": "L322–L323",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-106",
+      "fang_name": "永和坊",
+      "gis_confidence": "高",
+      "our_confidence": "低",
+      "note": "本伝「淳和坊」、GIS「永和坊」。同名坊はなく、位置（待賢坊の次、常安坊の前）から永和坊に當たると見られる。長安志に淳和坊の改称譚があるかは未確認。"
+    },
+    {
+      "name": "常安坊",
+      "category": "坊",
+      "sections": [
+        "常安坊"
+      ],
+      "refs_compact": "L324–L325",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-107",
+      "fang_name": "常安坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "和平坊",
+      "category": "坊",
+      "sections": [
+        "和平坊"
+      ],
+      "refs_compact": "L326–L327",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-108",
+      "fang_name": "和平坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "陽坊坊",
+      "category": "坊",
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs_compact": "L328–L338",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-109",
+      "fang_name": "永陽坊",
+      "gis_confidence": "高",
+      "our_confidence": "中",
+      "note": "本伝は原文「陽坊坊」。D（佚存叢書本）は「陽坊」。GISは永陽坊で、本伝は「永」を欠くと見られる（校注候補）。"
+    },
+    {
+      "name": "崇化坊",
+      "category": "坊",
+      "sections": [
+        "崇化坊"
+      ],
+      "refs_compact": "L339–L343",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-103",
+      "fang_name": "崇化坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "豐邑坊",
+      "category": "坊",
+      "sections": [
+        "豐邑坊"
+      ],
+      "refs_compact": "L344–L363",
+      "status": "matched",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": "fang-104",
+      "fang_name": "豐邑坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "金仙女官觀",
+      "category": "寺観",
+      "sections": [
+        "輔興坊"
+      ],
+      "refs_compact": "L007",
+      "status": "matched",
+      "place_id": "place-0543",
+      "place_name": "金仙女冠觀",
+      "gis_kind": "観",
+      "fang_id": "fang-074",
+      "fang_name": "輔興坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "玉真女官觀",
+      "category": "寺観",
+      "sections": [
+        "輔興坊"
+      ],
+      "refs_compact": "L008",
+      "status": "matched",
+      "place_id": "place-0544",
+      "place_name": "玉貞女冠觀",
+      "gis_kind": "観",
+      "fang_id": "fang-074",
+      "fang_name": "輔興坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "龍興寺（頒政坊）",
+      "category": "寺観",
+      "sections": [
+        "頒政坊"
+      ],
+      "refs_compact": "L014",
+      "status": "matched",
+      "place_id": "place-0545",
+      "place_name": "龍興寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-075",
+      "fang_name": "頌政坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "慧雲寺",
+      "category": "寺観",
+      "sections": [
+        "頒政坊"
+      ],
+      "refs_compact": "L015",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "高",
+      "note": "GIS（長安志）に該当項目なし。"
+    },
+    {
+      "name": "建法尼寺",
+      "category": "寺観",
+      "sections": [
+        "頒政坊"
+      ],
+      "refs_compact": "L016",
+      "status": "matched",
+      "place_id": "place-0546",
+      "place_name": "建法尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-075",
+      "fang_name": "頌政坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "澄空尼寺",
+      "category": "寺観",
+      "sections": [
+        "頒政坊"
+      ],
+      "refs_compact": "L020",
+      "status": "matched",
+      "place_id": "place-0547",
+      "place_name": "證空尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-075",
+      "fang_name": "頌政坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "大崇福觀",
+      "category": "寺観",
+      "sections": [
+        "頒政坊"
+      ],
+      "refs_compact": "L021",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS（長安志）の同坊には昭成觀があり、大崇福觀は未収録。"
+    },
+    {
+      "name": "法海寺",
+      "category": "寺観",
+      "sections": [
+        "布政坊"
+      ],
+      "refs_compact": "L025",
+      "status": "matched",
+      "place_id": "place-0554",
+      "place_name": "法海寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-076",
+      "fang_name": "布政坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "濟法寺",
+      "category": "寺観",
+      "sections": [
+        "布政坊"
+      ],
+      "refs_compact": "L045",
+      "status": "matched",
+      "place_id": "place-0555",
+      "place_name": "濟法寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-076",
+      "fang_name": "布政坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "明覺尼寺",
+      "category": "寺観",
+      "sections": [
+        "布政坊"
+      ],
+      "refs_compact": "L046",
+      "status": "matched",
+      "place_id": "place-0556",
+      "place_name": "明覺尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-076",
+      "fang_name": "布政坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "胡祅祠",
+      "category": "寺観",
+      "sections": [
+        "布政坊"
+      ],
+      "refs_compact": "L048–L049",
+      "status": "matched",
+      "place_id": "place-0558",
+      "place_name": "胡祅祠",
+      "gis_kind": "祠廟",
+      "fang_id": "fang-076",
+      "fang_name": "布政坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "懿德寺",
+      "category": "寺観",
+      "sections": [
+        "延壽坊"
+      ],
+      "refs_compact": "L052",
+      "status": "matched",
+      "place_id": "place-0566",
+      "place_name": "懿徳寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-077",
+      "fang_name": "延夀坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "勝光寺",
+      "category": "寺観",
+      "sections": [
+        "光德功"
+      ],
+      "refs_compact": "L069",
+      "status": "matched",
+      "place_id": "place-0571",
+      "place_name": "勝光寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-078",
+      "fang_name": "光徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "慈悲寺",
+      "category": "寺観",
+      "sections": [
+        "光德功"
+      ],
+      "refs_compact": "L070",
+      "status": "matched",
+      "place_id": "place-0572",
+      "place_name": "慈悲寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-078",
+      "fang_name": "光徳坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "西明寺",
+      "category": "寺観",
+      "sections": [
+        "延康坊"
+      ],
+      "refs_compact": "L073、L079",
+      "status": "matched",
+      "place_id": "place-0578",
+      "place_name": "西明寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-079",
+      "fang_name": "延康坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "靜法寺",
+      "category": "寺観",
+      "sections": [
+        "延康坊"
+      ],
+      "refs_compact": "L109",
+      "status": "matched",
+      "place_id": "place-0580",
+      "place_name": "靜法寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-079",
+      "fang_name": "延康坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "大覺寺",
+      "category": "寺観",
+      "sections": [
+        "崇賢坊"
+      ],
+      "refs_compact": "L112",
+      "status": "matched",
+      "place_id": "place-0585",
+      "place_name": "大覺寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-080",
+      "fang_name": "崇賢坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "法明尼寺",
+      "category": "寺観",
+      "sections": [
+        "崇賢坊"
+      ],
+      "refs_compact": "L114",
+      "status": "matched",
+      "place_id": "place-0586",
+      "place_name": "法明尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-080",
+      "fang_name": "崇賢坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "紀國寺",
+      "category": "寺観",
+      "sections": [
+        "延福坊"
+      ],
+      "refs_compact": "L116",
+      "status": "matched",
+      "place_id": "place-0591",
+      "place_name": "紀國寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-081",
+      "fang_name": "延福坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "新都寺",
+      "category": "寺観",
+      "sections": [
+        "延福坊"
+      ],
+      "refs_compact": "L117",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "高",
+      "note": "GISに郯王府・新都寺の項目なし。"
+    },
+    {
+      "name": "千福寺",
+      "category": "寺観",
+      "sections": [
+        "安定坊"
+      ],
+      "refs_compact": "L125",
+      "status": "matched",
+      "place_id": "place-0607",
+      "place_name": "千福寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-086",
+      "fang_name": "安定坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "福林寺",
+      "category": "寺観",
+      "sections": [
+        "安定坊"
+      ],
+      "refs_compact": "L126",
+      "status": "matched",
+      "place_id": "place-0608",
+      "place_name": "福林寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-086",
+      "fang_name": "安定坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "五通觀",
+      "category": "寺観",
+      "sections": [
+        "安定坊"
+      ],
+      "refs_compact": "L127",
+      "status": "matched",
+      "place_id": "place-0609",
+      "place_name": "五通觀",
+      "gis_kind": "観",
+      "fang_id": "fang-086",
+      "fang_name": "安定坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "崇福寺",
+      "category": "寺観",
+      "sections": [
+        "休祥坊"
+      ],
+      "refs_compact": "L133",
+      "status": "matched",
+      "place_id": "place-0614",
+      "place_name": "崇福寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-087",
+      "fang_name": "休祥坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "萬善尼寺",
+      "category": "寺観",
+      "sections": [
+        "休祥坊"
+      ],
+      "refs_compact": "L134",
+      "status": "matched",
+      "place_id": "place-0615",
+      "place_name": "萬善尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-087",
+      "fang_name": "休祥坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "昭成尼寺",
+      "category": "寺観",
+      "sections": [
+        "休祥坊"
+      ],
+      "refs_compact": "L136",
+      "status": "matched",
+      "place_id": "place-0616",
+      "place_name": "昭成尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-087",
+      "fang_name": "休祥坊",
+      "gis_confidence": "低",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "開善尼寺",
+      "category": "寺観",
+      "sections": [
+        "金城坊"
+      ],
+      "refs_compact": "L144",
+      "status": "matched",
+      "place_id": "place-0622",
+      "place_name": "開善尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-088",
+      "fang_name": "金城坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "會昌寺",
+      "category": "寺観",
+      "sections": [
+        "金城坊"
+      ],
+      "refs_compact": "L145",
+      "status": "matched",
+      "place_id": "place-0624",
+      "place_name": "㑹昌寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-088",
+      "fang_name": "金城坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "樂善寺",
+      "category": "寺観",
+      "sections": [
+        "金城坊"
+      ],
+      "refs_compact": "L146",
+      "status": "matched",
+      "place_id": "place-0625",
+      "place_name": "樂善尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-088",
+      "fang_name": "金城坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": "GIS名は「樂善尼寺」。同寺と見られる。"
+    },
+    {
+      "name": "三洞女官觀",
+      "category": "寺観",
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs_compact": "L149",
+      "status": "matched",
+      "place_id": "place-0627",
+      "place_name": "三洞女冠觀",
+      "gis_kind": "観",
+      "fang_id": "fang-089",
+      "fang_name": "醴泉坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "妙勝尼寺",
+      "category": "寺観",
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs_compact": "L151",
+      "status": "matched",
+      "place_id": "place-0628",
+      "place_name": "妙勝尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-089",
+      "fang_name": "醴泉坊",
+      "gis_confidence": "低",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "醴泉寺",
+      "category": "寺観",
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs_compact": "L152",
+      "status": "matched",
+      "place_id": "place-0629",
+      "place_name": "醴泉寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-089",
+      "fang_name": "醴泉坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "波斯胡寺（義寧坊）",
+      "category": "寺観",
+      "sections": [
+        "義寧坊",
+        "醴泉坊"
+      ],
+      "refs_compact": "L155、L262",
+      "status": "matched",
+      "place_id": "place-0672",
+      "place_name": "波斯胡寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-099",
+      "fang_name": "義寧坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "波斯胡寺（醴泉坊）",
+      "category": "寺観",
+      "sections": [
+        "醴泉坊",
+        "義寧坊"
+      ],
+      "refs_compact": "L155、L262",
+      "status": "matched",
+      "place_id": "place-0630",
+      "place_name": "舊波斯胡寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-089",
+      "fang_name": "醴泉坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "秡祠（醴泉坊）",
+      "category": "寺観",
+      "sections": [
+        "醴泉坊",
+        "普寧坊"
+      ],
+      "refs_compact": "L156、L237",
+      "status": "matched",
+      "place_id": "place-0631",
+      "place_name": "祅祠",
+      "gis_kind": "祠廟",
+      "fang_id": "fang-089",
+      "fang_name": "醴泉坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "大雲經寺",
+      "category": "寺観",
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs_compact": "L166",
+      "status": "matched",
+      "place_id": "place-0639",
+      "place_name": "大雲經寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-090",
+      "fang_name": "懐逺坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "功德尼寺",
+      "category": "寺観",
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs_compact": "L169",
+      "status": "matched",
+      "place_id": "place-0641",
+      "place_name": "功徳尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-090",
+      "fang_name": "懐逺坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "澄虚觀",
+      "category": "寺観",
+      "sections": [
+        "道德坊"
+      ],
+      "refs_compact": "L174",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS（長安志）の道德坊には開元觀があり、澄虚觀は未収録。"
+    },
+    {
+      "name": "温國寺",
+      "category": "寺観",
+      "sections": [
+        "太平坊"
+      ],
+      "refs_compact": "L181",
+      "status": "matched",
+      "place_id": "place-0505",
+      "place_name": "温國寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-064",
+      "fang_name": "太平坊",
+      "gis_confidence": "高",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "淨土院",
+      "category": "寺観",
+      "sections": [
+        "太平坊"
+      ],
+      "refs_compact": "L182",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "高",
+      "note": "GISには寺院本体（温國寺）のみで院は未収録。"
+    },
+    {
+      "name": "定水寺",
+      "category": "寺観",
+      "sections": [
+        "太平坊"
+      ],
+      "refs_compact": "L183",
+      "status": "matched",
+      "place_id": "place-0506",
+      "place_name": "定水寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-064",
+      "fang_name": "太平坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "興聖尼寺",
+      "category": "寺観",
+      "sections": [
+        "通義坊"
+      ],
+      "refs_compact": "L186–L187",
+      "status": "matched",
+      "place_id": "place-0514",
+      "place_name": "興聖尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-065",
+      "fang_name": "通義坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "空觀寺",
+      "category": "寺観",
+      "sections": [
+        "興化坊"
+      ],
+      "refs_compact": "L193",
+      "status": "matched",
+      "place_id": "place-0519",
+      "place_name": "空觀寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-066",
+      "fang_name": "興化坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "崇聖寺",
+      "category": "寺観",
+      "sections": [
+        "崇德坊"
+      ],
+      "refs_compact": "L197",
+      "status": "matched",
+      "place_id": "place-0524",
+      "place_name": "崇聖寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-067",
+      "fang_name": "崇徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "證果尼寺",
+      "category": "寺観",
+      "sections": [
+        "崇德坊"
+      ],
+      "refs_compact": "L198",
+      "status": "matched",
+      "place_id": "place-0525",
+      "place_name": "證果尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-067",
+      "fang_name": "崇徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "興福寺",
+      "category": "寺観",
+      "sections": [
+        "循德坊"
+      ],
+      "refs_compact": "L209",
+      "status": "matched",
+      "place_id": "place-0541",
+      "place_name": "興福寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-073",
+      "fang_name": "修徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "GISは修徳坊(fang-073)。本伝は循德坊（修德坊の異文と見られる）。"
+    },
+    {
+      "name": "天堂",
+      "category": "寺観",
+      "sections": [
+        "循德坊"
+      ],
+      "refs_compact": "L210–L211",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録（唐長安の施設としては不詳）。"
+    },
+    {
+      "name": "東明觀",
+      "category": "寺観",
+      "sections": [
+        "普寧坊"
+      ],
+      "refs_compact": "L232",
+      "status": "matched",
+      "place_id": "place-0665",
+      "place_name": "東明觀",
+      "gis_kind": "観",
+      "fang_id": "fang-098",
+      "fang_name": "普寧坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "靈化寺",
+      "category": "寺観",
+      "sections": [
+        "普寧坊"
+      ],
+      "refs_compact": "L234",
+      "status": "matched",
+      "place_id": "place-0666",
+      "place_name": "靈化寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-098",
+      "fang_name": "普寧坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "化度寺",
+      "category": "寺観",
+      "sections": [
+        "義寧坊"
+      ],
+      "refs_compact": "L239、L242",
+      "status": "matched",
+      "place_id": "place-0670",
+      "place_name": "化度寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-099",
+      "fang_name": "義寧坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "福先寺",
+      "category": "寺観",
+      "sections": [
+        "義寧坊"
+      ],
+      "refs_compact": "L259",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "洛陽の寺のため唐長安GISの対象外。"
+    },
+    {
+      "name": "積善尼寺",
+      "category": "寺観",
+      "sections": [
+        "義寧坊"
+      ],
+      "refs_compact": "L261",
+      "status": "matched",
+      "place_id": "place-0671",
+      "place_name": "積善尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-099",
+      "fang_name": "義寧坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "凝觀寺",
+      "category": "寺観",
+      "sections": [
+        "居德坊"
+      ],
+      "refs_compact": "L265、L267、L271",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS（長安志）の居徳坊に凝觀寺の項目なし。"
+    },
+    {
+      "name": "寶昌寺",
+      "category": "寺観",
+      "sections": [
+        "居德坊"
+      ],
+      "refs_compact": "L268",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "光天寺",
+      "category": "寺観",
+      "sections": [
+        "居德坊"
+      ],
+      "refs_compact": "L273、L276",
+      "status": "matched",
+      "place_id": "place-0675",
+      "place_name": "先天寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-100",
+      "fang_name": "居徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "中",
+      "note": "GIS（長安志）は同坊東南隅に先天寺を載せる。本伝「光天寺」「光天元年」は先天寺・先天元年の誤刻の可能性がある（未確認）。"
+    },
+    {
+      "name": "普□寺",
+      "category": "寺観",
+      "sections": [
+        "居德坊"
+      ],
+      "refs_compact": "L277",
+      "status": "matched",
+      "place_id": "place-0676",
+      "place_name": "普集寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-100",
+      "fang_name": "居徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "中",
+      "note": "原文「普□寺」。GIS（長安志）は同坊西北隅に普集寺を載せる。普集寺と見られる（推定）。"
+    },
+    {
+      "name": "奉恩寺",
+      "category": "寺観",
+      "sections": [
+        "居德坊"
+      ],
+      "refs_compact": "L279",
+      "status": "matched",
+      "place_id": "place-0677",
+      "place_name": "奉恩寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-100",
+      "fang_name": "居徳坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "永泰寺",
+      "category": "寺観",
+      "sections": [
+        "群賢坊"
+      ],
+      "refs_compact": "L283",
+      "status": "matched",
+      "place_id": "place-0643",
+      "place_name": "永泰寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-091",
+      "fang_name": "長夀坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": "GIS（長安志）は長壽坊(fang-091)に永泰寺を置く。本伝は群賢坊の条に記載（錯簡により長壽坊の記事が群賢坊の後に混在したものと見られる）。"
+    },
+    {
+      "name": "大法寺",
+      "category": "寺観",
+      "sections": [
+        "群賢坊"
+      ],
+      "refs_compact": "L286",
+      "status": "matched",
+      "place_id": "place-0644",
+      "place_name": "大法寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-091",
+      "fang_name": "長夀坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": "GIS（長安志）は長壽坊(fang-091)に大法寺を置く。本伝は群賢坊の条に記載（錯簡により長壽坊の記事が混在したものと見られる）。"
+    },
+    {
+      "name": "崇義寺",
+      "category": "寺観",
+      "sections": [
+        "群賢坊"
+      ],
+      "refs_compact": "L287",
+      "status": "matched",
+      "place_id": "place-0645",
+      "place_name": "崇義寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-091",
+      "fang_name": "長夀坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": "GIS（長安志）は長壽坊(fang-091)に崇義寺を置く。本伝は群賢坊の条に記載（錯簡により長壽坊の記事が混在したものと見られる）。"
+    },
+    {
+      "name": "裒義寺",
+      "category": "寺観",
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs_compact": "L289–L290",
+      "status": "matched",
+      "place_id": "place-0650",
+      "place_name": "褒義寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-092",
+      "fang_name": "嘉㑹坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "妙象寺",
+      "category": "寺観",
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs_compact": "L290",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録（故都城中の寺）。"
+    },
+    {
+      "name": "靈安寺",
+      "category": "寺観",
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs_compact": "L292",
+      "status": "matched",
+      "place_id": "place-0651",
+      "place_name": "靈安寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-092",
+      "fang_name": "嘉㑹坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "宣化尼寺",
+      "category": "寺観",
+      "sections": [
+        "永平坊"
+      ],
+      "refs_compact": "L294",
+      "status": "matched",
+      "place_id": "place-0653",
+      "place_name": "宣化尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-093",
+      "fang_name": "永平坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "□心尼寺",
+      "category": "寺観",
+      "sections": [
+        "永平坊"
+      ],
+      "refs_compact": "L296",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "原文「□心尼寺」。GIS（長安志）の同坊に該当項目なし（羣賢坊の眞心尼寺とは坊が異なる）。"
+    },
+    {
+      "name": "真化經寺",
+      "category": "寺観",
+      "sections": [
+        "永平坊"
+      ],
+      "refs_compact": "L297",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS（長安志）の羣賢坊に眞化尼寺があるが坊が異なる。要確認。"
+    },
+    {
+      "name": "羅漢寺",
+      "category": "寺観",
+      "sections": [
+        "懷德坊"
+      ],
+      "refs_compact": "L311",
+      "status": "matched",
+      "place_id": "place-0682",
+      "place_name": "羅漢寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-102",
+      "fang_name": "懐德坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "淨虚觀",
+      "category": "寺観",
+      "sections": [
+        "懷德坊"
+      ],
+      "refs_compact": "L317",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS（長安志）の懷德坊に項目なし（豐邑坊に清虚觀があるが別）。"
+    },
+    {
+      "name": "會聖觀",
+      "category": "寺観",
+      "sections": [
+        "待賢坊"
+      ],
+      "refs_compact": "L321",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS（長安志）の待賢坊には天長觀があり、會聖觀は未収録。"
+    },
+    {
+      "name": "大總持寺",
+      "category": "寺観",
+      "sections": [
+        "和平坊",
+        "陽坊坊",
+        "豐邑坊"
+      ],
+      "refs_compact": "L327、L358–L359",
+      "status": "matched",
+      "place_id": "place-0699",
+      "place_name": "大緫持寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-109",
+      "fang_name": "永陽坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": "GISは和平坊 place-0697「總持寺」、永陽坊 place-0699「大緫持寺」。"
+    },
+    {
+      "name": "大莊嚴寺",
+      "category": "寺観",
+      "sections": [
+        "和平坊",
+        "陽坊坊",
+        "豐邑坊"
+      ],
+      "refs_compact": "L327、L330、L357",
+      "status": "matched",
+      "place_id": "place-0698",
+      "place_name": "大莊嚴寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-109",
+      "fang_name": "永陽坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": "和平坊（place-0696 莊嚴寺）と永陽坊（place-0698 大莊嚴寺）の両方にGIS項目がある。"
+    },
+    {
+      "name": "辨才寺",
+      "category": "寺観",
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs_compact": "L333",
+      "status": "matched",
+      "place_id": "place-0683",
+      "place_name": "辯才寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-102",
+      "fang_name": "懐德坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": "GIS（長安志）は懷德坊に辯才寺を置く（place-0683）。本伝は陽坊の条に記載。坊の歸屬に食い違い。"
+    },
+    {
+      "name": "慧日寺",
+      "category": "寺観",
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs_compact": "L336",
+      "status": "matched",
+      "place_id": "place-0684",
+      "place_name": "慧日寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-102",
+      "fang_name": "懐德坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": "GIS（長安志）は懷德坊に慧日寺を置く（place-0684）。本伝は陽坊の条に記載。坊の歸屬に食い違い。"
+    },
+    {
+      "name": "龍興觀",
+      "category": "寺観",
+      "sections": [
+        "崇化坊"
+      ],
+      "refs_compact": "L340",
+      "status": "matched",
+      "place_id": "place-0687",
+      "place_name": "龍興觀",
+      "gis_kind": "観",
+      "fang_id": "fang-103",
+      "fang_name": "崇化坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "經行寺",
+      "category": "寺観",
+      "sections": [
+        "崇化坊"
+      ],
+      "refs_compact": "L342",
+      "status": "matched",
+      "place_id": "place-0688",
+      "place_name": "經行寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-103",
+      "fang_name": "崇化坊",
+      "gis_confidence": "中",
+      "our_confidence": "中",
+      "note": ""
+    },
+    {
+      "name": "淨樂尼寺",
+      "category": "寺観",
+      "sections": [
+        "崇化坊"
+      ],
+      "refs_compact": "L343",
+      "status": "matched",
+      "place_id": "place-0689",
+      "place_name": "靜樂尼寺",
+      "gis_kind": "寺",
+      "fang_id": "fang-103",
+      "fang_name": "崇化坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "竇誕宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "輔興坊"
+      ],
+      "refs_compact": "L008",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "高",
+      "note": "GISは玉貞女冠觀(place-0544)のみ。"
+    },
+    {
+      "name": "楊士宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "頒政坊"
+      ],
+      "refs_compact": "L021",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "賀秡華宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "布政坊"
+      ],
+      "refs_compact": "L025",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "裴藴宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "布政坊"
+      ],
+      "refs_compact": "L046",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "右金吾衛",
+      "category": "邸宅・官署",
+      "sections": [
+        "布政坊"
+      ],
+      "refs_compact": "L048",
+      "status": "matched",
+      "place_id": "place-0557",
+      "place_name": "右金吾衛",
+      "gis_kind": "官署",
+      "fang_id": "fang-076",
+      "fang_name": "布政坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "京兆府廨",
+      "category": "邸宅・官署",
+      "sections": [
+        "光德功"
+      ],
+      "refs_compact": "L066",
+      "status": "matched",
+      "place_id": "place-0570",
+      "place_name": "京兆府廨",
+      "gis_kind": "官署",
+      "fang_id": "fang-078",
+      "fang_name": "光徳坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "燕榮宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "光德功"
+      ],
+      "refs_compact": "L069",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "楊素宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "延康坊"
+      ],
+      "refs_compact": "L073",
+      "status": "matched",
+      "place_id": "place-0579",
+      "place_name": "隋尚書令越國公楊素宅",
+      "gis_kind": "邸宅",
+      "fang_id": "fang-079",
+      "fang_name": "延康坊",
+      "gis_confidence": "低",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "萬春公主宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "延康坊"
+      ],
+      "refs_compact": "L075",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS（長安志）の延康坊に該当項目なし（GISには安仁坊に同名の萬春公主宅 place-0136 があるが坊が異なり、別施設と見られる）。"
+    },
+    {
+      "name": "郯王府",
+      "category": "邸宅・官署",
+      "sections": [
+        "延福坊"
+      ],
+      "refs_compact": "L117",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "高",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "章懷太子宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "安定坊"
+      ],
+      "refs_compact": "L125",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "楊恭仁宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "休祥坊"
+      ],
+      "refs_compact": "L133",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "太府寺",
+      "category": "邸宅・官署",
+      "sections": [
+        "西市"
+      ],
+      "refs_compact": "L159",
+      "status": "matched",
+      "place_id": "place-0089",
+      "place_name": "太府寺",
+      "gis_kind": "官署",
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": "低",
+      "our_confidence": "高",
+      "note": "GISの太府寺は皇城（place-0089、kind 官署）に配置。西市を管轄した官司として対応する。"
+    },
+    {
+      "name": "舒王□名宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "太平坊"
+      ],
+      "refs_compact": "L184",
+      "status": "matched",
+      "place_id": "place-0507",
+      "place_name": "舒王元名宅",
+      "gis_kind": "邸宅",
+      "fang_id": "fang-064",
+      "fang_name": "太平坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "原文は「舒王□名宅」（欠字1）。GISは「舒王元名宅」(place-0507)。"
+    },
+    {
+      "name": "通義宫",
+      "category": "邸宅・官署",
+      "sections": [
+        "通義坊"
+      ],
+      "refs_compact": "L187",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "高",
+      "note": "GISは興聖尼寺(place-0514)のみ。"
+    },
+    {
+      "name": "邠王守禮宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "興化坊"
+      ],
+      "refs_compact": "L194",
+      "status": "matched",
+      "place_id": "place-0521",
+      "place_name": "邠王守禮宅",
+      "gis_kind": "邸宅",
+      "fang_id": "fang-066",
+      "fang_name": "興化坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "邠王府",
+      "category": "邸宅・官署",
+      "sections": [
+        "興化坊"
+      ],
+      "refs_compact": "L195",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "樂思晦宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "懷真坊"
+      ],
+      "refs_compact": "L200",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "高",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "王君廓宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "循德坊"
+      ],
+      "refs_compact": "L209",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "蜀王秀宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "歸義坊"
+      ],
+      "refs_compact": "L214",
+      "status": "matched",
+      "place_id": "place-0659",
+      "place_name": "隋蜀王秀宅",
+      "gis_kind": "邸宅",
+      "fang_id": "fang-095",
+      "fang_name": "歸義坊",
+      "gis_confidence": "中",
+      "our_confidence": "高",
+      "note": ""
+    },
+    {
+      "name": "賀拔氏別第",
+      "category": "邸宅・官署",
+      "sections": [
+        "義寧坊"
+      ],
+      "refs_compact": "L262",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "尉遲樂宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "居德坊"
+      ],
+      "refs_compact": "L279",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "長安縣廨",
+      "category": "邸宅・官署",
+      "sections": [
+        "群賢坊"
+      ],
+      "refs_compact": "L282",
+      "status": "matched",
+      "place_id": "place-0642",
+      "place_name": "長安縣廨",
+      "gis_kind": "官署",
+      "fang_id": "fang-091",
+      "fang_name": "長夀坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "GIS（長安志）は長壽坊(fang-091)に長安縣廨を置く。本伝は群賢坊の条に記載（錯簡の影響と見られる）。"
+    },
+    {
+      "name": "尉遲剛宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs_compact": "L289",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "高",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "中宗昭容上官氏宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "永平坊"
+      ],
+      "refs_compact": "L298",
+      "status": "matched",
+      "place_id": "place-0681",
+      "place_name": "中宗昭容上官氏宅",
+      "gis_kind": "邸宅",
+      "fang_id": "fang-101",
+      "fang_name": "羣賢坊",
+      "gis_confidence": "高",
+      "our_confidence": "高",
+      "note": "GIS（長安志）は羣賢坊(fang-101)に中宗昭容上官氏宅を置く。本伝は永平坊の条に記載。"
+    },
+    {
+      "name": "鄭鳳熾宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "懷德坊"
+      ],
+      "refs_compact": "L300",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "鄭孝王亮宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs_compact": "L333",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "張通宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs_compact": "L336",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    },
+    {
+      "name": "屈突蓋宅",
+      "category": "邸宅・官署",
+      "sections": [
+        "崇化坊"
+      ],
+      "refs_compact": "L342",
+      "status": "gis_unlisted",
+      "place_id": null,
+      "place_name": null,
+      "gis_kind": null,
+      "fang_id": null,
+      "fang_name": null,
+      "gis_confidence": null,
+      "our_confidence": "中",
+      "note": "GIS未収録。"
+    }
+  ]
+}

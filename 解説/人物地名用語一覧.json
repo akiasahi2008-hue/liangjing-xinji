@@ -1,0 +1,8482 @@
+{
+  "title": "『兩京新記』巻第三残巻 坊・寺観・邸宅・人物・用語一覧",
+  "source": "底本: 識典古籍「兩京新記」（正覺樓叢書本1881年重刊の翻刻）／行IDは原文/行対応表.json（T1-1・全377行）に対応。",
+  "total": 328,
+  "counts": {
+    "坊": 50,
+    "寺観": 76,
+    "邸宅・官署": 29,
+    "人物": 132,
+    "用語": 41
+  },
+  "note": "推定には「と見られる」「可能性がある」と明記した。原文の誤刻・欠字は書き換えず、noteに記録した。",
+  "items": [
+    {
+      "category": "坊",
+      "name": "輔興坊",
+      "reading": "",
+      "description": "金仙女官觀・玉真女官觀が並び、二觀の南街は皇城安福門と開遠門を結ぶ繁会の地とされる。",
+      "section_ids": [
+        "T01"
+      ],
+      "sections": [
+        "輔興坊"
+      ],
+      "refs": [
+        "L006",
+        "L007",
+        "L008",
+        "L009",
+        "L010",
+        "L011",
+        "L012"
+      ],
+      "refs_compact": "L006–L012",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-074",
+        "fang_name": "輔興坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "頒政坊",
+      "reading": "",
+      "description": "龍興寺・慧雲寺・建法尼寺・澄空尼寺・大崇福觀。田通の建法尼寺建立譚、道士劉寶槪の伝を載せる。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L013",
+        "L014",
+        "L015",
+        "L016",
+        "L017",
+        "L018",
+        "L019",
+        "L020",
+        "L021",
+        "L022",
+        "L023"
+      ],
+      "refs_compact": "L013–L023",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-075",
+        "fang_name": "頌政坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「頒政坊」、GIS「頌政坊」（表記の揺れ）。"
+    },
+    {
+      "category": "坊",
+      "name": "布政坊",
+      "reading": "",
+      "description": "法海寺・濟法寺・明覺尼寺・胡祅祠・右金吾衛。英禪師と秦莊襄王の鬼譚が長い。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L024",
+        "L025",
+        "L026",
+        "L027",
+        "L028",
+        "L029",
+        "L030",
+        "L031",
+        "L032",
+        "L033",
+        "L034",
+        "L035",
+        "L036",
+        "L037",
+        "L038",
+        "L039",
+        "L040",
+        "L041",
+        "L042",
+        "L043",
+        "L044",
+        "L045",
+        "L046",
+        "L047",
+        "L048",
+        "L049",
+        "L050"
+      ],
+      "refs_compact": "L024–L050",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-076",
+        "fang_name": "布政坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "延壽坊",
+      "reading": "",
+      "description": "懿德寺と開法通の怪力譚。",
+      "section_ids": [
+        "T04"
+      ],
+      "sections": [
+        "延壽坊"
+      ],
+      "refs": [
+        "L051",
+        "L052",
+        "L053",
+        "L054",
+        "L055",
+        "L056",
+        "L057",
+        "L058",
+        "L059",
+        "L060",
+        "L061",
+        "L062",
+        "L063",
+        "L064"
+      ],
+      "refs_compact": "L051–L064",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-077",
+        "fang_name": "延夀坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「延壽坊」、GIS「延夀坊」（異体字）。"
+    },
+    {
+      "category": "坊",
+      "name": "光德功",
+      "reading": "",
+      "description": "京兆府廨・勝光寺・慈悲寺。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L065",
+        "L066",
+        "L067",
+        "L068",
+        "L069",
+        "L070",
+        "L071"
+      ],
+      "refs_compact": "L065–L071",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-078",
+        "fang_name": "光徳坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": "本伝は原文「光德功」だが、D（佚存叢書本）は「光德坊」。GISは光徳坊。"
+    },
+    {
+      "category": "坊",
+      "name": "延康坊",
+      "reading": "",
+      "description": "西明寺（本楊素宅）と樂昌公主・徐德言の破鏡譚、靜法寺。五言絶句2首を引く。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L072",
+        "L073",
+        "L074",
+        "L075",
+        "L076",
+        "L077",
+        "L078",
+        "L079",
+        "L080",
+        "L081",
+        "L082",
+        "L083",
+        "L084",
+        "L085",
+        "L086",
+        "L087",
+        "L088",
+        "L089",
+        "L090",
+        "L091",
+        "L092",
+        "L093",
+        "L094",
+        "L095",
+        "L096",
+        "L097",
+        "L098",
+        "L099",
+        "L100",
+        "L101",
+        "L102",
+        "L103",
+        "L104",
+        "L105",
+        "L106",
+        "L107",
+        "L108",
+        "L109",
+        "L110"
+      ],
+      "refs_compact": "L072–L110",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-079",
+        "fang_name": "延康坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "崇賢坊",
+      "reading": "",
+      "description": "大覺寺・法明尼寺。",
+      "section_ids": [
+        "T07"
+      ],
+      "sections": [
+        "崇賢坊"
+      ],
+      "refs": [
+        "L111",
+        "L112",
+        "L113",
+        "L114"
+      ],
+      "refs_compact": "L111–L114",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-080",
+        "fang_name": "崇賢坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "延福坊",
+      "reading": "",
+      "description": "紀國寺・郯王府（舊新都寺）。",
+      "section_ids": [
+        "T08"
+      ],
+      "sections": [
+        "延福坊"
+      ],
+      "refs": [
+        "L115",
+        "L116",
+        "L117"
+      ],
+      "refs_compact": "L115–L117",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-081",
+        "fang_name": "延福坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "永安坊",
+      "reading": "",
+      "description": "坊名のみで記事なし。",
+      "section_ids": [
+        "T09"
+      ],
+      "sections": [
+        "永安坊"
+      ],
+      "refs": [
+        "L118"
+      ],
+      "refs_compact": "L118",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-082",
+        "fang_name": "永安坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "敦義坊",
+      "reading": "",
+      "description": "坊名のみで記事なし。",
+      "section_ids": [
+        "T10"
+      ],
+      "sections": [
+        "敦義坊"
+      ],
+      "refs": [
+        "L119"
+      ],
+      "refs_compact": "L119",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-083",
+        "fang_name": "敦義坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "大通坊",
+      "reading": "",
+      "description": "坊名のみで記事なし。",
+      "section_ids": [
+        "T11"
+      ],
+      "sections": [
+        "大通坊"
+      ],
+      "refs": [
+        "L120"
+      ],
+      "refs_compact": "L120",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-084",
+        "fang_name": "大通坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "大安坊",
+      "reading": "",
+      "description": "第四街の結語と街の説明（皇城西十三坊）。",
+      "section_ids": [
+        "T12"
+      ],
+      "sections": [
+        "大安坊"
+      ],
+      "refs": [
+        "L121",
+        "L122",
+        "L123"
+      ],
+      "refs_compact": "L121–L123",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-085",
+        "fang_name": "大安坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "安定坊",
+      "reading": "",
+      "description": "千福寺・福林寺・五通觀（道士焦子順）。",
+      "section_ids": [
+        "T13"
+      ],
+      "sections": [
+        "安定坊"
+      ],
+      "refs": [
+        "L124",
+        "L125",
+        "L126",
+        "L127",
+        "L128",
+        "L129",
+        "L130",
+        "L131"
+      ],
+      "refs_compact": "L124–L131",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-086",
+        "fang_name": "安定坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "休祥坊",
+      "reading": "",
+      "description": "崇福寺・萬善尼寺・昭成尼寺。",
+      "section_ids": [
+        "T14"
+      ],
+      "sections": [
+        "休祥坊"
+      ],
+      "refs": [
+        "L132",
+        "L133",
+        "L134",
+        "L135",
+        "L136"
+      ],
+      "refs_compact": "L132–L136",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-087",
+        "fang_name": "休祥坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "金城坊",
+      "reading": "",
+      "description": "漢博望苑・戾園、開善尼寺・會昌寺・樂善寺。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L137",
+        "L138",
+        "L139",
+        "L140",
+        "L141",
+        "L142",
+        "L143",
+        "L144",
+        "L145",
+        "L146"
+      ],
+      "refs_compact": "L137–L146",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-088",
+        "fang_name": "金城坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "醴泉坊",
+      "reading": "",
+      "description": "三洞女官觀・妙勝尼寺・醴泉寺・波斯胡寺・秡祠。",
+      "section_ids": [
+        "T16"
+      ],
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs": [
+        "L147",
+        "L148",
+        "L149",
+        "L150",
+        "L151",
+        "L152",
+        "L153",
+        "L154",
+        "L155",
+        "L156"
+      ],
+      "refs_compact": "L147–L156",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-089",
+        "fang_name": "醴泉坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "西市",
+      "reading": "",
+      "description": "西市。隋利人市。店肆・大衣行・放生池・佛堂・市令載敏碑。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市"
+      ],
+      "refs": [
+        "L157",
+        "L158",
+        "L159",
+        "L160",
+        "L161",
+        "L162",
+        "L163",
+        "L164"
+      ],
+      "refs_compact": "L157–L164",
+      "confidence": "高",
+      "gis": {
+        "status": "gis_unlisted",
+        "fang_id": null,
+        "fang_name": null,
+        "side": null,
+        "street": null,
+        "gis_confidence": null
+      },
+      "note": "西市は坊ではなく市場。GISでは area-west-market（坊外の市場区域）として扱われる。"
+    },
+    {
+      "category": "坊",
+      "name": "懷遠坊",
+      "reading": "",
+      "description": "大雲經寺（三絶）・功德尼寺。末尾に錯簡した記事（成當往及經畢…）が続く。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L165",
+        "L166",
+        "L167",
+        "L168",
+        "L169",
+        "L170",
+        "L171"
+      ],
+      "refs_compact": "L165–L171",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-090",
+        "fang_name": "懐逺坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「懷遠坊」、GIS「懐逺坊」（異体字）。"
+    },
+    {
+      "category": "坊",
+      "name": "永遠坊",
+      "reading": "",
+      "description": "坊名のみで記事なし。",
+      "section_ids": [
+        "T19"
+      ],
+      "sections": [
+        "永遠坊"
+      ],
+      "refs": [
+        "L172"
+      ],
+      "refs_compact": "L172",
+      "confidence": "低",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-060",
+        "fang_name": "永逹坊",
+        "side": "west",
+        "street": 1,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「永遠坊」、GIS「永逹坊」。同名坊はなく、位置（道德坊の前）から永達坊に當たると見られる。要確認。"
+    },
+    {
+      "category": "坊",
+      "name": "道德坊",
+      "reading": "",
+      "description": "澄虚觀（武德中廢）。",
+      "section_ids": [
+        "T20"
+      ],
+      "sections": [
+        "道德坊"
+      ],
+      "refs": [
+        "L173",
+        "L174"
+      ],
+      "refs_compact": "L173–L174",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-061",
+        "fang_name": "道徳坊",
+        "side": "west",
+        "street": 1,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「道德坊」、GIS「道徳坊」。"
+    },
+    {
+      "category": "坊",
+      "name": "光行坊",
+      "reading": "",
+      "description": "坊名のみで記事なし。",
+      "section_ids": [
+        "T21"
+      ],
+      "sections": [
+        "光行坊"
+      ],
+      "refs": [
+        "L175"
+      ],
+      "refs_compact": "L175",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-062",
+        "fang_name": "光行坊",
+        "side": "west",
+        "street": 1,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "延祚坊",
+      "reading": "",
+      "description": "朱雀街西第二街の冒頭・含光門、九坊の結語。",
+      "section_ids": [
+        "T22"
+      ],
+      "sections": [
+        "延祚坊"
+      ],
+      "refs": [
+        "L176",
+        "L177",
+        "L178",
+        "L179"
+      ],
+      "refs_compact": "L176–L179",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-063",
+        "fang_name": "延祚坊",
+        "side": "west",
+        "street": 1,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "太平坊",
+      "reading": "",
+      "description": "温國寺・淨土院・定水寺・舒王□名宅。",
+      "section_ids": [
+        "T23"
+      ],
+      "sections": [
+        "太平坊"
+      ],
+      "refs": [
+        "L180",
+        "L181",
+        "L182",
+        "L183",
+        "L184"
+      ],
+      "refs_compact": "L180–L184",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-064",
+        "fang_name": "太平坊",
+        "side": "west",
+        "street": 2,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "通義坊",
+      "reading": "",
+      "description": "興聖尼寺（高祖潛龍舊宅・通義宫）。",
+      "section_ids": [
+        "T24"
+      ],
+      "sections": [
+        "通義坊"
+      ],
+      "refs": [
+        "L185",
+        "L186",
+        "L187",
+        "L188",
+        "L189",
+        "L190",
+        "L191"
+      ],
+      "refs_compact": "L185–L191",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-065",
+        "fang_name": "通義坊",
+        "side": "west",
+        "street": 2,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "興化坊",
+      "reading": "",
+      "description": "空觀寺・邠王守禮宅・邠王府。",
+      "section_ids": [
+        "T25"
+      ],
+      "sections": [
+        "興化坊"
+      ],
+      "refs": [
+        "L192",
+        "L193",
+        "L194",
+        "L195"
+      ],
+      "refs_compact": "L192–L195",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-066",
+        "fang_name": "興化坊",
+        "side": "west",
+        "street": 2,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "崇德坊",
+      "reading": "",
+      "description": "崇聖寺・證果尼寺。",
+      "section_ids": [
+        "T26"
+      ],
+      "sections": [
+        "崇德坊"
+      ],
+      "refs": [
+        "L196",
+        "L197",
+        "L198"
+      ],
+      "refs_compact": "L196–L198",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-067",
+        "fang_name": "崇徳坊",
+        "side": "west",
+        "street": 2,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「崇德坊」、GIS「崇徳坊」。"
+    },
+    {
+      "category": "坊",
+      "name": "懷真坊",
+      "reading": "",
+      "description": "御史大夫樂思晦宅。",
+      "section_ids": [
+        "T27"
+      ],
+      "sections": [
+        "懷真坊"
+      ],
+      "refs": [
+        "L199",
+        "L200"
+      ],
+      "refs_compact": "L199–L200",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-068",
+        "fang_name": "懐眞坊",
+        "side": "west",
+        "street": 2,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「懷真坊」、GIS「懐眞坊」。"
+    },
+    {
+      "category": "坊",
+      "name": "宣義坊",
+      "reading": "",
+      "description": "坊名のみで記事なし。",
+      "section_ids": [
+        "T28"
+      ],
+      "sections": [
+        "宣義坊"
+      ],
+      "refs": [
+        "L201"
+      ],
+      "refs_compact": "L201",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-069",
+        "fang_name": "宣義坊",
+        "side": "west",
+        "street": 2,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "豐安坊",
+      "reading": "",
+      "description": "坊名のみで記事なし。",
+      "section_ids": [
+        "T29"
+      ],
+      "sections": [
+        "豐安坊"
+      ],
+      "refs": [
+        "L202"
+      ],
+      "refs_compact": "L202",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-070",
+        "fang_name": "豐安坊",
+        "side": "west",
+        "street": 2,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "昌明坊",
+      "reading": "",
+      "description": "坊名のみで記事なし。",
+      "section_ids": [
+        "T30"
+      ],
+      "sections": [
+        "昌明坊"
+      ],
+      "refs": [
+        "L203"
+      ],
+      "refs_compact": "L203",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-071",
+        "fang_name": "昌明坊",
+        "side": "west",
+        "street": 2,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "安樂坊",
+      "reading": "",
+      "description": "第三街の説明（皇城西第一街、安化門・芳林門）。",
+      "section_ids": [
+        "T31"
+      ],
+      "sections": [
+        "安樂坊"
+      ],
+      "refs": [
+        "L204",
+        "L205",
+        "L206",
+        "L207"
+      ],
+      "refs_compact": "L204–L207",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-072",
+        "fang_name": "安樂坊",
+        "side": "west",
+        "street": 2,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "循德坊",
+      "reading": "",
+      "description": "興福寺（本王君廓宅、武太后の牛・天堂譚）。",
+      "section_ids": [
+        "T32"
+      ],
+      "sections": [
+        "循德坊"
+      ],
+      "refs": [
+        "L208",
+        "L209",
+        "L210",
+        "L211"
+      ],
+      "refs_compact": "L208–L211",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-073",
+        "fang_name": "修徳坊",
+        "side": "west",
+        "street": 3,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「循德坊」、GIS「修徳坊」。長安志系の坊名は修德坊で、本伝の「循」は「修」の誤刻・異文と見られる。要確認。"
+    },
+    {
+      "category": "坊",
+      "name": "通軌坊",
+      "reading": "",
+      "description": "坊名のみで記事なし。",
+      "section_ids": [
+        "T33"
+      ],
+      "sections": [
+        "通軌坊"
+      ],
+      "refs": [
+        "L212"
+      ],
+      "refs_compact": "L212",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-094",
+        "fang_name": "通軌坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "歸義坊",
+      "reading": "",
+      "description": "隋蜀王秀宅（一坊全域）。",
+      "section_ids": [
+        "T34"
+      ],
+      "sections": [
+        "歸義坊"
+      ],
+      "refs": [
+        "L213",
+        "L214",
+        "L215",
+        "L216",
+        "L217"
+      ],
+      "refs_compact": "L213–L217",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-095",
+        "fang_name": "歸義坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "昭行坊",
+      "reading": "",
+      "description": "第五街の説明（皇城西第三街・十一坊及西市）。",
+      "section_ids": [
+        "T35"
+      ],
+      "sections": [
+        "昭行坊"
+      ],
+      "refs": [
+        "L218",
+        "L219",
+        "L220",
+        "L221"
+      ],
+      "refs_compact": "L218–L221",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-096",
+        "fang_name": "昭行坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "修真坊",
+      "reading": "",
+      "description": "漢靈臺の餘趾。",
+      "section_ids": [
+        "T36"
+      ],
+      "sections": [
+        "修真坊"
+      ],
+      "refs": [
+        "L222",
+        "L223",
+        "L224",
+        "L225",
+        "L226"
+      ],
+      "refs_compact": "L222–L226",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-097",
+        "fang_name": "修眞坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「修真坊」、GIS「修眞坊」。"
+    },
+    {
+      "category": "坊",
+      "name": "普寧坊",
+      "reading": "",
+      "description": "漢太學・辟雍、東明觀、靈化寺、秡祠。",
+      "section_ids": [
+        "T37"
+      ],
+      "sections": [
+        "普寧坊"
+      ],
+      "refs": [
+        "L227",
+        "L228",
+        "L229",
+        "L230",
+        "L231",
+        "L232",
+        "L233",
+        "L234",
+        "L235",
+        "L236",
+        "L237"
+      ],
+      "refs_compact": "L227–L237",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-098",
+        "fang_name": "普寧坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "義寧坊",
+      "reading": "",
+      "description": "化度寺（信行の三階教・無盡藏院・裴玄智盗難譚と題詩）、積善尼寺、波斯胡寺。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L238",
+        "L239",
+        "L240",
+        "L241",
+        "L242",
+        "L243",
+        "L244",
+        "L245",
+        "L246",
+        "L247",
+        "L248",
+        "L249",
+        "L250",
+        "L251",
+        "L252",
+        "L253",
+        "L254",
+        "L255",
+        "L256",
+        "L257",
+        "L258",
+        "L259",
+        "L260",
+        "L261",
+        "L262"
+      ],
+      "refs_compact": "L238–L262",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-099",
+        "fang_name": "義寧坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "居德坊",
+      "reading": "",
+      "description": "凝觀寺（法慶・大智譚）、光天寺、普□寺、奉恩寺。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L263",
+        "L264",
+        "L265",
+        "L266",
+        "L267",
+        "L268",
+        "L269",
+        "L270",
+        "L271",
+        "L272",
+        "L273",
+        "L274",
+        "L275",
+        "L276",
+        "L277",
+        "L278",
+        "L279"
+      ],
+      "refs_compact": "L263–L279",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-100",
+        "fang_name": "居徳坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「居德坊」、GIS「居徳坊」。"
+    },
+    {
+      "category": "坊",
+      "name": "群賢坊",
+      "reading": "",
+      "description": "長安縣廨、永泰寺、大法寺、崇義寺。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L280",
+        "L281",
+        "L282",
+        "L283",
+        "L284",
+        "L285",
+        "L286",
+        "L287"
+      ],
+      "refs_compact": "L280–L287",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-101",
+        "fang_name": "羣賢坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「群賢坊」、GIS「羣賢坊」。"
+    },
+    {
+      "category": "坊",
+      "name": "嘉會坊",
+      "reading": "",
+      "description": "裒義寺（本尉遲剛宅）、靈安寺。",
+      "section_ids": [
+        "T41"
+      ],
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs": [
+        "L288",
+        "L289",
+        "L290",
+        "L291",
+        "L292"
+      ],
+      "refs_compact": "L288–L292",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-092",
+        "fang_name": "嘉㑹坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「嘉會坊」、GIS「嘉㑹坊」。"
+    },
+    {
+      "category": "坊",
+      "name": "永平坊",
+      "reading": "",
+      "description": "宣化尼寺、□心尼寺、真化經寺、中宗昭容上官氏宅。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L293",
+        "L294",
+        "L295",
+        "L296",
+        "L297",
+        "L298"
+      ],
+      "refs_compact": "L293–L298",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-093",
+        "fang_name": "永平坊",
+        "side": "west",
+        "street": 4,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "懷德坊",
+      "reading": "",
+      "description": "富商鄭鳳熾・王元寶の譚、羅漢寺、淨虚觀。",
+      "section_ids": [
+        "T43"
+      ],
+      "sections": [
+        "懷德坊"
+      ],
+      "refs": [
+        "L299",
+        "L300",
+        "L301",
+        "L302",
+        "L303",
+        "L304",
+        "L305",
+        "L306",
+        "L307",
+        "L308",
+        "L309",
+        "L310",
+        "L311",
+        "L312",
+        "L313",
+        "L314",
+        "L315",
+        "L316",
+        "L317",
+        "L318"
+      ],
+      "refs_compact": "L299–L318",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-102",
+        "fang_name": "懐德坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「懷德坊」、GIS「懐德坊」。"
+    },
+    {
+      "category": "坊",
+      "name": "待賢坊",
+      "reading": "",
+      "description": "天下諸州朝集使の邸、會聖觀。",
+      "section_ids": [
+        "T44"
+      ],
+      "sections": [
+        "待賢坊"
+      ],
+      "refs": [
+        "L319",
+        "L320",
+        "L321"
+      ],
+      "refs_compact": "L319–L321",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-105",
+        "fang_name": "待賢坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "淳和坊",
+      "reading": "",
+      "description": "隱太子廟。",
+      "section_ids": [
+        "T45"
+      ],
+      "sections": [
+        "淳和坊"
+      ],
+      "refs": [
+        "L322",
+        "L323"
+      ],
+      "refs_compact": "L322–L323",
+      "confidence": "低",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-106",
+        "fang_name": "永和坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": "本伝「淳和坊」、GIS「永和坊」。同名坊はなく、位置（待賢坊の次、常安坊の前）から永和坊に當たると見られる。長安志に淳和坊の改称譚があるかは未確認。"
+    },
+    {
+      "category": "坊",
+      "name": "常安坊",
+      "reading": "",
+      "description": "章懷太子廟。",
+      "section_ids": [
+        "T46"
+      ],
+      "sections": [
+        "常安坊"
+      ],
+      "refs": [
+        "L324",
+        "L325"
+      ],
+      "refs_compact": "L324–L325",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-107",
+        "fang_name": "常安坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "和平坊",
+      "reading": "",
+      "description": "大莊嚴寺・總持寺。",
+      "section_ids": [
+        "T47"
+      ],
+      "sections": [
+        "和平坊"
+      ],
+      "refs": [
+        "L326",
+        "L327"
+      ],
+      "refs_compact": "L326–L327",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-108",
+        "fang_name": "和平坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "陽坊坊",
+      "reading": "",
+      "description": "京城西南隅。大莊嚴寺・大總持寺（隋禪定寺）・辨才寺・慧日寺。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L328",
+        "L329",
+        "L330",
+        "L331",
+        "L332",
+        "L333",
+        "L334",
+        "L335",
+        "L336",
+        "L337",
+        "L338"
+      ],
+      "refs_compact": "L328–L338",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-109",
+        "fang_name": "永陽坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": "本伝は原文「陽坊坊」。D（佚存叢書本）は「陽坊」。GISは永陽坊で、本伝は「永」を欠くと見られる（校注候補）。"
+    },
+    {
+      "category": "坊",
+      "name": "崇化坊",
+      "reading": "",
+      "description": "龍興觀、經行寺、淨樂尼寺。",
+      "section_ids": [
+        "T49"
+      ],
+      "sections": [
+        "崇化坊"
+      ],
+      "refs": [
+        "L339",
+        "L340",
+        "L341",
+        "L342",
+        "L343"
+      ],
+      "refs_compact": "L339–L343",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-103",
+        "fang_name": "崇化坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "坊",
+      "name": "豐邑坊",
+      "reading": "",
+      "description": "方相の賃貸、房氏譚、莊嚴寺・總持寺縁起と智興の明鐘譚。",
+      "section_ids": [
+        "T50"
+      ],
+      "sections": [
+        "豐邑坊"
+      ],
+      "refs": [
+        "L344",
+        "L345",
+        "L346",
+        "L347",
+        "L348",
+        "L349",
+        "L350",
+        "L351",
+        "L352",
+        "L353",
+        "L354",
+        "L355",
+        "L356",
+        "L357",
+        "L358",
+        "L359",
+        "L360",
+        "L361",
+        "L362",
+        "L363"
+      ],
+      "refs_compact": "L344–L363",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "fang_id": "fang-104",
+        "fang_name": "豐邑坊",
+        "side": "west",
+        "street": 5,
+        "gis_confidence": "高"
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "金仙女官觀",
+      "reading": "きんせんにょかんかん",
+      "description": "輔興坊東南隅の女官觀。景雲二年（711）、睿宗第八女・西城公主（金仙）の出家のため建立。",
+      "section_ids": [
+        "T01"
+      ],
+      "sections": [
+        "輔興坊"
+      ],
+      "refs": [
+        "L007"
+      ],
+      "refs_compact": "L007",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0543",
+        "place_name": "金仙女冠觀",
+        "kind": "観",
+        "fang_id": "fang-074",
+        "fang_name": "輔興坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "玉真女官觀",
+      "reading": "ぎょくしんにょかんかん",
+      "description": "輔興坊西南隅。本は工部尚書莘國公竇誕の宅、武太后の時崇先府、景雲二年（711）玉真公主のため觀とする。",
+      "section_ids": [
+        "T01"
+      ],
+      "sections": [
+        "輔興坊"
+      ],
+      "refs": [
+        "L008"
+      ],
+      "refs_compact": "L008",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0544",
+        "place_name": "玉貞女冠觀",
+        "kind": "観",
+        "fang_id": "fang-074",
+        "fang_name": "輔興坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "龍興寺（頒政坊）",
+      "reading": "りゅうこうじ",
+      "description": "頒政坊南門の東。貞觀五年（631）、太子承乾の建立。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L014"
+      ],
+      "refs_compact": "L014",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0545",
+        "place_name": "龍興寺",
+        "kind": "寺",
+        "fang_id": "fang-075",
+        "fang_name": "頌政坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "慧雲寺",
+      "reading": "えうんじ",
+      "description": "頒政坊西北隅。もと隋の慧雲寺で、舊に佛殿があり、鄭法輪の書跡がある。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L015"
+      ],
+      "refs_compact": "L015",
+      "confidence": "高",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS（長安志）に該当項目なし。"
+    },
+    {
+      "category": "寺観",
+      "name": "建法尼寺",
+      "reading": "けんぽうにじ",
+      "description": "頒政坊十字街の東の北。隋開皇三年（583）、坊人田通の建立。寺額一百枚の故事を載せる。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L016"
+      ],
+      "refs_compact": "L016",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0546",
+        "place_name": "建法尼寺",
+        "kind": "寺",
+        "fang_id": "fang-075",
+        "fang_name": "頌政坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "澄空尼寺",
+      "reading": "ちょうくうにじ",
+      "description": "頒政坊十字街の北の東。もと工部尚書段綸の祖廟、貞觀十七年（643）真空寺、武太后が澄空寺と改める。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L020"
+      ],
+      "refs_compact": "L020",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0547",
+        "place_name": "證空尼寺",
+        "kind": "寺",
+        "fang_id": "fang-075",
+        "fang_name": "頌政坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "大崇福觀",
+      "reading": "だいそうふくかん",
+      "description": "頒政坊西北隅。もと楊士の宅、咸亨中（670–674）太平公主のため建立。道士劉寶槪の伝。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L021"
+      ],
+      "refs_compact": "L021",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS（長安志）の同坊には昭成觀があり、大崇福觀は未収録。"
+    },
+    {
+      "category": "寺観",
+      "name": "法海寺",
+      "reading": "ほうかいじ",
+      "description": "布政坊西門の南。もと隋の江南總管・清水公賀秡華の宅、開皇七年（587）沙門法海のため寺とする。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L025"
+      ],
+      "refs_compact": "L025",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0554",
+        "place_name": "法海寺",
+        "kind": "寺",
+        "fang_id": "fang-076",
+        "fang_name": "布政坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "濟法寺",
+      "reading": "さいほうじ",
+      "description": "布政坊北門の東。隋開皇二年（582）、沙門法藏の建立。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L045"
+      ],
+      "refs_compact": "L045",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0555",
+        "place_name": "濟法寺",
+        "kind": "寺",
+        "fang_id": "fang-076",
+        "fang_name": "布政坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "明覺尼寺",
+      "reading": "みょうかくにじ",
+      "description": "布政坊十字街の東の北。もと隋御史大夫裴藴の宅、河間王弘の建立。開皇七年（587）の鐘。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L046"
+      ],
+      "refs_compact": "L046",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0556",
+        "place_name": "明覺尼寺",
+        "kind": "寺",
+        "fang_id": "fang-076",
+        "fang_name": "布政坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "胡祅祠",
+      "reading": "こけんし",
+      "description": "布政坊西南隅。武德四年（621）建立。西域の胡天神（摩醯首羅）を祀る。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L048",
+        "L049"
+      ],
+      "refs_compact": "L048–L049",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0558",
+        "place_name": "胡祅祠",
+        "kind": "祠廟",
+        "fang_id": "fang-076",
+        "fang_name": "布政坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "懿德寺",
+      "reading": "いとくじ",
+      "description": "延壽坊南門の西。隋開皇六年（586）李圓通の建立、神龍元年（705）中宗が懿德太子追福のため禪院に修飾。",
+      "section_ids": [
+        "T04"
+      ],
+      "sections": [
+        "延壽坊"
+      ],
+      "refs": [
+        "L052"
+      ],
+      "refs_compact": "L052",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0566",
+        "place_name": "懿徳寺",
+        "kind": "寺",
+        "fang_id": "fang-077",
+        "fang_name": "延夀坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "勝光寺",
+      "reading": "しょうこうじ",
+      "description": "光德坊西南隅。もと隋の幽州總管燕榮の宅。寺西院に晝行僧・團花・王定の筆。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L069"
+      ],
+      "refs_compact": "L069",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0571",
+        "place_name": "勝光寺",
+        "kind": "寺",
+        "fang_id": "fang-078",
+        "fang_name": "光徳坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "慈悲寺",
+      "reading": "じひじ",
+      "description": "光德坊十字街の東の北。武德元年（618）、高宗（原文）が沙門曇獻のため建立。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L070"
+      ],
+      "refs_compact": "L070",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0572",
+        "place_name": "慈悲寺",
+        "kind": "寺",
+        "fang_id": "fang-078",
+        "fang_name": "光徳坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "西明寺",
+      "reading": "さいみょうじ",
+      "description": "延康坊西南隅。本隋尚書令越國公楊素宅、武德初萬春公主宅、貞觀中濮恭王に賜い、死後寺。楊素舊井（靈井）。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L073",
+        "L079"
+      ],
+      "refs_compact": "L073、L079",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0578",
+        "place_name": "西明寺",
+        "kind": "寺",
+        "fang_id": "fang-079",
+        "fang_name": "延康坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "靜法寺",
+      "reading": "じょうほうじ",
+      "description": "延康坊東南隅。隋開皇十年（590）右武侯大將軍陳國公竇機の建立。西院に水浮閣。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L109"
+      ],
+      "refs_compact": "L109",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0580",
+        "place_name": "靜法寺",
+        "kind": "寺",
+        "fang_id": "fang-079",
+        "fang_name": "延康坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "大覺寺",
+      "reading": "だいかくじ",
+      "description": "崇賢坊十字街の北の西。開皇三年（583）、文帝の醫人周子祭の建立。",
+      "section_ids": [
+        "T07"
+      ],
+      "sections": [
+        "崇賢坊"
+      ],
+      "refs": [
+        "L112"
+      ],
+      "refs_compact": "L112",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0585",
+        "place_name": "大覺寺",
+        "kind": "寺",
+        "fang_id": "fang-080",
+        "fang_name": "崇賢坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "法明尼寺",
+      "reading": "ほうみょうにじ",
+      "description": "崇賢坊西門の南。開皇八年（588）、長安の富商王道賓が捨宅建立。",
+      "section_ids": [
+        "T07"
+      ],
+      "sections": [
+        "崇賢坊"
+      ],
+      "refs": [
+        "L114"
+      ],
+      "refs_compact": "L114",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0586",
+        "place_name": "法明尼寺",
+        "kind": "寺",
+        "fang_id": "fang-080",
+        "fang_name": "崇賢坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "紀國寺",
+      "reading": "きこくじ",
+      "description": "延福坊西南隅。開皇六年（586）、獻皇后が母・紀國夫人崔氏のため建立。",
+      "section_ids": [
+        "T08"
+      ],
+      "sections": [
+        "延福坊"
+      ],
+      "refs": [
+        "L116"
+      ],
+      "refs_compact": "L116",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0591",
+        "place_name": "紀國寺",
+        "kind": "寺",
+        "fang_id": "fang-081",
+        "fang_name": "延福坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "新都寺",
+      "reading": "しんとじ",
+      "description": "延福坊東南隅の郯王府の舊寺。寺は廢され今は郯王府となる。",
+      "section_ids": [
+        "T08"
+      ],
+      "sections": [
+        "延福坊"
+      ],
+      "refs": [
+        "L117"
+      ],
+      "refs_compact": "L117",
+      "confidence": "高",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GISに郯王府・新都寺の項目なし。"
+    },
+    {
+      "category": "寺観",
+      "name": "千福寺",
+      "reading": "せんふくじ",
+      "description": "安定坊東南隅。もと章懷太子の宅、咸亨四年（673）捨宅建立。",
+      "section_ids": [
+        "T13"
+      ],
+      "sections": [
+        "安定坊"
+      ],
+      "refs": [
+        "L125"
+      ],
+      "refs_compact": "L125",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0607",
+        "place_name": "千福寺",
+        "kind": "寺",
+        "fang_id": "fang-086",
+        "fang_name": "安定坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "福林寺",
+      "reading": "ふくりんじ",
+      "description": "安定坊西南隅。武德元年（618）建立。",
+      "section_ids": [
+        "T13"
+      ],
+      "sections": [
+        "安定坊"
+      ],
+      "refs": [
+        "L126"
+      ],
+      "refs_compact": "L126",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0608",
+        "place_name": "福林寺",
+        "kind": "寺",
+        "fang_id": "fang-086",
+        "fang_name": "安定坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "五通觀",
+      "reading": "ごつうかん",
+      "description": "安定坊東北隅。隋開皇八年（588）、道士焦子順のため建立。五通の名は鬼神驅使の伝による。",
+      "section_ids": [
+        "T13"
+      ],
+      "sections": [
+        "安定坊"
+      ],
+      "refs": [
+        "L127"
+      ],
+      "refs_compact": "L127",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0609",
+        "place_name": "五通觀",
+        "kind": "観",
+        "fang_id": "fang-086",
+        "fang_name": "安定坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "崇福寺",
+      "reading": "すうふくじ",
+      "description": "休祥坊東北隅。もと開府儀同三司・觀國公楊恭仁の宅、咸亨元年（670）武皇后の外氏故宅に建立。",
+      "section_ids": [
+        "T14"
+      ],
+      "sections": [
+        "休祥坊"
+      ],
+      "refs": [
+        "L133"
+      ],
+      "refs_compact": "L133",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0614",
+        "place_name": "崇福寺",
+        "kind": "寺",
+        "fang_id": "fang-087",
+        "fang_name": "休祥坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "萬善尼寺",
+      "reading": "まんぜんにじ",
+      "description": "休祥坊東南隅。周宣帝大象二年（580）建立。開皇二年（582）周氏皇后嬪御千余人を尼とした。",
+      "section_ids": [
+        "T14"
+      ],
+      "sections": [
+        "休祥坊"
+      ],
+      "refs": [
+        "L134"
+      ],
+      "refs_compact": "L134",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0615",
+        "place_name": "萬善尼寺",
+        "kind": "寺",
+        "fang_id": "fang-087",
+        "fang_name": "休祥坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "昭成尼寺",
+      "reading": "しょうじょうにじ",
+      "description": "休祥坊の寺の西。先天二年（713）、昭成皇后のため立てて昭成寺とする。",
+      "section_ids": [
+        "T14"
+      ],
+      "sections": [
+        "休祥坊"
+      ],
+      "refs": [
+        "L136"
+      ],
+      "refs_compact": "L136",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0616",
+        "place_name": "昭成尼寺",
+        "kind": "寺",
+        "fang_id": "fang-087",
+        "fang_name": "休祥坊",
+        "gis_confidence": "低",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "開善尼寺",
+      "reading": "かいぜんにじ",
+      "description": "金城坊東南隅。隋開皇中、宮人の陳宣華・蔡容華の二人が建立。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L144"
+      ],
+      "refs_compact": "L144",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0622",
+        "place_name": "開善尼寺",
+        "kind": "寺",
+        "fang_id": "fang-088",
+        "fang_name": "金城坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "會昌寺",
+      "reading": "えしょうじ",
+      "description": "金城坊西南隅。義寧元年（617）太宗が頓兵した地に、武德元年（618）建立。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L145"
+      ],
+      "refs_compact": "L145",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0624",
+        "place_name": "㑹昌寺",
+        "kind": "寺",
+        "fang_id": "fang-088",
+        "fang_name": "金城坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "樂善寺",
+      "reading": "らくぜんじ",
+      "description": "金城坊十字街の南の東。開皇六年（586）、尉遲逈の孫大師がその祖のため建立。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L146"
+      ],
+      "refs_compact": "L146",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0625",
+        "place_name": "樂善尼寺",
+        "kind": "寺",
+        "fang_id": "fang-088",
+        "fang_name": "金城坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": "GIS名は「樂善尼寺」。同寺と見られる。"
+    },
+    {
+      "category": "寺観",
+      "name": "三洞女官觀",
+      "reading": "さんどうにょかんかん",
+      "description": "醴泉坊西南隅。隋開皇七年（587）建立。",
+      "section_ids": [
+        "T16"
+      ],
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs": [
+        "L149"
+      ],
+      "refs_compact": "L149",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0627",
+        "place_name": "三洞女冠觀",
+        "kind": "観",
+        "fang_id": "fang-089",
+        "fang_name": "醴泉坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "妙勝尼寺",
+      "reading": "みょうしょうにじ",
+      "description": "醴泉坊の觀の北。開皇三年（583）、周の平原公主の建立。",
+      "section_ids": [
+        "T16"
+      ],
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs": [
+        "L151"
+      ],
+      "refs_compact": "L151",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0628",
+        "place_name": "妙勝尼寺",
+        "kind": "寺",
+        "fang_id": "fang-089",
+        "fang_name": "醴泉坊",
+        "gis_confidence": "低",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "醴泉寺",
+      "reading": "れいせんじ",
+      "description": "醴泉坊十字街の北の西。初め隋の醴泉監、開皇十三年（593）監を廢して寺とする。",
+      "section_ids": [
+        "T16"
+      ],
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs": [
+        "L152"
+      ],
+      "refs_compact": "L152",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0629",
+        "place_name": "醴泉寺",
+        "kind": "寺",
+        "fang_id": "fang-089",
+        "fang_name": "醴泉坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "波斯胡寺（義寧坊）",
+      "reading": "はしこじ",
+      "description": "義寧坊十字街の東の北の祠寺。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊",
+        "醴泉坊"
+      ],
+      "refs": [
+        "L155",
+        "L262"
+      ],
+      "refs_compact": "L155、L262",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0672",
+        "place_name": "波斯胡寺",
+        "kind": "寺",
+        "fang_id": "fang-099",
+        "fang_name": "義寧坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "波斯胡寺（醴泉坊）",
+      "reading": "はしこじ",
+      "description": "醴泉坊十字街の南の東。儀鳳二年（677）、波斯王畢路斯の奏請により置く。",
+      "section_ids": [
+        "T16"
+      ],
+      "sections": [
+        "醴泉坊",
+        "義寧坊"
+      ],
+      "refs": [
+        "L155",
+        "L262"
+      ],
+      "refs_compact": "L155、L262",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0630",
+        "place_name": "舊波斯胡寺",
+        "kind": "寺",
+        "fang_id": "fang-089",
+        "fang_name": "醴泉坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "秡祠（醴泉坊）",
+      "reading": "はつし",
+      "description": "醴泉坊西北隅の祠。",
+      "section_ids": [
+        "T16"
+      ],
+      "sections": [
+        "醴泉坊",
+        "普寧坊"
+      ],
+      "refs": [
+        "L156",
+        "L237"
+      ],
+      "refs_compact": "L156、L237",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0631",
+        "place_name": "祅祠",
+        "kind": "祠廟",
+        "fang_id": "fang-089",
+        "fang_name": "醴泉坊",
+        "gis_confidence": "中",
+        "candidate_count": 3,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "大雲經寺",
+      "reading": "だいうんぎょうじ",
+      "description": "懷遠坊東南隅。開皇四年（584）、文帝が沙門法經のため建立。二浮閣、三絶（鄭法倫・田僧亮・揚契丹の畫、韓伯通の佛像）。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L166"
+      ],
+      "refs_compact": "L166",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0639",
+        "place_name": "大雲經寺",
+        "kind": "寺",
+        "fang_id": "fang-090",
+        "fang_name": "懐逺坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "功德尼寺",
+      "reading": "くどくにじ",
+      "description": "懷遠坊十字街の東の北。隋開皇七年（587）、周宣帝の女・細要公主の建立、武德中にここへ移る。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L169"
+      ],
+      "refs_compact": "L169",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0641",
+        "place_name": "功徳尼寺",
+        "kind": "寺",
+        "fang_id": "fang-090",
+        "fang_name": "懐逺坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "澄虚觀",
+      "reading": "ちょうきょかん",
+      "description": "道德坊。隋代にあり、武德中に廢された。",
+      "section_ids": [
+        "T20"
+      ],
+      "sections": [
+        "道德坊"
+      ],
+      "refs": [
+        "L174"
+      ],
+      "refs_compact": "L174",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS（長安志）の道德坊には開元觀があり、澄虚觀は未収録。"
+    },
+    {
+      "category": "寺観",
+      "name": "温國寺",
+      "reading": "おんこくじ",
+      "description": "太平坊西南隅。景龍九年（原文のまま）、煬帝が温主のため建立と伝える。",
+      "section_ids": [
+        "T23"
+      ],
+      "sections": [
+        "太平坊"
+      ],
+      "refs": [
+        "L181"
+      ],
+      "refs_compact": "L181",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0505",
+        "place_name": "温國寺",
+        "kind": "寺",
+        "fang_id": "fang-064",
+        "fang_name": "太平坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "淨土院",
+      "reading": "じょうどいん",
+      "description": "温國寺内の院。京城の最妙とされる。",
+      "section_ids": [
+        "T23"
+      ],
+      "sections": [
+        "太平坊"
+      ],
+      "refs": [
+        "L182"
+      ],
+      "refs_compact": "L182",
+      "confidence": "高",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GISには寺院本体（温國寺）のみで院は未収録。"
+    },
+    {
+      "category": "寺観",
+      "name": "定水寺",
+      "reading": "じょうすいじ",
+      "description": "太平坊西門の北。隋開皇十年（590）、荆州總管・上明公楊紀が禪師慧能のため建立。",
+      "section_ids": [
+        "T23"
+      ],
+      "sections": [
+        "太平坊"
+      ],
+      "refs": [
+        "L183"
+      ],
+      "refs_compact": "L183",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0506",
+        "place_name": "定水寺",
+        "kind": "寺",
+        "fang_id": "fang-064",
+        "fang_name": "太平坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "興聖尼寺",
+      "reading": "こうせいにじ",
+      "description": "通義坊西南隅。高祖の潛龍舊宅。武德元年（618）通義宫とし、貞觀元年（627）寺とする。",
+      "section_ids": [
+        "T24"
+      ],
+      "sections": [
+        "通義坊"
+      ],
+      "refs": [
+        "L186",
+        "L187"
+      ],
+      "refs_compact": "L186–L187",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0514",
+        "place_name": "興聖尼寺",
+        "kind": "寺",
+        "fang_id": "fang-065",
+        "fang_name": "通義坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "空觀寺",
+      "reading": "くうかんじ",
+      "description": "興化坊西南隅。隋開皇七年（587）、右衛大將軍・駙馬都尉・洵陽公元孝矩が捨宅建立。",
+      "section_ids": [
+        "T25"
+      ],
+      "sections": [
+        "興化坊"
+      ],
+      "refs": [
+        "L193"
+      ],
+      "refs_compact": "L193",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0519",
+        "place_name": "空觀寺",
+        "kind": "寺",
+        "fang_id": "fang-066",
+        "fang_name": "興化坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "崇聖寺",
+      "reading": "すうしょうじ",
+      "description": "崇德坊西南隅。隋仁壽元年（601）、秦孝王俊が捨宅建立。",
+      "section_ids": [
+        "T26"
+      ],
+      "sections": [
+        "崇德坊"
+      ],
+      "refs": [
+        "L197"
+      ],
+      "refs_compact": "L197",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0524",
+        "place_name": "崇聖寺",
+        "kind": "寺",
+        "fang_id": "fang-067",
+        "fang_name": "崇徳坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "證果尼寺",
+      "reading": "しょうかにじ",
+      "description": "崇德坊東北隅。隋開皇二年（582）建立。",
+      "section_ids": [
+        "T26"
+      ],
+      "sections": [
+        "崇德坊"
+      ],
+      "refs": [
+        "L198"
+      ],
+      "refs_compact": "L198",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0525",
+        "place_name": "證果尼寺",
+        "kind": "寺",
+        "fang_id": "fang-067",
+        "fang_name": "崇徳坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "興福寺",
+      "reading": "こうふくじ",
+      "description": "循德坊西北隅。もと左領軍大將軍・彭國公王君廓の宅、貞觀八年（634）太宗が穆皇后竇氏の追福のため建立。",
+      "section_ids": [
+        "T32"
+      ],
+      "sections": [
+        "循德坊"
+      ],
+      "refs": [
+        "L209"
+      ],
+      "refs_compact": "L209",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0541",
+        "place_name": "興福寺",
+        "kind": "寺",
+        "fang_id": "fang-073",
+        "fang_name": "修徳坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": "GISは修徳坊(fang-073)。本伝は循德坊（修德坊の異文と見られる）。"
+    },
+    {
+      "category": "寺観",
+      "name": "天堂",
+      "reading": "てんどう",
+      "description": "武太后が興福寺の尼と佛像を東都に移す際、置いて供養した堂。後に災火で燼滅したと伝える。",
+      "section_ids": [
+        "T32"
+      ],
+      "sections": [
+        "循德坊"
+      ],
+      "refs": [
+        "L210",
+        "L211"
+      ],
+      "refs_compact": "L210–L211",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録（唐長安の施設としては不詳）。"
+    },
+    {
+      "category": "寺観",
+      "name": "東明觀",
+      "reading": "とうめいかん",
+      "description": "普寧坊東南隅。明慶元年（656）、孝敬（中宗）が皇太子に升った時建立。規度は西明寺に倣う。",
+      "section_ids": [
+        "T37"
+      ],
+      "sections": [
+        "普寧坊"
+      ],
+      "refs": [
+        "L232"
+      ],
+      "refs_compact": "L232",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0665",
+        "place_name": "東明觀",
+        "kind": "観",
+        "fang_id": "fang-098",
+        "fang_name": "普寧坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "靈化寺",
+      "reading": "れいかじ",
+      "description": "普寧坊十字街の東の北。隋開皇二年（582）、沙門善告の建立。講堂の古冢の怪。",
+      "section_ids": [
+        "T37"
+      ],
+      "sections": [
+        "普寧坊"
+      ],
+      "refs": [
+        "L234"
+      ],
+      "refs_compact": "L234",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0666",
+        "place_name": "靈化寺",
+        "kind": "寺",
+        "fang_id": "fang-098",
+        "fang_name": "普寧坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "化度寺",
+      "reading": "けどじ",
+      "description": "義寧坊南門の東。もと隋左僕射・齊國公高潁の宅、開皇三年（583）寺。信行の三階教、無盡藏院、裴玄智の盗難譚。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L239",
+        "L242"
+      ],
+      "refs_compact": "L239、L242",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0670",
+        "place_name": "化度寺",
+        "kind": "寺",
+        "fang_id": "fang-099",
+        "fang_name": "義寧坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "福先寺",
+      "reading": "ふくせんじ",
+      "description": "東都（洛陽）の寺。武太后が化度寺の無盡藏をここに移したと伝える。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L259"
+      ],
+      "refs_compact": "L259",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "洛陽の寺のため唐長安GISの対象外。"
+    },
+    {
+      "category": "寺観",
+      "name": "積善尼寺",
+      "reading": "せきぜんにじ",
+      "description": "義寧坊西北隅。隋開皇十二年（592）、左僕射高潁の妻・賀拔氏の建立。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L261"
+      ],
+      "refs_compact": "L261",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0671",
+        "place_name": "積善尼寺",
+        "kind": "寺",
+        "fang_id": "fang-099",
+        "fang_name": "義寧坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "凝觀寺",
+      "reading": "ぎょうかんじ",
+      "description": "居德坊内に隋代あった寺。僧法慶の奇譚。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L265",
+        "L267",
+        "L271"
+      ],
+      "refs_compact": "L265、L267、L271",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS（長安志）の居徳坊に凝觀寺の項目なし。"
+    },
+    {
+      "category": "寺観",
+      "name": "寶昌寺",
+      "reading": "ほうしょうじ",
+      "description": "居德坊の凝觀寺譚に登場する寺。僧大智のいた寺。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L268"
+      ],
+      "refs_compact": "L268",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "寺観",
+      "name": "光天寺",
+      "reading": "こうてんじ",
+      "description": "居德坊東南隅。漢の圜丘餘趾があり、光天元年に光天寺と改めたと伝える。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L273",
+        "L276"
+      ],
+      "refs_compact": "L273、L276",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0675",
+        "place_name": "先天寺",
+        "kind": "寺",
+        "fang_id": "fang-100",
+        "fang_name": "居徳坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": "GIS（長安志）は同坊東南隅に先天寺を載せる。本伝「光天寺」「光天元年」は先天寺・先天元年の誤刻の可能性がある（未確認）。"
+    },
+    {
+      "category": "寺観",
+      "name": "普□寺",
+      "reading": "ふじ",
+      "description": "居德坊西北隅。開皇七年（587）、突厥の開府儀同三司鮮于遵義が捨宅建立。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L277"
+      ],
+      "refs_compact": "L277",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0676",
+        "place_name": "普集寺",
+        "kind": "寺",
+        "fang_id": "fang-100",
+        "fang_name": "居徳坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": "原文「普□寺」。GIS（長安志）は同坊西北隅に普集寺を載せる。普集寺と見られる（推定）。"
+    },
+    {
+      "category": "寺観",
+      "name": "奉恩寺",
+      "reading": "ほうおんじ",
+      "description": "居德坊南門の西。もと將軍尉遲樂の宅、神龍二年（706）寺とする。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L279"
+      ],
+      "refs_compact": "L279",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0677",
+        "place_name": "奉恩寺",
+        "kind": "寺",
+        "fang_id": "fang-100",
+        "fang_name": "居徳坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "永泰寺",
+      "reading": "えいたいじ",
+      "description": "群賢坊南門の東。神龍中（705–707）、中宗が永泰公主の追福のため建立。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L283"
+      ],
+      "refs_compact": "L283",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0643",
+        "place_name": "永泰寺",
+        "kind": "寺",
+        "fang_id": "fang-091",
+        "fang_name": "長夀坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": true
+      },
+      "note": "GIS（長安志）は長壽坊(fang-091)に永泰寺を置く。本伝は群賢坊の条に記載（錯簡により長壽坊の記事が群賢坊の後に混在したものと見られる）。"
+    },
+    {
+      "category": "寺観",
+      "name": "大法寺",
+      "reading": "だいほうじ",
+      "description": "群賢坊北門の東。武德中（618–626）、左光祿大夫囗遠の建立。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L286"
+      ],
+      "refs_compact": "L286",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0644",
+        "place_name": "大法寺",
+        "kind": "寺",
+        "fang_id": "fang-091",
+        "fang_name": "長夀坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": true
+      },
+      "note": "GIS（長安志）は長壽坊(fang-091)に大法寺を置く。本伝は群賢坊の条に記載（錯簡により長壽坊の記事が混在したものと見られる）。"
+    },
+    {
+      "category": "寺観",
+      "name": "崇義寺",
+      "reading": "すうぎじ",
+      "description": "群賢坊十字街の西の北。武德二年（619）、桂陽公主が駙馬趙慈景のため建立。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L287"
+      ],
+      "refs_compact": "L287",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0645",
+        "place_name": "崇義寺",
+        "kind": "寺",
+        "fang_id": "fang-091",
+        "fang_name": "長夀坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": true
+      },
+      "note": "GIS（長安志）は長壽坊(fang-091)に崇義寺を置く。本伝は群賢坊の条に記載（錯簡により長壽坊の記事が混在したものと見られる）。"
+    },
+    {
+      "category": "寺観",
+      "name": "裒義寺",
+      "reading": "ほうぎじ",
+      "description": "嘉會坊西南隅。もと隋の大保・吳武公尉遲剛の宅。兄・迥の妙象寺を移し、改名して裒義寺とする。",
+      "section_ids": [
+        "T41"
+      ],
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs": [
+        "L289",
+        "L290"
+      ],
+      "refs_compact": "L289–L290",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0650",
+        "place_name": "褒義寺",
+        "kind": "寺",
+        "fang_id": "fang-092",
+        "fang_name": "嘉㑹坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "妙象寺",
+      "reading": "みょうぞうじ",
+      "description": "故都城中に尉遲逈が置いた寺。移都後、剛がここに再建して裒義寺と改める。",
+      "section_ids": [
+        "T41"
+      ],
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs": [
+        "L290"
+      ],
+      "refs_compact": "L290",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録（故都城中の寺）。"
+    },
+    {
+      "category": "寺観",
+      "name": "靈安寺",
+      "reading": "れいあんじ",
+      "description": "嘉會坊十字街の西の北。武德三年（620）、高祖が衛懷王玄霸のため建立。",
+      "section_ids": [
+        "T41"
+      ],
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs": [
+        "L292"
+      ],
+      "refs_compact": "L292",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0651",
+        "place_name": "靈安寺",
+        "kind": "寺",
+        "fang_id": "fang-092",
+        "fang_name": "嘉㑹坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "宣化尼寺",
+      "reading": "せんかにじ",
+      "description": "永平坊東門の北。隋開皇五年（585）、周の昌樂公主・駙馬都尉尉遲安が捨宅建立。寺門の金剛は雍法雅の制。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L294"
+      ],
+      "refs_compact": "L294",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0653",
+        "place_name": "宣化尼寺",
+        "kind": "寺",
+        "fang_id": "fang-093",
+        "fang_name": "永平坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "□心尼寺",
+      "reading": "しんにじ",
+      "description": "永平坊の尼寺。開皇八年（588）、宮者儀同宋祥が捨宅建立。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L296"
+      ],
+      "refs_compact": "L296",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "原文「□心尼寺」。GIS（長安志）の同坊に該当項目なし（羣賢坊の眞心尼寺とは坊が異なる）。"
+    },
+    {
+      "category": "寺観",
+      "name": "真化經寺",
+      "reading": "しんかけいじ",
+      "description": "永平坊十字街の北。開皇十年（590）、冀州剌史馮臘が捨宅建立。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L297"
+      ],
+      "refs_compact": "L297",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS（長安志）の羣賢坊に眞化尼寺があるが坊が異なる。要確認。"
+    },
+    {
+      "category": "寺観",
+      "name": "羅漢寺",
+      "reading": "らかんじ",
+      "description": "懷德坊西南隅。開皇六年（586）、雍州牧・楚公豆盧勣の建立。",
+      "section_ids": [
+        "T43"
+      ],
+      "sections": [
+        "懷德坊"
+      ],
+      "refs": [
+        "L311"
+      ],
+      "refs_compact": "L311",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0682",
+        "place_name": "羅漢寺",
+        "kind": "寺",
+        "fang_id": "fang-102",
+        "fang_name": "懐德坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "淨虚觀",
+      "reading": "じょうきょかん",
+      "description": "懷德坊東北隅。開皇七年（587）、隋文帝が道士□呂のため建立。呂は穀を卻き氣を練る。",
+      "section_ids": [
+        "T43"
+      ],
+      "sections": [
+        "懷德坊"
+      ],
+      "refs": [
+        "L317"
+      ],
+      "refs_compact": "L317",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS（長安志）の懷德坊に項目なし（豐邑坊に清虚觀があるが別）。"
+    },
+    {
+      "category": "寺観",
+      "name": "會聖觀",
+      "reading": "かいせいかん",
+      "description": "待賢坊東北隅。開皇七年（587）、隋文帝が秦王孝俊のため建立。",
+      "section_ids": [
+        "T44"
+      ],
+      "sections": [
+        "待賢坊"
+      ],
+      "refs": [
+        "L321"
+      ],
+      "refs_compact": "L321",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS（長安志）の待賢坊には天長觀があり、會聖觀は未収録。"
+    },
+    {
+      "category": "寺観",
+      "name": "大總持寺",
+      "reading": "だいそうじじ",
+      "description": "和平坊・陽坊（半己西）。隋大業元年（605）煬帝が父文帝のため禪定寺を建立、武德元年（618）總持寺と改む。",
+      "section_ids": [
+        "T47",
+        "T48",
+        "T50"
+      ],
+      "sections": [
+        "和平坊",
+        "陽坊坊",
+        "豐邑坊"
+      ],
+      "refs": [
+        "L327",
+        "L358",
+        "L359"
+      ],
+      "refs_compact": "L327、L358–L359",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0699",
+        "place_name": "大緫持寺",
+        "kind": "寺",
+        "fang_id": "fang-109",
+        "fang_name": "永陽坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": "GISは和平坊 place-0697「總持寺」、永陽坊 place-0699「大緫持寺」。"
+    },
+    {
+      "category": "寺観",
+      "name": "大莊嚴寺",
+      "reading": "だいしょうごんじ",
+      "description": "和平坊・陽坊（半己東）。隋初、獻后のため禪定寺として建立、武德元年（618）莊嚴寺と改む。宇文愷の奏で木浮圖（三百三十仞）を建つ。",
+      "section_ids": [
+        "T47",
+        "T48",
+        "T50"
+      ],
+      "sections": [
+        "和平坊",
+        "陽坊坊",
+        "豐邑坊"
+      ],
+      "refs": [
+        "L327",
+        "L330",
+        "L357"
+      ],
+      "refs_compact": "L327、L330、L357",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0698",
+        "place_name": "大莊嚴寺",
+        "kind": "寺",
+        "fang_id": "fang-109",
+        "fang_name": "永陽坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": "和平坊（place-0696 莊嚴寺）と永陽坊（place-0698 大莊嚴寺）の両方にGIS項目がある。"
+    },
+    {
+      "category": "寺観",
+      "name": "辨才寺",
+      "reading": "べんざいじ",
+      "description": "陽坊十字街の西の北。もと鄭孝王亮の隋代舊宅。開皇十年（590）智疑のため群賢坊に建立、武德二年（619）ここに移る。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L333"
+      ],
+      "refs_compact": "L333",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0683",
+        "place_name": "辯才寺",
+        "kind": "寺",
+        "fang_id": "fang-102",
+        "fang_name": "懐德坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": true
+      },
+      "note": "GIS（長安志）は懷德坊に辯才寺を置く（place-0683）。本伝は陽坊の条に記載。坊の歸屬に食い違い。"
+    },
+    {
+      "category": "寺観",
+      "name": "慧日寺",
+      "reading": "えにちじ",
+      "description": "陽坊東門の北。開皇六年（586）建立、もと富商張通の宅。九層浮圖。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L336"
+      ],
+      "refs_compact": "L336",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0684",
+        "place_name": "慧日寺",
+        "kind": "寺",
+        "fang_id": "fang-102",
+        "fang_name": "懐德坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": true
+      },
+      "note": "GIS（長安志）は懷德坊に慧日寺を置く（place-0684）。本伝は陽坊の条に記載。坊の歸屬に食い違い。"
+    },
+    {
+      "category": "寺観",
+      "name": "龍興觀",
+      "reading": "りゅうこうかん",
+      "description": "崇化坊東南隅。貞觀五年（631）、太子承乾の病を道士秦英の祈禱で癒やしたことにより建立。",
+      "section_ids": [
+        "T49"
+      ],
+      "sections": [
+        "崇化坊"
+      ],
+      "refs": [
+        "L340"
+      ],
+      "refs_compact": "L340",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0687",
+        "place_name": "龍興觀",
+        "kind": "観",
+        "fang_id": "fang-103",
+        "fang_name": "崇化坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "經行寺",
+      "reading": "けいぎょうじ",
+      "description": "崇化坊東門の北。もと長安令屈突蓋の宅、開皇十年（590）邑人張緒が買い取って建立。",
+      "section_ids": [
+        "T49"
+      ],
+      "sections": [
+        "崇化坊"
+      ],
+      "refs": [
+        "L342"
+      ],
+      "refs_compact": "L342",
+      "confidence": "中",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0688",
+        "place_name": "經行寺",
+        "kind": "寺",
+        "fang_id": "fang-103",
+        "fang_name": "崇化坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "寺観",
+      "name": "淨樂尼寺",
+      "reading": "じょうらくにじ",
+      "description": "崇化坊西南隅。隋開皇六年（586）建立。",
+      "section_ids": [
+        "T49"
+      ],
+      "sections": [
+        "崇化坊"
+      ],
+      "refs": [
+        "L343"
+      ],
+      "refs_compact": "L343",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0689",
+        "place_name": "靜樂尼寺",
+        "kind": "寺",
+        "fang_id": "fang-103",
+        "fang_name": "崇化坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "竇誕宅",
+      "reading": "とうたんたく",
+      "description": "輔興坊西南隅、玉真女官觀の前身。工部尚書・莘國公竇誕の宅。",
+      "section_ids": [
+        "T01"
+      ],
+      "sections": [
+        "輔興坊"
+      ],
+      "refs": [
+        "L008"
+      ],
+      "refs_compact": "L008",
+      "confidence": "高",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GISは玉貞女冠觀(place-0544)のみ。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "楊士宅",
+      "reading": "ようしたく",
+      "description": "頒政坊西北隅、大崇福觀の前身。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L021"
+      ],
+      "refs_compact": "L021",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "賀秡華宅",
+      "reading": "がばつかたく",
+      "description": "布政坊、法海寺の前身。隋江南總管・清水公賀秡華の宅。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L025"
+      ],
+      "refs_compact": "L025",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "裴藴宅",
+      "reading": "はいうんたく",
+      "description": "布政坊、明覺尼寺の前身。隋御史大夫裴藴の宅。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L046"
+      ],
+      "refs_compact": "L046",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "右金吾衛",
+      "reading": "うこんごえい",
+      "description": "布政坊東北隅の官署。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L048"
+      ],
+      "refs_compact": "L048",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0557",
+        "place_name": "右金吾衛",
+        "kind": "官署",
+        "fang_id": "fang-076",
+        "fang_name": "布政坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "京兆府廨",
+      "reading": "けいちょうふかい",
+      "description": "光德坊東南隅の京兆府の役所。後魏武光四年（原文）置、隋開皇中の制度。開元元年（713）孟温禮が京兆尹となり修繕。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L066"
+      ],
+      "refs_compact": "L066",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0570",
+        "place_name": "京兆府廨",
+        "kind": "官署",
+        "fang_id": "fang-078",
+        "fang_name": "光徳坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "燕榮宅",
+      "reading": "えんえいたく",
+      "description": "光德坊、勝光寺の前身。隋幽州總管燕榮の宅。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L069"
+      ],
+      "refs_compact": "L069",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "楊素宅",
+      "reading": "ようそたく",
+      "description": "延康坊、西明寺の前身。隋尚書令・越國公楊素の宅。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L073"
+      ],
+      "refs_compact": "L073",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0579",
+        "place_name": "隋尚書令越國公楊素宅",
+        "kind": "邸宅",
+        "fang_id": "fang-079",
+        "fang_name": "延康坊",
+        "gis_confidence": "低",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "萬春公主宅",
+      "reading": "ばんしゅんこうしゅたく",
+      "description": "西明寺の地。武德初め萬春公主の宅。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L075"
+      ],
+      "refs_compact": "L075",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS（長安志）の延康坊に該当項目なし（GISには安仁坊に同名の萬春公主宅 place-0136 があるが坊が異なり、別施設と見られる）。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "郯王府",
+      "reading": "たんおうふ",
+      "description": "延福坊東南隅。舊新都寺の寺域を郯王府とした。",
+      "section_ids": [
+        "T08"
+      ],
+      "sections": [
+        "延福坊"
+      ],
+      "refs": [
+        "L117"
+      ],
+      "refs_compact": "L117",
+      "confidence": "高",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "章懷太子宅",
+      "reading": "しょうかいだいしたく",
+      "description": "安定坊、千福寺の前身。",
+      "section_ids": [
+        "T13"
+      ],
+      "sections": [
+        "安定坊"
+      ],
+      "refs": [
+        "L125"
+      ],
+      "refs_compact": "L125",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "楊恭仁宅",
+      "reading": "ようきょうじんたく",
+      "description": "休祥坊、崇福寺の前身。開府儀同三司・觀國公楊恭仁の宅。",
+      "section_ids": [
+        "T14"
+      ],
+      "sections": [
+        "休祥坊"
+      ],
+      "refs": [
+        "L133"
+      ],
+      "refs_compact": "L133",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "太府寺",
+      "reading": "たいふじ",
+      "description": "西市を隸属させた官司。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市"
+      ],
+      "refs": [
+        "L159"
+      ],
+      "refs_compact": "L159",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0089",
+        "place_name": "太府寺",
+        "kind": "官署",
+        "fang_id": null,
+        "fang_name": null,
+        "gis_confidence": "低",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": "GISの太府寺は皇城（place-0089、kind 官署）に配置。西市を管轄した官司として対応する。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "舒王□名宅",
+      "reading": "しょおうたく",
+      "description": "太平坊東南隅。のち户部尚書尹思貞の居宅。",
+      "section_ids": [
+        "T23"
+      ],
+      "sections": [
+        "太平坊"
+      ],
+      "refs": [
+        "L184"
+      ],
+      "refs_compact": "L184",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0507",
+        "place_name": "舒王元名宅",
+        "kind": "邸宅",
+        "fang_id": "fang-064",
+        "fang_name": "太平坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": "原文は「舒王□名宅」（欠字1）。GISは「舒王元名宅」(place-0507)。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "通義宫",
+      "reading": "つうぎきゅう",
+      "description": "通義坊の高祖潛龍舊宅。武德元年（618）通義宫とし、貞觀元年（627）興聖尼寺となる。",
+      "section_ids": [
+        "T24"
+      ],
+      "sections": [
+        "通義坊"
+      ],
+      "refs": [
+        "L187"
+      ],
+      "refs_compact": "L187",
+      "confidence": "高",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GISは興聖尼寺(place-0514)のみ。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "邠王守禮宅",
+      "reading": "ひんおうしゅれいたく",
+      "description": "興化坊西門の北。邠王守禮の宅。",
+      "section_ids": [
+        "T25"
+      ],
+      "sections": [
+        "興化坊"
+      ],
+      "refs": [
+        "L194"
+      ],
+      "refs_compact": "L194",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0521",
+        "place_name": "邠王守禮宅",
+        "kind": "邸宅",
+        "fang_id": "fang-066",
+        "fang_name": "興化坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "邠王府",
+      "reading": "ひんおうふ",
+      "description": "興化坊、邠王守禮宅の南、街を隔てて存在。",
+      "section_ids": [
+        "T25"
+      ],
+      "sections": [
+        "興化坊"
+      ],
+      "refs": [
+        "L195"
+      ],
+      "refs_compact": "L195",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "樂思晦宅",
+      "reading": "らくしきたく",
+      "description": "懷真坊西南隅。御史大夫樂思晦の宅。",
+      "section_ids": [
+        "T27"
+      ],
+      "sections": [
+        "懷真坊"
+      ],
+      "refs": [
+        "L200"
+      ],
+      "refs_compact": "L200",
+      "confidence": "高",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "王君廓宅",
+      "reading": "おうくんかくたく",
+      "description": "循德坊、興福寺の前身。左領軍大將軍・彭國公王君廓の宅。",
+      "section_ids": [
+        "T32"
+      ],
+      "sections": [
+        "循德坊"
+      ],
+      "refs": [
+        "L209"
+      ],
+      "refs_compact": "L209",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "蜀王秀宅",
+      "reading": "しょくおうしゅうたく",
+      "description": "歸義坊の一坊全域を占めた隋蜀王秀の宅。周垣の舊迹が現存。",
+      "section_ids": [
+        "T34"
+      ],
+      "sections": [
+        "歸義坊"
+      ],
+      "refs": [
+        "L214"
+      ],
+      "refs_compact": "L214",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0659",
+        "place_name": "隋蜀王秀宅",
+        "kind": "邸宅",
+        "fang_id": "fang-095",
+        "fang_name": "歸義坊",
+        "gis_confidence": "中",
+        "candidate_count": 1,
+        "fang_mismatch": false
+      },
+      "note": ""
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "賀拔氏別第",
+      "reading": "がばつしべったい",
+      "description": "義寧坊、積善尼寺の地。賀拔氏の別第。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L262"
+      ],
+      "refs_compact": "L262",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "尉遲樂宅",
+      "reading": "うつじらくたく",
+      "description": "居德坊、奉恩寺の前身。將軍尉遲樂の宅。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L279"
+      ],
+      "refs_compact": "L279",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "長安縣廨",
+      "reading": "ちょうあんけんかい",
+      "description": "群賢坊西南隅の長安県の役所。府より六里。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L282"
+      ],
+      "refs_compact": "L282",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0642",
+        "place_name": "長安縣廨",
+        "kind": "官署",
+        "fang_id": "fang-091",
+        "fang_name": "長夀坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": true
+      },
+      "note": "GIS（長安志）は長壽坊(fang-091)に長安縣廨を置く。本伝は群賢坊の条に記載（錯簡の影響と見られる）。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "尉遲剛宅",
+      "reading": "うつじごうたく",
+      "description": "嘉會坊、裒義寺の前身。隋の大保・吳武公尉遲剛の宅。",
+      "section_ids": [
+        "T41"
+      ],
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs": [
+        "L289"
+      ],
+      "refs_compact": "L289",
+      "confidence": "高",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "中宗昭容上官氏宅",
+      "reading": "ちゅうそうしょうようじょうかんしたく",
+      "description": "永平坊東南隅。中宗の昭容上官氏の宅、今は南陽縣主の居所。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L298"
+      ],
+      "refs_compact": "L298",
+      "confidence": "高",
+      "gis": {
+        "status": "matched",
+        "place_id": "place-0681",
+        "place_name": "中宗昭容上官氏宅",
+        "kind": "邸宅",
+        "fang_id": "fang-101",
+        "fang_name": "羣賢坊",
+        "gis_confidence": "高",
+        "candidate_count": 1,
+        "fang_mismatch": true
+      },
+      "note": "GIS（長安志）は羣賢坊(fang-101)に中宗昭容上官氏宅を置く。本伝は永平坊の条に記載。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "鄭鳳熾宅",
+      "reading": "ていほうしたく",
+      "description": "懷德坊□門の東にあった富商鄭鳳熾の宅。",
+      "section_ids": [
+        "T43"
+      ],
+      "sections": [
+        "懷德坊"
+      ],
+      "refs": [
+        "L300"
+      ],
+      "refs_compact": "L300",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "鄭孝王亮宅",
+      "reading": "ていこうおうりょうたく",
+      "description": "陽坊、辨才寺の前身。隋代の舊宅。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L333"
+      ],
+      "refs_compact": "L333",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "張通宅",
+      "reading": "ちょうつうたく",
+      "description": "陽坊、慧日寺の前身。富商張通の宅。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L336"
+      ],
+      "refs_compact": "L336",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "邸宅・官署",
+      "name": "屈突蓋宅",
+      "reading": "くつとつがいたく",
+      "description": "崇化坊、經行寺の前身。長安令屈突蓋の宅。",
+      "section_ids": [
+        "T49"
+      ],
+      "sections": [
+        "崇化坊"
+      ],
+      "refs": [
+        "L342"
+      ],
+      "refs_compact": "L342",
+      "confidence": "中",
+      "gis": {
+        "status": "gis_unlisted"
+      },
+      "note": "GIS未収録。"
+    },
+    {
+      "category": "人物",
+      "name": "韋述",
+      "reading": "いじゅつ",
+      "description": "唐の史官・『兩京新記』撰者。巻頭に「唐韋述撰」、跋に「唐韋述撰。」とある。",
+      "section_ids": [
+        "S00",
+        "S02"
+      ],
+      "sections": [
+        "巻頭",
+        "跋"
+      ],
+      "refs": [
+        "L004",
+        "L365"
+      ],
+      "refs_compact": "L004、L365",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "高宗",
+      "reading": "こうそう",
+      "description": "唐の高宗。光德坊慈悲寺の建立者とされる（原文「高宗」）。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功",
+        "巻首欠損部（前坊末尾）"
+      ],
+      "refs": [
+        "L005",
+        "L070"
+      ],
+      "refs_compact": "L005、L070",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": "原文「武德元年，高宗爲沙門曇獻所立」。武德元年は高祖の時代で、高宗は不一致。高祖の誤りとも見られるが原文のまま。"
+    },
+    {
+      "category": "人物",
+      "name": "昌宗公主",
+      "reading": "しょうそうこうしゅ",
+      "description": "睿宗第九女。出家して玉真公主となり、玉真女官觀の建立をうける。",
+      "section_ids": [
+        "T01"
+      ],
+      "sections": [
+        "輔興坊"
+      ],
+      "refs": [
+        "L007"
+      ],
+      "refs_compact": "L007",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "睿宗",
+      "reading": "えいそう",
+      "description": "唐の睿宗。第八女西城公主・第九女昌宗公主の父。景雲二年（711）二女の出家で金仙・玉真の二觀を建てる。",
+      "section_ids": [
+        "T01"
+      ],
+      "sections": [
+        "輔興坊"
+      ],
+      "refs": [
+        "L007"
+      ],
+      "refs_compact": "L007",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "西城公主",
+      "reading": "せいじょうこうしゅ",
+      "description": "睿宗第八女。出家して金仙公主となり、金仙女官觀の建立をうける。",
+      "section_ids": [
+        "T01"
+      ],
+      "sections": [
+        "輔興坊"
+      ],
+      "refs": [
+        "L007"
+      ],
+      "refs_compact": "L007",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "武太后",
+      "reading": "ぶたいこう",
+      "description": "武則天。武太后の時、竇誕の宅地を崇先府とし、段綸の祖廟を澄空寺と改め、興福寺の佛像を東都に移し、化度寺の無盡藏を福先寺に移した。",
+      "section_ids": [
+        "T01",
+        "T02",
+        "T20",
+        "T32",
+        "T38"
+      ],
+      "sections": [
+        "輔興坊",
+        "頒政坊",
+        "道德坊",
+        "循德坊",
+        "義寧坊"
+      ],
+      "refs": [
+        "L008",
+        "L020",
+        "L210",
+        "L259"
+      ],
+      "refs_compact": "L008、L020、L210、L259",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "竇誕",
+      "reading": "とうたん",
+      "description": "工部尚書・莘國公。輔興坊西南隅の宅地は後に玉真女官觀となる。",
+      "section_ids": [
+        "T01"
+      ],
+      "sections": [
+        "輔興坊"
+      ],
+      "refs": [
+        "L008"
+      ],
+      "refs_compact": "L008",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "田通",
+      "reading": "でんつう",
+      "description": "頒政坊の坊人。孤貧の中、隋文帝の寺額募集に応じ建法尼寺を建立。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L016"
+      ],
+      "refs_compact": "L016",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "隋文帝",
+      "reading": "ずいぶんてい",
+      "description": "隋の文帝。開皇年間に都を移し、寺額を募集し、諸寺を建立。金城坊の名の由来を語る。",
+      "section_ids": [
+        "T02",
+        "T18",
+        "T43",
+        "T44",
+        "T49"
+      ],
+      "sections": [
+        "頒政坊",
+        "懷遠坊",
+        "懷德坊",
+        "待賢坊",
+        "崇化坊",
+        "延康坊",
+        "崇賢坊",
+        "安定坊",
+        "金城坊",
+        "醴泉坊",
+        "歸義坊",
+        "豐邑坊"
+      ],
+      "refs": [
+        "L017",
+        "L092",
+        "L112",
+        "L128",
+        "L140",
+        "L153",
+        "L166",
+        "L167",
+        "L215",
+        "L317",
+        "L321",
+        "L358"
+      ],
+      "refs_compact": "L017、L092、L112、L128、L140、L153、L166–L167、L215、L317、L321、L358",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "叔教母",
+      "reading": "しゅくきょうぼ",
+      "description": "陳の臨賀王叔教の母。田通の隣人として宅を捨て建法尼寺を助けたと伝える。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L019"
+      ],
+      "refs_compact": "L019",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": "原文「叔教母」。楚の孫叔敖の母の故事（叔敖母）との関連が指摘されるが未確認。"
+    },
+    {
+      "category": "人物",
+      "name": "段綸",
+      "reading": "だんりん",
+      "description": "工部尚書。頒政坊の澄空尼寺の地はその祖廟であった。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L020"
+      ],
+      "refs_compact": "L020",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "劉寶槪",
+      "reading": "りゅうほうがい",
+      "description": "道士。京兆三原の人。大崇福觀に住し講論を善くした。垂拱中に卒し、李嗣真が弔詩を賦す。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L022"
+      ],
+      "refs_compact": "L022",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "李嗣真",
+      "reading": "りししん",
+      "description": "御史中丞。道士劉寶槪の死に臨んで弔哭し、詩を賦して意を申べた。",
+      "section_ids": [
+        "T02"
+      ],
+      "sections": [
+        "頒政坊"
+      ],
+      "refs": [
+        "L023"
+      ],
+      "refs_compact": "L023",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "法海",
+      "reading": "ほうかい",
+      "description": "沙門。賀秡華の捨宅により法海寺を建立、寺名は法海に因む。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L025"
+      ],
+      "refs_compact": "L025",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "賀秡華",
+      "reading": "がばつか",
+      "description": "隋の江南總管・清水公。布政坊の宅地を開皇七年（587）法海のため寺に捨てた。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L025"
+      ],
+      "refs_compact": "L025",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "英禪師",
+      "reading": "えいぜんじ",
+      "description": "布政坊法海寺の禪師。秦莊襄王の鬼の来訪を受け、白起・王翦・陳軫らの罪報を語られる奇譚の主人公。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L026",
+        "L028",
+        "L031",
+        "L032",
+        "L035",
+        "L039",
+        "L041",
+        "L043"
+      ],
+      "refs_compact": "L026、L028、L031–L032、L035、L039、L041、L043",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "惠簡",
+      "reading": "えかん",
+      "description": "布政坊法海寺の寺主。英禪師の房に現れた鬼を見て弟子に語り、酒脯を供した。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L027",
+        "L028",
+        "L030"
+      ],
+      "refs_compact": "L027–L028、L030",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "秦莊襄王",
+      "reading": "しんそうそうおう",
+      "description": "秦の莊襄王。死後、鬼となって英禪師を訪ね、從者三百余人とともに一飱を乞うたと伝える。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊",
+        "待賢坊"
+      ],
+      "refs": [
+        "L028",
+        "L031",
+        "L321"
+      ],
+      "refs_compact": "L028、L031、L321",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "王翦",
+      "reading": "おうせん",
+      "description": "秦の将軍。同じく殺人が多いため受罪未了とされる。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L033"
+      ],
+      "refs_compact": "L033",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "白起",
+      "reading": "はくき",
+      "description": "秦の将軍。英禪師に語られた鬼の説話で、殺人が多いため受罪未了とされる。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L033"
+      ],
+      "refs_compact": "L033",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "陳軫",
+      "reading": "ちんしん",
+      "description": "戦国秦の臣。虚詐が多いため受罪未了とされる。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L034"
+      ],
+      "refs_compact": "L034",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "呂不韋",
+      "reading": "りょふい",
+      "description": "秦の相国。通化門の尖冢を俗人が呂不韋の冢と云うが、英禪師は弟子の墓と説く。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L040"
+      ],
+      "refs_compact": "L040",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "法藏",
+      "reading": "ほうぞう",
+      "description": "沙門。隋開皇二年（582）布政坊に濟法寺を建立。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L045"
+      ],
+      "refs_compact": "L045",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "河間王弘",
+      "reading": "かかんおうこう",
+      "description": "太保。裴藴の舊宅を明覺尼寺とした。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L046"
+      ],
+      "refs_compact": "L046",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "裴藴",
+      "reading": "はいうん",
+      "description": "隋の御史大夫。布政坊の宅地は明覺尼寺の前身。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L046"
+      ],
+      "refs_compact": "L046",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "元行沖",
+      "reading": "げんこうちゅう",
+      "description": "散騎常侍。明覺尼寺の鐘が未撃自鳴した事を賛した。",
+      "section_ids": [
+        "T03"
+      ],
+      "sections": [
+        "布政坊"
+      ],
+      "refs": [
+        "L047"
+      ],
+      "refs_compact": "L047",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "李圓通",
+      "reading": "りえんつう",
+      "description": "隋の刑部尚書・萬安公。開皇六年（586）延壽坊に懿德寺を建立。",
+      "section_ids": [
+        "T04"
+      ],
+      "sections": [
+        "延壽坊"
+      ],
+      "refs": [
+        "L052"
+      ],
+      "refs_compact": "L052",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "開法通",
+      "reading": "かいほうつう",
+      "description": "隋末、鄠縣の人。出家して怪力を得たという法通譚の主人公。終南社より來る。",
+      "section_ids": [
+        "T04"
+      ],
+      "sections": [
+        "延壽坊"
+      ],
+      "refs": [
+        "L055",
+        "L056",
+        "L059",
+        "L063"
+      ],
+      "refs_compact": "L055–L056、L059、L063",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "行戡",
+      "reading": "こうかん",
+      "description": "延壽坊懿德寺の僧。膂力を稱えられたが、法通に堂柱を持ち上げられ、袈裟を取られた。",
+      "section_ids": [
+        "T04"
+      ],
+      "sections": [
+        "延壽坊"
+      ],
+      "refs": [
+        "L061",
+        "L062"
+      ],
+      "refs_compact": "L061–L062",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "孟温禮",
+      "reading": "もうおんれい",
+      "description": "開元元年（713）京兆尹。贓贖錢で京兆府廨を修繕することを奏した。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L068"
+      ],
+      "refs_compact": "L068",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "燕榮",
+      "reading": "えんえい",
+      "description": "隋の幽州總管。光德坊勝光寺の地はその宅であった。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L069"
+      ],
+      "refs_compact": "L069",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "曇獻",
+      "reading": "どんけん",
+      "description": "沙門。武德元年（618）、高宗（原文）がそのために慈悲寺を建立。隋末の饑饉に賑給した。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L070",
+        "L071"
+      ],
+      "refs_compact": "L070–L071",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "王定",
+      "reading": "おうてい",
+      "description": "貞觀中の畫人。勝光寺西院の晝行僧・團花を寫し、京城で重んぜられた。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L070"
+      ],
+      "refs_compact": "L070",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "楊素",
+      "reading": "ようそ",
+      "description": "隋の尚書令・越國公。延康坊西明寺の前身の宅の主。樂昌公主を寵嬖し、徐德言に妻を還した寛惠の人として語られる。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L073",
+        "L077",
+        "L080",
+        "L101",
+        "L102",
+        "L103"
+      ],
+      "refs_compact": "L073、L077、L080、L101–L103",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "楊玄感",
+      "reading": "ようげんかん",
+      "description": "楊素の子。大業中に誅され、家人が金を井に投じたと伝える。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L074",
+        "L078"
+      ],
+      "refs_compact": "L074、L078",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "徐德言",
+      "reading": "じょとくげん",
+      "description": "陳の太子舍人。妻・樂昌公主と破鏡を分け、のち再会して詩を題した。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L081",
+        "L083",
+        "L084",
+        "L089",
+        "L093",
+        "L094",
+        "L102"
+      ],
+      "refs_compact": "L081、L083–L084、L089、L093–L094、L102",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "樂昌公主",
+      "reading": "がくしょうこうしゅ",
+      "description": "陳の公主。陳後主叔寶の妹。徐德言の妻で、才色冠代。隋の楊素に没収され、後に徳言に還され、絶句を作った。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L082",
+        "L084",
+        "L093",
+        "L100",
+        "L103",
+        "L108"
+      ],
+      "refs_compact": "L082、L084、L093、L100、L103、L108",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "陳叔寶",
+      "reading": "ちんしゅくほう",
+      "description": "陳の後主。樂昌公主の兄。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L082"
+      ],
+      "refs_compact": "L082",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "竇機",
+      "reading": "とうき",
+      "description": "隋の右武侯大將軍・陳國公。開皇十年（590）延康坊に靜法寺を建立。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L109"
+      ],
+      "refs_compact": "L109",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "成安公主",
+      "reading": "せいあんこうしゅ",
+      "description": "竇機・竇璡の母。西院水浮閣は璡がそのために建てた。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L110"
+      ],
+      "refs_compact": "L110",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "竇璡",
+      "reading": "とうしん",
+      "description": "竇機の弟。母・成安公主のため水浮閣を建立。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L110"
+      ],
+      "refs_compact": "L110",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "周子祭",
+      "reading": "しゅうしさい",
+      "description": "開皇三年（583）大覺寺を建立した文帝の醫人。家は代々方術をなす。",
+      "section_ids": [
+        "T07"
+      ],
+      "sections": [
+        "崇賢坊"
+      ],
+      "refs": [
+        "L112",
+        "L113"
+      ],
+      "refs_compact": "L112–L113",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "王道賓",
+      "reading": "おうどうひん",
+      "description": "長安の富商。開皇八年（588）法明尼寺を捨宅建立。",
+      "section_ids": [
+        "T07"
+      ],
+      "sections": [
+        "崇賢坊"
+      ],
+      "refs": [
+        "L114"
+      ],
+      "refs_compact": "L114",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "獻皇后",
+      "reading": "けんこうごう",
+      "description": "隋の獻皇后（獨孤皇后）。開皇六年（586）紀國寺を母・紀國夫人崔氏のため建立。",
+      "section_ids": [
+        "T08"
+      ],
+      "sections": [
+        "延福坊",
+        "陽坊坊",
+        "豐邑坊"
+      ],
+      "refs": [
+        "L116",
+        "L330",
+        "L360"
+      ],
+      "refs_compact": "L116、L330、L360",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "紀國夫人崔氏",
+      "reading": "きこくふじんさいし",
+      "description": "獻皇后の母。紀國寺はそのために建てられた。",
+      "section_ids": [
+        "T08"
+      ],
+      "sections": [
+        "延福坊"
+      ],
+      "refs": [
+        "L116"
+      ],
+      "refs_compact": "L116",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "章懷太子",
+      "reading": "しょうかいだいし",
+      "description": "唐の章懷太子（賢）。常安坊東南隅に廟、神龍中建立。",
+      "section_ids": [
+        "T46",
+        "T13"
+      ],
+      "sections": [
+        "常安坊",
+        "安定坊"
+      ],
+      "refs": [
+        "L125",
+        "L325"
+      ],
+      "refs_compact": "L125、L325",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "焦子順",
+      "reading": "しょうしじゅん",
+      "description": "隋の道士。鬼神を驅使し符錄を受け、隋文の受命を預言。五通觀はそのため開皇八年（588）建立。",
+      "section_ids": [
+        "T13"
+      ],
+      "sections": [
+        "安定坊"
+      ],
+      "refs": [
+        "L127",
+        "L128"
+      ],
+      "refs_compact": "L127–L128",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "楊恭仁",
+      "reading": "ようきょうじん",
+      "description": "開府儀同三司・觀國公。休祥坊崇福寺の前身の宅の主。",
+      "section_ids": [
+        "T14"
+      ],
+      "sections": [
+        "休祥坊"
+      ],
+      "refs": [
+        "L133"
+      ],
+      "refs_compact": "L133",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "史良娣",
+      "reading": "しりょうてい",
+      "description": "戾太子の妾。金城坊北門の戾園はその墓で、宣帝が改葬した。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L141"
+      ],
+      "refs_compact": "L141",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "戾太子",
+      "reading": "れいたいし",
+      "description": "漢の戾太子。博望苑・戾園（史良娣墓）にちなむ。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L141",
+        "L143"
+      ],
+      "refs_compact": "L141、L143",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "漢宣帝",
+      "reading": "かんせんてい",
+      "description": "漢の宣帝。戾太子・史良娣墓を戾園に改葬した。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L141"
+      ],
+      "refs_compact": "L141",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "漢武帝",
+      "reading": "かんぶてい",
+      "description": "漢の武帝。金城坊の博望苑を戾太子のため建てた。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L143"
+      ],
+      "refs_compact": "L143",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "蔡容華",
+      "reading": "さいようか",
+      "description": "隋の宮人。陳宣華とともに開善尼寺を建立。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L144"
+      ],
+      "refs_compact": "L144",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "陳宣華",
+      "reading": "ちんせんか",
+      "description": "隋の宮人。蔡容華とともに金城坊開善尼寺を建立。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L144"
+      ],
+      "refs_compact": "L144",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "尉遲大師",
+      "reading": "うつじだいし",
+      "description": "尉遲逈の孫。開皇六年（586）樂善寺を祖のため建立。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L146"
+      ],
+      "refs_compact": "L146",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "尉遲逈",
+      "reading": "うつじけい",
+      "description": "北周の将軍。孫の大師が祖のため金城坊樂善寺を建立。また尉遲剛の兄・迥として妙象寺を置いた。",
+      "section_ids": [
+        "T15",
+        "T41"
+      ],
+      "sections": [
+        "金城坊",
+        "嘉會坊"
+      ],
+      "refs": [
+        "L146",
+        "L290"
+      ],
+      "refs_compact": "L146、L290",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "平原公主",
+      "reading": "へいげんこうしゅ",
+      "description": "周の平原公主。開皇三年（583）醴泉坊妙勝尼寺を建立。",
+      "section_ids": [
+        "T16"
+      ],
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs": [
+        "L151"
+      ],
+      "refs_compact": "L151",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "畢路斯",
+      "reading": "ひつろし",
+      "description": "波斯王。儀鳳二年（677）醴泉坊に波斯寺を置くことを奏請。",
+      "section_ids": [
+        "T16"
+      ],
+      "sections": [
+        "醴泉坊"
+      ],
+      "refs": [
+        "L155"
+      ],
+      "refs_compact": "L155",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "法成",
+      "reading": "ほうじょう",
+      "description": "沙門。西市西北の放生池の側の佛堂を造った。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市"
+      ],
+      "refs": [
+        "L163"
+      ],
+      "refs_compact": "L163",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "徐彦伯",
+      "reading": "じょげんはく",
+      "description": "蒲州司兵。市令載敏の碑をその父のため建てた。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市"
+      ],
+      "refs": [
+        "L164"
+      ],
+      "refs_compact": "L164",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "載敏",
+      "reading": "さいびん",
+      "description": "市令。西市市署の前に碑があり、蒲州司兵徐彦伯がその父のため建てた。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市"
+      ],
+      "refs": [
+        "L164"
+      ],
+      "refs_compact": "L164",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "法經",
+      "reading": "ほうきょう",
+      "description": "沙門。開皇四年（584）懷遠坊大雲經寺を文帝がそのため建立。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L166"
+      ],
+      "refs_compact": "L166",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "揚契丹",
+      "reading": "ようきったん",
+      "description": "畫人。大雲經寺塔内の畫跡の一人（三絶の一）。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L168"
+      ],
+      "refs_compact": "L168",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "田僧亮",
+      "reading": "でんそうりょう",
+      "description": "畫人。大雲經寺塔内の畫跡の一人（三絶の一）。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L168"
+      ],
+      "refs_compact": "L168",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "鄭法倫",
+      "reading": "ていほうりん",
+      "description": "畫人。懷遠坊大雲經寺塔内の畫跡の一人（三絶の一）。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L168"
+      ],
+      "refs_compact": "L168",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "韓伯通",
+      "reading": "かんはくつう",
+      "description": "巧工。大雲經寺塔内の佛像を制作（三絶の一）。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L168"
+      ],
+      "refs_compact": "L168",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "細要公主",
+      "reading": "さいようこうしゅ",
+      "description": "周宣帝の女。開皇七年（587）懷遠坊に功德尼寺を建立。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L169"
+      ],
+      "refs_compact": "L169",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "裴子餘",
+      "reading": "はいしよ",
+      "description": "給事中。開元四年（716）卒した僧の碑文を作った。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L171"
+      ],
+      "refs_compact": "L171",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "郭謙光",
+      "reading": "かくけんこう",
+      "description": "左衛長史。八分書を善くし、裴子餘の碑文を書いた。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L171"
+      ],
+      "refs_compact": "L171",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "隋煬帝（煬帝）",
+      "reading": "ようてい",
+      "description": "隋の煬帝。大業元年（605）大總持寺（初名禪定寺）を父文帝のため建立、三果の妻の夢譚にも南幸として登場。",
+      "section_ids": [
+        "T06",
+        "T23",
+        "T50"
+      ],
+      "sections": [
+        "延康坊",
+        "太平坊",
+        "豐邑坊"
+      ],
+      "refs": [
+        "L181",
+        "L350",
+        "L358"
+      ],
+      "refs_compact": "L181、L350、L358",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "慧能",
+      "reading": "えのう",
+      "description": "禪師。定水寺の建立者楊紀がそのために寺を建てたと伝える。",
+      "section_ids": [
+        "T23"
+      ],
+      "sections": [
+        "太平坊"
+      ],
+      "refs": [
+        "L183"
+      ],
+      "refs_compact": "L183",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "楊紀",
+      "reading": "ようき",
+      "description": "隋の荆州總管・上明公。定水寺を禪師慧能のため建立。",
+      "section_ids": [
+        "T23"
+      ],
+      "sections": [
+        "太平坊"
+      ],
+      "refs": [
+        "L183"
+      ],
+      "refs_compact": "L183",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "尹思貞",
+      "reading": "いしせい",
+      "description": "户部尚書。太平坊の舒王□名宅に居した。",
+      "section_ids": [
+        "T23"
+      ],
+      "sections": [
+        "太平坊"
+      ],
+      "refs": [
+        "L184"
+      ],
+      "refs_compact": "L184",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "高祖",
+      "reading": "こうそ",
+      "description": "唐の高祖（李淵）。通義坊の興聖尼寺の地は潛龍舊宅。武德元年（618）通義宫、のち寺。",
+      "section_ids": [
+        "T24",
+        "T41",
+        "T43"
+      ],
+      "sections": [
+        "通義坊",
+        "嘉會坊",
+        "懷德坊"
+      ],
+      "refs": [
+        "L187",
+        "L188",
+        "L190",
+        "L292",
+        "L305"
+      ],
+      "refs_compact": "L187–L188、L190、L292、L305",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "元孝矩",
+      "reading": "げんこうく",
+      "description": "隋の右衛大將軍・駙馬都尉・洵陽公。興化坊空觀寺を捨宅建立。",
+      "section_ids": [
+        "T25"
+      ],
+      "sections": [
+        "興化坊"
+      ],
+      "refs": [
+        "L193"
+      ],
+      "refs_compact": "L193",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "邠王守禮",
+      "reading": "ひんおうしゅれい",
+      "description": "唐の邠王。興化坊西門の北に宅があった。",
+      "section_ids": [
+        "T25"
+      ],
+      "sections": [
+        "興化坊"
+      ],
+      "refs": [
+        "L194"
+      ],
+      "refs_compact": "L194",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "秦孝王俊",
+      "reading": "しんこうおうしゅん",
+      "description": "隋の秦孝王。崇德坊崇聖寺（仁壽元年）の建立者。",
+      "section_ids": [
+        "T26"
+      ],
+      "sections": [
+        "崇德坊",
+        "待賢坊"
+      ],
+      "refs": [
+        "L197",
+        "L321"
+      ],
+      "refs_compact": "L197、L321",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "王君廓",
+      "reading": "おうくんかく",
+      "description": "唐の左領軍大將軍・彭國公。循德坊興福寺の前身の宅の主。",
+      "section_ids": [
+        "T32"
+      ],
+      "sections": [
+        "循德坊"
+      ],
+      "refs": [
+        "L209"
+      ],
+      "refs_compact": "L209",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "穆皇后竇氏",
+      "reading": "ぼくこうごうとうし",
+      "description": "太宗の皇后。貞觀八年（634）興福寺はその追福のため建立。",
+      "section_ids": [
+        "T32"
+      ],
+      "sections": [
+        "循德坊"
+      ],
+      "refs": [
+        "L209"
+      ],
+      "refs_compact": "L209",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "蜀王秀",
+      "reading": "しょくおうしゅう",
+      "description": "隋の蜀王。歸義坊一坊全域に宅を構え、文帝は諸子を南郭に住まわせた。",
+      "section_ids": [
+        "T34"
+      ],
+      "sections": [
+        "歸義坊"
+      ],
+      "refs": [
+        "L214",
+        "L216",
+        "L217"
+      ],
+      "refs_compact": "L214、L216–L217",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "孝敬（中宗）",
+      "reading": "こうけい",
+      "description": "唐の中宗。明慶元年（656）皇太子（孝敬）の時、東明觀を建立。",
+      "section_ids": [
+        "T37"
+      ],
+      "sections": [
+        "普寧坊"
+      ],
+      "refs": [
+        "L232"
+      ],
+      "refs_compact": "L232",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "李榮",
+      "reading": "りえい",
+      "description": "巴西の道士。東明觀内に碑がある。",
+      "section_ids": [
+        "T37"
+      ],
+      "sections": [
+        "普寧坊"
+      ],
+      "refs": [
+        "L233"
+      ],
+      "refs_compact": "L233",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "李正己",
+      "reading": "りせいき",
+      "description": "永樂の人。道士李榮の碑をその父のため建てた。",
+      "section_ids": [
+        "T37"
+      ],
+      "sections": [
+        "普寧坊"
+      ],
+      "refs": [
+        "L233"
+      ],
+      "refs_compact": "L233",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "馮黃庭",
+      "reading": "ふうこうてい",
+      "description": "道士。普寧坊東明觀内に碑がある。",
+      "section_ids": [
+        "T37"
+      ],
+      "sections": [
+        "普寧坊"
+      ],
+      "refs": [
+        "L233"
+      ],
+      "refs_compact": "L233",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "善告",
+      "reading": "ぜんこう",
+      "description": "沙門。隋開皇二年（582）普寧坊靈化寺を建立。",
+      "section_ids": [
+        "T37"
+      ],
+      "sections": [
+        "普寧坊"
+      ],
+      "refs": [
+        "L234"
+      ],
+      "refs_compact": "L234",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "高潁",
+      "reading": "こうえい",
+      "description": "隋の左僕射・齊國公。義寧坊の宅を開皇三年（583）化度寺に捨てた。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L239",
+        "L240",
+        "L241",
+        "L261"
+      ],
+      "refs_compact": "L239–L241、L261",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "信行",
+      "reading": "しんぎょう",
+      "description": "隋の沙門。三階教を開き、化度寺に無盡藏院を置いた。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L241",
+        "L243"
+      ],
+      "refs_compact": "L241、L243",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "裴玄智",
+      "reading": "はいげんち",
+      "description": "化度寺の無盡藏を守った僧。黄金を密盗し、寢房に詩を題して去ったと伝える。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L249"
+      ],
+      "refs_compact": "L249",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "賀拔氏",
+      "reading": "がばつし",
+      "description": "高潁の妻。開皇十二年（592）義寧坊に積善尼寺を建立。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L261",
+        "L262"
+      ],
+      "refs_compact": "L261–L262",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "法慶",
+      "reading": "ほうけい",
+      "description": "居德坊凝觀寺の僧。像の完成前に死に、大智の夢に現れた奇譚の主人公。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L267",
+        "L268"
+      ],
+      "refs_compact": "L267–L268",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "大智",
+      "reading": "だいち",
+      "description": "居德坊寶昌寺の僧。法慶と同日に卒し、夢に法慶の罪報を見て蘇ったと伝える。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L268",
+        "L271"
+      ],
+      "refs_compact": "L268、L271",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "單道琮",
+      "reading": "ぜんどうそう",
+      "description": "渭南の人（原文「文渭南人」）。永徽中に病風、癒えて後は土を噉い水を飮んで終身した。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L274"
+      ],
+      "refs_compact": "L274",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "鮮于遵義",
+      "reading": "せんうじゅんぎ",
+      "description": "突厥の開府儀同三司。開皇七年（587）居德坊普□寺を捨宅建立。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L277"
+      ],
+      "refs_compact": "L277",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "傅□□磨帝",
+      "reading": "ふうまてい",
+      "description": "西域の胡人。咒術を善くし、枯楊を咒して枝葉を生ぜしめた。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L278"
+      ],
+      "refs_compact": "L278",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "尉遲樂",
+      "reading": "うつじらく",
+      "description": "將軍。居德坊奉恩寺の前身の宅の主。",
+      "section_ids": [
+        "T39"
+      ],
+      "sections": [
+        "居德坊"
+      ],
+      "refs": [
+        "L279"
+      ],
+      "refs_compact": "L279",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "永泰公主",
+      "reading": "えいたいこうしゅ",
+      "description": "中宗の女。神龍中、永泰寺はその追福のため建立。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L283"
+      ],
+      "refs_compact": "L283",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "鄭法士",
+      "reading": "ていほうし",
+      "description": "隋の中大夫・畫人。永泰寺東精舍に釋迦滅度の變を畫いた。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L284"
+      ],
+      "refs_compact": "L284",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "李雅",
+      "reading": "りが",
+      "description": "畫人。永泰寺の滕王庫に聖僧の跡を畫いた。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L285"
+      ],
+      "refs_compact": "L285",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "桂陽公主",
+      "reading": "けいようこうしゅ",
+      "description": "武德二年（619）、崇義寺を駙馬趙慈景のため建立。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L287"
+      ],
+      "refs_compact": "L287",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "趙慈景",
+      "reading": "ちょうじけい",
+      "description": "桂陽公主の駙馬。崇義寺はそのために建てられた。",
+      "section_ids": [
+        "T40"
+      ],
+      "sections": [
+        "群賢坊"
+      ],
+      "refs": [
+        "L287"
+      ],
+      "refs_compact": "L287",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "衛懷王玄霸",
+      "reading": "えいかいおうげんは",
+      "description": "高祖の子。武德三年（620）、靈安寺はそのため高祖が建立。",
+      "section_ids": [
+        "T41"
+      ],
+      "sections": [
+        "嘉會坊"
+      ],
+      "refs": [
+        "L292"
+      ],
+      "refs_compact": "L292",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "尉遲安",
+      "reading": "うつじあん",
+      "description": "駙馬都尉。昌樂公主とともに宣化尼寺を捨宅建立。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L294"
+      ],
+      "refs_compact": "L294",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "昌樂公主",
+      "reading": "しょうらくこうしゅ",
+      "description": "周の公主。開皇五年（585）永平坊宣化尼寺を建立。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L294"
+      ],
+      "refs_compact": "L294",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "雍法雅",
+      "reading": "ようほうが",
+      "description": "上人。宣化尼寺の寺門の金剛を制し、靈跡があった。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L294"
+      ],
+      "refs_compact": "L294",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "宋祥",
+      "reading": "そうしょう",
+      "description": "宮者儀同。開皇八年（588）永平坊□心尼寺を捨宅建立。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L296"
+      ],
+      "refs_compact": "L296",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "馮臘",
+      "reading": "ふうろう",
+      "description": "冀州剌史。開皇十年（590）永平坊真化經寺を捨宅建立。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L297"
+      ],
+      "refs_compact": "L297",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "上官氏",
+      "reading": "じょうかんし",
+      "description": "中宗の昭容。永平坊東南隅に宅があり、後は南陽縣主の居所。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L298"
+      ],
+      "refs_compact": "L298",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "南陽縣主",
+      "reading": "なんようけんしゅ",
+      "description": "上官氏宅の後の居住者。",
+      "section_ids": [
+        "T42"
+      ],
+      "sections": [
+        "永平坊"
+      ],
+      "refs": [
+        "L298"
+      ],
+      "refs_compact": "L298",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "鄭鳳熾",
+      "reading": "ていほうし",
+      "description": "懷德坊の富商。肩高く背曲がり駱駝に似たので鄭駱駝と號された。終南山の樹を絹で買おうと語った。",
+      "section_ids": [
+        "T43"
+      ],
+      "sections": [
+        "懷德坊"
+      ],
+      "refs": [
+        "L300",
+        "L301"
+      ],
+      "refs_compact": "L300–L301",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "王元寶",
+      "reading": "おうげんぽう",
+      "description": "富商。年老いて戲謔を好み、錢の文に「元寶」の字があるので錢を王老と呼んだ。",
+      "section_ids": [
+        "T43"
+      ],
+      "sections": [
+        "懷德坊"
+      ],
+      "refs": [
+        "L309"
+      ],
+      "refs_compact": "L309",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "豆盧勣",
+      "reading": "とうろけき",
+      "description": "隋の雍州牧・楚公。開皇六年（586）懷德坊羅漢寺を建立。",
+      "section_ids": [
+        "T43"
+      ],
+      "sections": [
+        "懷德坊"
+      ],
+      "refs": [
+        "L312"
+      ],
+      "refs_compact": "L312",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "房氏",
+      "reading": "ぼうし",
+      "description": "懷德坊。門閥を自ら矜り、方相の姪兒と笑われた人物。",
+      "section_ids": [
+        "T43"
+      ],
+      "sections": [
+        "懷德坊",
+        "豐邑坊"
+      ],
+      "refs": [
+        "L313",
+        "L315",
+        "L347"
+      ],
+      "refs_compact": "L313、L315、L347",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "呂（淨虚觀の道士）",
+      "reading": "ろ",
+      "description": "道士。姓氏は欠字（□呂）。卻穀練氣し、淨虚觀はそのため開皇七年（587）建立。",
+      "section_ids": [
+        "T43"
+      ],
+      "sections": [
+        "懷德坊"
+      ],
+      "refs": [
+        "L317",
+        "L318"
+      ],
+      "refs_compact": "L317–L318",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "朝集使",
+      "reading": "ちょうしゅうし",
+      "description": "天下諸州から朝廷に集まる使者。待賢坊はその邸であった。",
+      "section_ids": [
+        "T44"
+      ],
+      "sections": [
+        "待賢坊"
+      ],
+      "refs": [
+        "L320"
+      ],
+      "refs_compact": "L320",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "孝俊（秦王孝俊）",
+      "reading": "こうしゅん",
+      "description": "隋の秦王孝俊。待賢坊會聖觀は開皇七年（587）文帝がそのため建立。",
+      "section_ids": [
+        "T44"
+      ],
+      "sections": [
+        "待賢坊"
+      ],
+      "refs": [
+        "L321"
+      ],
+      "refs_compact": "L321",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "隱太子",
+      "reading": "いんたいし",
+      "description": "唐の隱太子（建成）。淳和坊東南隅に廟がある。",
+      "section_ids": [
+        "T45"
+      ],
+      "sections": [
+        "淳和坊"
+      ],
+      "refs": [
+        "L323"
+      ],
+      "refs_compact": "L323",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "宇文愷",
+      "reading": "うぶんがい",
+      "description": "隋の建築家。昆明池の地勢が低いとして大莊嚴寺に木浮圖を建てることを奏した。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L331"
+      ],
+      "refs_compact": "L331",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "智興",
+      "reading": "ちこう",
+      "description": "大莊嚴寺の僧。明鐘の音が地獄に徹し、苦を受ける者を解免したと三果の妻の夢譚が語る。",
+      "section_ids": [
+        "T50",
+        "T48"
+      ],
+      "sections": [
+        "豐邑坊",
+        "陽坊坊"
+      ],
+      "refs": [
+        "L333",
+        "L351"
+      ],
+      "refs_compact": "L333、L351",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "智疑",
+      "reading": "ちぎ",
+      "description": "沙門。開皇十年（590）辨才寺を群賢坊に建立した。辨才滯らざるにより寺名となった。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L334"
+      ],
+      "refs_compact": "L334",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "淮安王神通",
+      "reading": "わいあんおうしんつう",
+      "description": "鄭孝王亮の子、司空。辨才寺を移建した。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L334"
+      ],
+      "refs_compact": "L334",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "張通",
+      "reading": "ちょうつう",
+      "description": "富商。慧日寺の前身の宅の主。妻陶氏は西市で飯を鬻いだ。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L336"
+      ],
+      "refs_compact": "L336",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "陶氏",
+      "reading": "とうし",
+      "description": "張通の妻。西市で飯を鬻ぎ、時人に陶寺と呼ばれた。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L337"
+      ],
+      "refs_compact": "L337",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "道□",
+      "reading": "どう",
+      "description": "沙門。貞觀三年（629）慧日寺の九層浮圖を建立。名の一字は欠字。",
+      "section_ids": [
+        "T48"
+      ],
+      "sections": [
+        "陽坊坊"
+      ],
+      "refs": [
+        "L338"
+      ],
+      "refs_compact": "L338",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "秦英",
+      "reading": "しんえい",
+      "description": "道士。崇化坊龍興觀は太子承乾の病をその祈禱で癒やしたことにより貞觀五年（631）建立。",
+      "section_ids": [
+        "T49"
+      ],
+      "sections": [
+        "崇化坊"
+      ],
+      "refs": [
+        "L340"
+      ],
+      "refs_compact": "L340",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "成玄英",
+      "reading": "せいげんえい",
+      "description": "道士。垂拱中に言論を長じ、老學の書數部を著した（原文「著□老數部」）。",
+      "section_ids": [
+        "T49"
+      ],
+      "sections": [
+        "崇化坊"
+      ],
+      "refs": [
+        "L341"
+      ],
+      "refs_compact": "L341",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "屈突蓋",
+      "reading": "くつとつがい",
+      "description": "長安令。崇化坊經行寺の前身の宅の主。",
+      "section_ids": [
+        "T49"
+      ],
+      "sections": [
+        "崇化坊"
+      ],
+      "refs": [
+        "L342"
+      ],
+      "refs_compact": "L342",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "張緒",
+      "reading": "ちょうちょ",
+      "description": "崇化坊の邑人。開皇十年（590）經行寺を買い取って建立。",
+      "section_ids": [
+        "T49"
+      ],
+      "sections": [
+        "崇化坊"
+      ],
+      "refs": [
+        "L342"
+      ],
+      "refs_compact": "L342",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "三果",
+      "reading": "さんか",
+      "description": "寺僧。もと待賢坊に住み、煬帝の南幸に従った者が、妻の夢に現れた智興の明鐘譚を伝える。",
+      "section_ids": [
+        "T50"
+      ],
+      "sections": [
+        "豐邑坊"
+      ],
+      "refs": [
+        "L350"
+      ],
+      "refs_compact": "L350",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "程大昌",
+      "reading": "ていだいしょう",
+      "description": "宋の學者。『雍錄』を著し、『兩京新記』を援引した。",
+      "section_ids": [
+        "S02"
+      ],
+      "sections": [
+        "跋"
+      ],
+      "refs": [
+        "L371"
+      ],
+      "refs_compact": "L371",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "郎瑛",
+      "reading": "ろうえい",
+      "description": "明の學者。『七修類稿』を著し、『兩京新記』に言及した。",
+      "section_ids": [
+        "S02"
+      ],
+      "sections": [
+        "跋"
+      ],
+      "refs": [
+        "L371"
+      ],
+      "refs_compact": "L371",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "朱彝尊",
+      "reading": "しゅいそん",
+      "description": "清の學者。『熙寧長安志』の後に「東西京記、世に完書なし」と書いた。",
+      "section_ids": [
+        "S02"
+      ],
+      "sections": [
+        "跋"
+      ],
+      "refs": [
+        "L373"
+      ],
+      "refs_compact": "L373",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "人物",
+      "name": "天瀑",
+      "reading": "てんばく",
+      "description": "林述斎の号。寛政11年（己未・1799）に『兩京新記』を『佚存叢書』に活字翻刻し、巻末に跋「題兩京新記後」を書いた。",
+      "section_ids": [
+        "S02"
+      ],
+      "sections": [
+        "跋"
+      ],
+      "refs": [
+        "L377"
+      ],
+      "refs_compact": "L377",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "京城",
+      "reading": "けいじょう",
+      "description": "長安の都城。外郭城。",
+      "section_ids": [
+        "T01",
+        "T05",
+        "T15",
+        "T34",
+        "T48"
+      ],
+      "sections": [
+        "輔興坊",
+        "光德功",
+        "金城坊",
+        "歸義坊",
+        "陽坊坊",
+        "巻首欠損部（前坊末尾）",
+        "大安坊",
+        "延祚坊",
+        "太平坊",
+        "安樂坊",
+        "昭行坊",
+        "義寧坊"
+      ],
+      "refs": [
+        "L005",
+        "L007",
+        "L011",
+        "L070",
+        "L122",
+        "L177",
+        "L182",
+        "L205",
+        "L215",
+        "L219",
+        "L244",
+        "L260",
+        "L329",
+        "L331"
+      ],
+      "refs_compact": "L005、L007、L011、L070、L122、L177、L182、L205、L215、L219、L244、L260、L329、L331",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "女官觀",
+      "reading": "にょかんかん",
+      "description": "公主の出家のために立てた女官（女冠）の道觀。本巻に金仙女官觀・玉真女官觀・三洞女官觀がある。",
+      "section_ids": [
+        "T01",
+        "T16"
+      ],
+      "sections": [
+        "輔興坊",
+        "醴泉坊"
+      ],
+      "refs": [
+        "L007",
+        "L008",
+        "L149"
+      ],
+      "refs_compact": "L007–L008、L149",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "景雲",
+      "reading": "けいうん",
+      "description": "唐睿宗の年号（710–712）。",
+      "section_ids": [
+        "T01",
+        "T24"
+      ],
+      "sections": [
+        "輔興坊",
+        "通義坊"
+      ],
+      "refs": [
+        "L007",
+        "L009",
+        "L191"
+      ],
+      "refs_compact": "L007、L009、L191",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "湯沐邑",
+      "reading": "とうもくゆう",
+      "description": "公主の化粧料の領地。二觀の制度に充てられた。",
+      "section_ids": [
+        "T01"
+      ],
+      "sections": [
+        "輔興坊"
+      ],
+      "refs": [
+        "L007"
+      ],
+      "refs_compact": "L007",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "皇城",
+      "reading": "こうじょう",
+      "description": "宮城の南に接する官庁街。光德坊以南の街並みを「皇城西之十三坊」「皇城第三街」などと方位的に示す。",
+      "section_ids": [
+        "T01",
+        "T12",
+        "T22",
+        "T31",
+        "T35",
+        "T50"
+      ],
+      "sections": [
+        "輔興坊",
+        "大安坊",
+        "延祚坊",
+        "安樂坊",
+        "昭行坊",
+        "豐邑坊"
+      ],
+      "refs": [
+        "L011",
+        "L122",
+        "L178",
+        "L206",
+        "L219",
+        "L220",
+        "L363"
+      ],
+      "refs_compact": "L011、L122、L178、L206、L219–L220、L363",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "貞觀",
+      "reading": "ていかん",
+      "description": "唐太宗の年号（627–649）。",
+      "section_ids": [
+        "T01",
+        "T02",
+        "T05",
+        "T10",
+        "T15",
+        "T23",
+        "T24",
+        "T32",
+        "T38",
+        "T40",
+        "T48",
+        "T49"
+      ],
+      "sections": [
+        "輔興坊",
+        "頒政坊",
+        "光德功",
+        "敦義坊",
+        "金城坊",
+        "太平坊",
+        "通義坊",
+        "循德坊",
+        "義寧坊",
+        "群賢坊",
+        "陽坊坊",
+        "崇化坊",
+        "延康坊"
+      ],
+      "refs": [
+        "L014",
+        "L020",
+        "L070",
+        "L075",
+        "L189",
+        "L209",
+        "L245",
+        "L249",
+        "L338",
+        "L340"
+      ],
+      "refs_compact": "L014、L020、L070、L075、L189、L209、L245、L249、L338、L340",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "十字街",
+      "reading": "じゅうじがい",
+      "description": "坊内の十字路。「十字街東之北」「十字街北之西」など位置表示に用いる。",
+      "section_ids": [
+        "T02",
+        "T03",
+        "T11"
+      ],
+      "sections": [
+        "頒政坊",
+        "布政坊",
+        "大通坊",
+        "光德功",
+        "崇賢坊",
+        "金城坊",
+        "醴泉坊",
+        "懷遠坊",
+        "普寧坊",
+        "義寧坊",
+        "群賢坊",
+        "嘉會坊",
+        "永平坊",
+        "陽坊坊"
+      ],
+      "refs": [
+        "L016",
+        "L020",
+        "L046",
+        "L070",
+        "L112",
+        "L146",
+        "L152",
+        "L155",
+        "L169",
+        "L234",
+        "L262",
+        "L287",
+        "L292",
+        "L297",
+        "L333"
+      ],
+      "refs_compact": "L016、L020、L046、L070、L112、L146、L152、L155、L169、L234、L262、L287、L292、L297、L333",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "開皇",
+      "reading": "かいこう",
+      "description": "隋文帝の年号（581–600）。",
+      "section_ids": [
+        "T02",
+        "T03",
+        "T04",
+        "T07",
+        "T08",
+        "T13",
+        "T14",
+        "T16"
+      ],
+      "sections": [
+        "頒政坊",
+        "布政坊",
+        "延壽坊",
+        "崇賢坊",
+        "延福坊",
+        "安定坊",
+        "休祥坊",
+        "醴泉坊",
+        "光德功",
+        "延康坊",
+        "金城坊",
+        "懷遠坊",
+        "太平坊",
+        "興化坊",
+        "崇德坊",
+        "普寧坊",
+        "義寧坊",
+        "居德坊",
+        "永平坊",
+        "懷德坊",
+        "待賢坊",
+        "陽坊坊",
+        "崇化坊"
+      ],
+      "refs": [
+        "L016",
+        "L025",
+        "L045",
+        "L046",
+        "L047",
+        "L052",
+        "L067",
+        "L109",
+        "L112",
+        "L114",
+        "L116",
+        "L127",
+        "L135",
+        "L144",
+        "L146",
+        "L148",
+        "L150",
+        "L151",
+        "L154",
+        "L166",
+        "L169",
+        "L183",
+        "L193",
+        "L198",
+        "L234",
+        "L240",
+        "L261",
+        "L277",
+        "L294",
+        "L296",
+        "L297",
+        "L312",
+        "L317",
+        "L321",
+        "L334",
+        "L336",
+        "L342",
+        "L343"
+      ],
+      "refs_compact": "L016、L025、L045–L047、L052、L067、L109、L112、L114、L116、L127、L135、L144、L146、L148、L150–L151、L154、L166、L169、L183、L193、L198、L234、L240、L261、L277、L294、L296–L297、L312、L317、L321、L334、L336、L342–L343",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "咸亨",
+      "reading": "かんこう",
+      "description": "唐高宗の年号（670–674）。",
+      "section_ids": [
+        "T02",
+        "T03",
+        "T13",
+        "T14"
+      ],
+      "sections": [
+        "頒政坊",
+        "布政坊",
+        "安定坊",
+        "休祥坊"
+      ],
+      "refs": [
+        "L021",
+        "L026",
+        "L125",
+        "L133"
+      ],
+      "refs_compact": "L021、L026、L125、L133",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "垂拱",
+      "reading": "すいきょう",
+      "description": "唐睿宗・武則天の年号（685–688）。",
+      "section_ids": [
+        "T02",
+        "T49"
+      ],
+      "sections": [
+        "頒政坊",
+        "崇化坊"
+      ],
+      "refs": [
+        "L023",
+        "L341"
+      ],
+      "refs_compact": "L023、L341",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "御史大夫",
+      "reading": "ぎょしだいふ",
+      "description": "御史台の長官。裴藴・樂思晦ら。",
+      "section_ids": [
+        "T03",
+        "T27"
+      ],
+      "sections": [
+        "布政坊",
+        "懷真坊"
+      ],
+      "refs": [
+        "L046",
+        "L200"
+      ],
+      "refs_compact": "L046、L200",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "武德",
+      "reading": "ぶとく",
+      "description": "唐高祖の年号（618–626）。",
+      "section_ids": [
+        "T03",
+        "T05",
+        "T13",
+        "T15",
+        "T24",
+        "T40",
+        "T41",
+        "T48",
+        "T50"
+      ],
+      "sections": [
+        "布政坊",
+        "光德功",
+        "安定坊",
+        "金城坊",
+        "通義坊",
+        "群賢坊",
+        "嘉會坊",
+        "陽坊坊",
+        "豐邑坊",
+        "延康坊",
+        "懷遠坊",
+        "道德坊"
+      ],
+      "refs": [
+        "L048",
+        "L070",
+        "L075",
+        "L126",
+        "L145",
+        "L169",
+        "L174",
+        "L187",
+        "L286",
+        "L287",
+        "L292",
+        "L335",
+        "L347",
+        "L357",
+        "L359"
+      ],
+      "refs_compact": "L048、L070、L075、L126、L145、L169、L174、L187、L286–L287、L292、L335、L347、L357、L359",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "胡祅祠",
+      "reading": "こけんし",
+      "description": "西域の胡天神（祅教の神）を祀る祠。布政坊西南隅に武德四年（621）建立。",
+      "section_ids": [
+        "T03",
+        "T16",
+        "T37"
+      ],
+      "sections": [
+        "布政坊",
+        "醴泉坊",
+        "普寧坊"
+      ],
+      "refs": [
+        "L048",
+        "L156",
+        "L237"
+      ],
+      "refs_compact": "L048、L156、L237",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "神龍",
+      "reading": "しんりゅう",
+      "description": "唐中宗の年号（705–707）。",
+      "section_ids": [
+        "T04",
+        "T39",
+        "T40",
+        "T46"
+      ],
+      "sections": [
+        "延壽坊",
+        "居德坊",
+        "群賢坊",
+        "常安坊"
+      ],
+      "refs": [
+        "L053",
+        "L279",
+        "L283",
+        "L325"
+      ],
+      "refs_compact": "L053、L279、L283、L325",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "京兆尹",
+      "reading": "けいちょういん",
+      "description": "京兆府の長官。孟温禮が開元元年（713）に任じられた。",
+      "section_ids": [
+        "T05"
+      ],
+      "sections": [
+        "光德功"
+      ],
+      "refs": [
+        "L068"
+      ],
+      "refs_compact": "L068",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "開元",
+      "reading": "かいげん",
+      "description": "唐玄宗の年号（713–741）。",
+      "section_ids": [
+        "T05",
+        "T18",
+        "T38"
+      ],
+      "sections": [
+        "光德功",
+        "懷遠坊",
+        "義寧坊"
+      ],
+      "refs": [
+        "L068",
+        "L170",
+        "L260"
+      ],
+      "refs_compact": "L068、L170、L260",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "尚書令",
+      "reading": "しょうしょれい",
+      "description": "隋の尚書省の長官。楊素が尚書令・越國公であった。",
+      "section_ids": [
+        "T06"
+      ],
+      "sections": [
+        "延康坊"
+      ],
+      "refs": [
+        "L073"
+      ],
+      "refs_compact": "L073",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "大業",
+      "reading": "たいぎょう",
+      "description": "隋煬帝の年号（605–617）。",
+      "section_ids": [
+        "T06",
+        "T39",
+        "T48",
+        "T50"
+      ],
+      "sections": [
+        "延康坊",
+        "居德坊",
+        "陽坊坊",
+        "豐邑坊"
+      ],
+      "refs": [
+        "L074",
+        "L266",
+        "L333",
+        "L358"
+      ],
+      "refs_compact": "L074、L266、L333、L358",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "浮閣",
+      "reading": "ふかく",
+      "description": "二つの浮閣（浮圖・樓閣）。大雲經寺に東西相値し、靜法寺西院に水浮閣があった。",
+      "section_ids": [
+        "T06",
+        "T18"
+      ],
+      "sections": [
+        "延康坊",
+        "懷遠坊"
+      ],
+      "refs": [
+        "L110",
+        "L167"
+      ],
+      "refs_compact": "L110、L167",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "坊",
+      "reading": "ぼう",
+      "description": "都城の区画。本巻は朱雀街の西に並ぶ坊を「次南曰X坊」「次東曰X坊」「第一曰X坊」の順に記す。",
+      "section_ids": [
+        "T12",
+        "T22",
+        "T31",
+        "T35"
+      ],
+      "sections": [
+        "大安坊",
+        "延祚坊",
+        "安樂坊",
+        "昭行坊",
+        "修真坊",
+        "普寧坊",
+        "居德坊"
+      ],
+      "refs": [
+        "L122",
+        "L177",
+        "L205",
+        "L219",
+        "L224",
+        "L229",
+        "L265"
+      ],
+      "refs_compact": "L122、L177、L205、L219、L224、L229、L265",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "朱雀街",
+      "reading": "すざくがい",
+      "description": "都城の中央を南北に走る大路。本巻は朱雀街の西側（第二街〜第五街）を記す。",
+      "section_ids": [
+        "T12",
+        "T22",
+        "T31",
+        "T35"
+      ],
+      "sections": [
+        "大安坊",
+        "延祚坊",
+        "安樂坊",
+        "昭行坊"
+      ],
+      "refs": [
+        "L122",
+        "L177",
+        "L178",
+        "L205",
+        "L206",
+        "L220"
+      ],
+      "refs_compact": "L122、L177–L178、L205–L206、L220",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "開府儀同三司",
+      "reading": "かいふぎどうさんし",
+      "description": "隋唐の官号（勲官）。楊恭仁・鮮于遵義らに冠される。",
+      "section_ids": [
+        "T14",
+        "T39"
+      ],
+      "sections": [
+        "休祥坊",
+        "居德坊"
+      ],
+      "refs": [
+        "L133",
+        "L277"
+      ],
+      "refs_compact": "L133、L277",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "先天",
+      "reading": "せんてん",
+      "description": "唐玄宗の年号（712–713）。",
+      "section_ids": [
+        "T14"
+      ],
+      "sections": [
+        "休祥坊"
+      ],
+      "refs": [
+        "L136"
+      ],
+      "refs_compact": "L136",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "板築",
+      "reading": "ばんちく",
+      "description": "板で土を突き固める築造法。金城坊の名の由来譚に見える。",
+      "section_ids": [
+        "T15"
+      ],
+      "sections": [
+        "金城坊"
+      ],
+      "refs": [
+        "L139"
+      ],
+      "refs_compact": "L139",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "波斯胡寺",
+      "reading": "はしこじ",
+      "description": "波斯人の祅教（ゾロアスター教）の寺院。醴泉坊・義寧坊にあり、儀鳳二年（677）波斯王畢路斯の奏請により置かれた。",
+      "section_ids": [
+        "T16",
+        "T38"
+      ],
+      "sections": [
+        "醴泉坊",
+        "義寧坊"
+      ],
+      "refs": [
+        "L155",
+        "L262"
+      ],
+      "refs_compact": "L155、L262",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "西市",
+      "reading": "さいし",
+      "description": "隋の利人市。長安城西の市場で、南北二坊の地を占め、太府寺に隸す。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市",
+        "昭行坊",
+        "陽坊坊"
+      ],
+      "refs": [
+        "L157",
+        "L219",
+        "L337"
+      ],
+      "refs_compact": "L157、L219、L337",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "東市",
+      "reading": "とうし",
+      "description": "長安城東の市場。西市の店肆は東市の制に倣うとされる。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市"
+      ],
+      "refs": [
+        "L160"
+      ],
+      "refs_compact": "L160",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "大衣行",
+      "reading": "だいいこう",
+      "description": "西市市署前の大きな衣料の店（行）。雜糅の貨物を賣る所。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市"
+      ],
+      "refs": [
+        "L161"
+      ],
+      "refs_compact": "L161",
+      "confidence": "中",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "市署",
+      "reading": "ししょ",
+      "description": "市場の管理機関。西市にも市署があり、その前に大衣行や市令載敏の碑があった。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市"
+      ],
+      "refs": [
+        "L161",
+        "L164"
+      ],
+      "refs_compact": "L161、L164",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "放生",
+      "reading": "ほうじょう",
+      "description": "放生の所。西市西北の溝池を放生の所とし、池側に佛堂があった。",
+      "section_ids": [
+        "T17"
+      ],
+      "sections": [
+        "西市"
+      ],
+      "refs": [
+        "L162"
+      ],
+      "refs_compact": "L162",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "三絶",
+      "reading": "さんぜつ",
+      "description": "大雲經寺塔内の三絶。鄭法倫・田僧亮・揚契丹の畫跡と、巧工韓伯通の佛像を指す。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L168"
+      ],
+      "refs_compact": "L168",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "八分書",
+      "reading": "はっぷんしょ",
+      "description": "隸書の一体。左衛長史郭謙光が碑文を八分書で書いた。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L171"
+      ],
+      "refs_compact": "L171",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "給事中",
+      "reading": "きゅうちゅう",
+      "description": "門下省の官。裴子餘がいた。",
+      "section_ids": [
+        "T18"
+      ],
+      "sections": [
+        "懷遠坊"
+      ],
+      "refs": [
+        "L171"
+      ],
+      "refs_compact": "L171",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "景龍",
+      "reading": "けいりゅう",
+      "description": "唐中宗の年号（707–710）。原文「景龍九年」は誤りと見られる。",
+      "section_ids": [
+        "T23"
+      ],
+      "sections": [
+        "太平坊"
+      ],
+      "refs": [
+        "L181"
+      ],
+      "refs_compact": "L181",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "明慶",
+      "reading": "めいけい",
+      "description": "唐高宗の年号。原文「明慶元年」は顯慶元年（656）。",
+      "section_ids": [
+        "T37"
+      ],
+      "sections": [
+        "普寧坊"
+      ],
+      "refs": [
+        "L232"
+      ],
+      "refs_compact": "L232",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "左僕射",
+      "reading": "さぼくや",
+      "description": "尚書省の副長官（左右僕射の一）。高潁が左僕射・齊國公。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L239",
+        "L261"
+      ],
+      "refs_compact": "L239、L261",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "三階教",
+      "reading": "さんかいきょう",
+      "description": "信行の開いた佛教の一派。人の賢・愚・中庸の三等を教えるとし、化度寺の中心となった。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L241"
+      ],
+      "refs_compact": "L241",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "無盡藏院",
+      "reading": "むじんぞういん",
+      "description": "化度寺内の院。信行建立。京城の施捨が集まり、天下の伽藍修理に供した。裴玄智の盗難譚。",
+      "section_ids": [
+        "T38"
+      ],
+      "sections": [
+        "義寧坊"
+      ],
+      "refs": [
+        "L243"
+      ],
+      "refs_compact": "L243",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "方相",
+      "reading": "ほうそう",
+      "description": "葬送の先導をする神・具。豐邑坊に賃貸する者が多く、房氏の譚で「方相の姪兒」と嘲笑される。",
+      "section_ids": [
+        "T50"
+      ],
+      "sections": [
+        "豐邑坊",
+        "懷德坊"
+      ],
+      "refs": [
+        "L315",
+        "L346"
+      ],
+      "refs_compact": "L315、L346",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "浮圖",
+      "reading": "ふと",
+      "description": "塔。大莊嚴寺・大總持寺の木浮圖（高三百三十仞）、慧日寺の九層浮圖など。",
+      "section_ids": [
+        "T48",
+        "T50"
+      ],
+      "sections": [
+        "陽坊坊",
+        "豐邑坊"
+      ],
+      "refs": [
+        "L331",
+        "L338",
+        "L358"
+      ],
+      "refs_compact": "L331、L338、L358",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    },
+    {
+      "category": "用語",
+      "name": "少詹事",
+      "reading": "しょうせんじ",
+      "description": "詹事府の官。殷令名が二寺の門額を書いた。",
+      "section_ids": [
+        "T50"
+      ],
+      "sections": [
+        "豐邑坊"
+      ],
+      "refs": [
+        "L361"
+      ],
+      "refs_compact": "L361",
+      "confidence": "高",
+      "gis": {
+        "status": "not_applicable"
+      },
+      "note": ""
+    }
+  ]
+}
