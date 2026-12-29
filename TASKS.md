@@ -14,10 +14,14 @@
   - 2026-12-29: 328件（坊50・寺観76・邸宅・官署29・人物132・用語41）。GIS対応120/155（坊49/50・寺観62/76・邸宅官署9/29）。`解説/人物地名用語一覧.json`・`.md`、`解説/GIS対応表.json`・`.md`。
 
 ## Phase 2（ページ実装）
-- [ ] T2-1. 和訳/index.html 実装（左和訳・行クリック原文・右解説・目次・文字サイズ、各条に出典表示）
-- [ ] T2-2. 解説カード作成（概要・伝存の経緯・地理・制度・人物・用語・出典）
-- [ ] T2-3. OGP/canonical/noscript/LICENSE・GIS/ポータルリンク
-- [ ] T2-4. validate.py と FTPスクリプト（dry-runまで）
+- [x] T2-1. 和訳/index.html 実装（左和訳・行クリック原文・右解説・目次・文字サイズ、各条に出典表示）
+  - 2026-12-29: `scripts/build_page.py` で単一HTML生成。全377行、行クリックで原文＋訳注・校注、詩3首12行は詩表示＋詩注記導線、条見出しにGISボタン。
+- [x] T2-2. 解説カード作成（概要・伝存の経緯・地理・制度・人物・用語・出典）
+  - 2026-12-29: `scripts/build_cards.py` で15枚（カテゴリ8＋「すべて」、概要2・伝存2・地理2・制度1・人物1・用語1・詩1・出典2＋用語内訳の寺観/邸宅官署/坊/用語）。人物地名用語328件・GIS対応表を組込。
+- [x] T2-3. OGP/canonical/noscript/LICENSE・GIS/ポータルリンク
+  - 2026-12-29: メタ情報・`assets/ogp.png`（1200x630、`scripts/build_ogp.py`）・noscript・出典/来歴/利用条件・GIS/ポータルリンク。
+- [x] T2-4. validate.py と FTPスクリプト（dry-runまで）
+  - 2026-12-29: `scripts/validate.py`（エラー0）、`scripts/ftp_upload_ryokyo.py --dry-run`（ホワイトリスト2件・宛先 /public_html/hobby/史書/両京新記、実アップロードなし）。
 
 ## Phase 3（公開・連携）
 - [ ] T3-1. Muse監査→修正→FTP公開・commit/push（所有者指示後）

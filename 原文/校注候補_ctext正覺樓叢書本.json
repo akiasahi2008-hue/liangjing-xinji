@@ -6,6 +6,8 @@
     "a_norm_chars": 6017,
     "b_norm_chars": 6003,
     "a_lacuna_count": 83,
+    "a_raw_box_count": 75,
+    "a_raw_kou_count": 8,
     "b_lacuna_count": 117,
     "diff_count": 427,
     "diff_by_type": {

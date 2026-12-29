@@ -338,7 +338,10 @@ def build_collation(lines: list[dict], b_rows: list[tuple[str, str]]) -> dict:
     return {
         "a_norm_chars": len(a_norm),
         "b_norm_chars": len(b_norm),
+        # 正規化後（口→□）の缺字數。原文の實際の□は a_raw_box_count、口は a_raw_kou_count。
         "a_lacuna_count": a_norm.count("□"),
+        "a_raw_box_count": a_text.count("□"),
+        "a_raw_kou_count": a_text.count("口"),
         "b_lacuna_count": b_norm.count("□"),
         "diff_count": len(diffs),
         "diff_by_type": dict(by_type),
@@ -543,8 +546,9 @@ def build_markdown_reports(meta: dict, coll: dict | None, sections: dict, lines:
         "",
         "- 底本Aの原文は一切書き換えない。以下は異同・缺字の記録（校注候補）である。",
         f"- 正規化後の字數: A {coll['a_norm_chars']}字 / B {coll['b_norm_chars']}字",
-        f"- 缺字（□）: A {coll['a_lacuna_count']}箇所 / B {coll['b_lacuna_count']}箇所",
-        f"- A□83字のうち B も□: {coll['lacuna_status'].get('both_lacuna', 0)}件 / B に文字あり: {coll['lacuna_status'].get('b_has_text', 0)}件 / 差分ブロック: {coll['lacuna_status'].get('b_diff_block', 0)}件",
+        f"- 缺字（□、正規化で口→□）: A {coll['a_lacuna_count']}箇所 / B {coll['b_lacuna_count']}箇所",
+        f"- Aの原文の□は {coll['a_raw_box_count']}字、これとは別に「口」が {coll['a_raw_kou_count']}字（うち數箇所は缺字の意と見られる。原文の字のまま）",
+        f"- 正規化後のA□{coll['a_lacuna_count']}字のうち B も□: {coll['lacuna_status'].get('both_lacuna', 0)}件 / B に文字あり: {coll['lacuna_status'].get('b_has_text', 0)}件 / 差分ブロック: {coll['lacuna_status'].get('b_diff_block', 0)}件",
         f"- 自動異同（正規化後、BのOCR誤読を多く含む雜音）: {coll['diff_count']}件（置換 {coll['diff_by_type'].get('replace', 0)} / 削除 {coll['diff_by_type'].get('delete', 0)} / 挿入 {coll['diff_by_type'].get('insert', 0)}）",
         "- 全異同一覧（機械可讀）: `原文/校注候補_ctext正覺樓叢書本.json`",
         "",
@@ -623,8 +627,8 @@ def main(argv: list[str]) -> int:
             "collation": "ctext「兩京新記」正覺樓叢書本 OCR (res=260210, chapter=111192)",
             "normalization": "異體字を共通形へ、口→□、句読点・空白を除去（漢字と□のみ殘す）",
             "summary": {k: coll[k] for k in [
-                "a_norm_chars", "b_norm_chars", "a_lacuna_count", "b_lacuna_count",
-                "diff_count", "diff_by_type", "lacuna_status",
+                "a_norm_chars", "b_norm_chars", "a_lacuna_count", "a_raw_box_count", "a_raw_kou_count",
+                "b_lacuna_count", "diff_count", "diff_by_type", "lacuna_status",
             ]},
             "diffs": coll["diffs"],
             "lacunae": coll["lacunae"],
@@ -676,6 +680,9 @@ def main(argv: list[str]) -> int:
         "prefix_before_first_section_chars": sections["prefix_before_first_section_chars"],
         "prefix_before_first_section_han_chars": sections["prefix_before_first_section_han_chars"],
         "lacuna_count_a": coll["a_lacuna_count"],
+        "lacuna_count_a_box_raw": coll["a_raw_box_count"],
+        "lacuna_count_a_kou_raw": coll["a_raw_kou_count"],
+        "lacuna_note": "lacuna_count_a は正規化（口→□）後の缺字數。原文の實際の□は lacuna_count_a_box_raw、口は lacuna_count_a_kou_raw。",
         "lines": [{"line": ln["line"], "kind": ln["kind"], "chars": len(ln["text"]), "han_chars": count_han(ln["text"])} for ln in lines],
     }
 
